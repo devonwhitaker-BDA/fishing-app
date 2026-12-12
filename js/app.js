@@ -440,5 +440,16 @@ import { parseDepthFt, ftToM } from './spots.js';
   } });
 
   render();
-  if (st.place) choosePlace(st.place);
+  // Links can open a lake directly: ?q=Lake%20Simcoe or ?at=44.40,-79.42
+  const qs = new URLSearchParams(location.search);
+  const linkQ = qs.get('q'), linkAt = qs.get('at') && parseCoords(qs.get('at'));
+  if (linkAt) {
+    reversePlace(linkAt.lat, linkAt.lon).catch(() => null)
+      .then(r => choosePlace({ name: r?.name || `${linkAt.lat.toFixed(3)}, ${linkAt.lon.toFixed(3)}`, detail: r?.detail || '', prov: r?.prov || null, ...linkAt }));
+  } else if (linkQ) {
+    $('q').value = linkQ;
+    setStatus('Searching…');
+    searchPlaces(linkQ).then(rows => rows.length ? choosePlace(rows[0]) : setStatus(`No places found for “${linkQ}”.`, true))
+      .catch(() => setStatus('Place search is unavailable right now.', true));
+  } else if (st.place) choosePlace(st.place);
 }
