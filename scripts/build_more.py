@@ -152,12 +152,25 @@ def fields_of(gpkg, layer):
 
 
 def export_csv(gpkg, layer, cols, path, order=None):
-    sql = f'SELECT {", ".join(cols)}, geom FROM {layer}' + (f' ORDER BY {order}' if order else '')
-    geom = subprocess.run(['ogrinfo', '-so', '-nomd', gpkg, layer], capture_output=True, text=True).stdout
-    gcol = re.search(r'^Geometry Column = (\w+)', geom, re.M)
-    sql = sql.replace(' geom ', f' {gcol.group(1) if gcol else "geom"} ')
-    subprocess.run(['ogr2ogr', '-skipfailures', '-f', 'CSV', '-t_srs', 'EPSG:4326', '-lco', 'GEOMETRY=AS_WKT', '-dialect', 'SQLite',
-                    '-sql', sql, path, gpkg])
+    """Attributes only (the point layers carry LATITUDE / LONGITUDE in decimal degrees)."""
+    sql = f'SELECT {", ".join(cols)} FROM {layer}' + (f' ORDER BY {order}' if order else '')
+    r = subprocess.run(['ogr2ogr', '-skipfailures', '-f', 'CSV', '-dialect', 'SQLite', '-sql', sql, path, gpkg],
+                       capture_output=True, text=True)
+    print(f'export {layer}: exit {r.returncode} {r.stderr[-300:]}', flush=True)
+    with open(path) as f:
+        print(f'{layer} csv head:', [next(f, '') for _ in range(3)], flush=True)
+
+
+def latlon(row):
+    try:
+        lat, lon = float(row['LATITUDE']), float(row['LONGITUDE'])
+    except (KeyError, TypeError, ValueError):
+        return None
+    if abs(lat) > 90 and abs(lon) <= 90:
+        lat, lon = lon, lat
+    if not (40 <= lat <= 63):
+        return None
+    return -abs(lon), lat
 
 
 def pick(cols, *keys):
@@ -216,18 +229,17 @@ def qc(gpkg):
     print('fosses fields:', fos_cols, flush=True)
     fcsv = os.path.join(tmp, 'fosses.csv')
     fdepth = pick(fos_cols, 'PROF')
-    export_csv(gpkg, 'fosses_p', ['NO_LCE_L'] + ([fdepth] if fdepth else []), fcsv)
+    export_csv(gpkg, 'fosses_p', ['NO_LCE_L', fdepth or 'PROFONDEUR_M', 'LATITUDE', 'LONGITUDE'], fcsv)
     fosses = {}
     with open(fcsv) as f:
         for row in csv.DictReader(f):
-            for x, y, z in wkt_points(row.get('WKT')):
-                d = row.get(fdepth) if fdepth else z
-                try:
-                    d = abs(float(d))
-                except (TypeError, ValueError):
-                    continue
-                if d > 0:
-                    fosses.setdefault(row['NO_LCE_L'], []).append([round(x, 5), round(y, 5), round(d, 1)])
+            ll = latlon(row)
+            try:
+                d = abs(float(row.get(fdepth or 'PROFONDEUR_M')))
+            except (TypeError, ValueError):
+                continue
+            if ll and d > 0:
+                fosses.setdefault(row['NO_LCE_L'], []).append([round(ll[0], 5), round(ll[1], 5), round(d, 1)])
     print(f'deepest points for {len(fosses)} lakes', flush=True)
 
     # 3. existing lake files: add outline + deepest points; find which lakes need computed lines
@@ -244,7 +256,7 @@ def qc(gpkg):
     pdepth = pick(pts_cols, 'PROF')
     pcsv = os.path.join(tmp, 'pts.csv')
     if not os.path.exists(pcsv):
-        export_csv(gpkg, 'pts_de_leve_p', ['NO_LCE_L'] + ([pdepth] if pdepth else []), pcsv, order='NO_LCE_L')
+        export_csv(gpkg, 'pts_de_leve_p', ['NO_LCE_L', pdepth or 'PROFONDEUR_M', 'LATITUDE', 'LONGITUDE'], pcsv, order='NO_LCE_L')
 
     def coarse(f):
         return len({c[0] for c in f['c']}) < 4
@@ -260,13 +272,13 @@ def qc(gpkg):
                     cur, pts = lce, []
                 if lce not in lakes or not lakes[lce]['geom'] or (lce in have and not coarse(have[lce])):
                     continue
-                for x, y, z in wkt_points(row.get('WKT')):
-                    d = row.get(pdepth) if pdepth else z
-                    try:
-                        d = abs(float(d))
-                    except (TypeError, ValueError):
-                        continue
-                    pts.append((x, y, d))
+                ll = latlon(row)
+                try:
+                    d = abs(float(row.get(pdepth or 'PROFONDEUR_M')))
+                except (TypeError, ValueError):
+                    continue
+                if ll:
+                    pts.append((ll[0], ll[1], d))
             if cur and pts:
                 yield cur, pts
 
@@ -294,7 +306,7 @@ def qc(gpkg):
         old = have.get(lce)
         extra = {}
         if fosses.get(lce):
-            extra['f'] = fosses[lce][:5]
+            extra['f'] = sorted(fosses[lce], key=lambda q: -q[2])[:3]
         if L['pdf']:
             extra['pdf'] = L['pdf']
         if lce in computed:
