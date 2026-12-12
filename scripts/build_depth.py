@@ -11,7 +11,10 @@ Output (data/depth/):
   lakes/<id>.json  {"n": name, "p": prov, "y": year, "o": GeoJSON outline or null,
                     "c": [[depth_m, [[lon, lat], ...]], ...]}
 
-Usage: build_depth.py ontario | quebec <isobaths.geojsonseq> | zones | index
+  pdfs.json        [[id, name, west, south, east, north, pdf_url, year], ...]  Quebec lakes whose chart
+                   is a scanned PDF (GBLQ download index), shown as a link in the app.
+
+Usage: build_depth.py ontario | quebec <isobaths.geojsonseq> | zones | index | pdfs <index.geojsonseq>
 """
 import json, math, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -255,6 +258,45 @@ def quebec(path):
     print(f'quebec done: {len(rows)} lakes', flush=True)
 
 
+def pdfs(path):
+    """path: GeoJSONSeq of the GBLQ download index (EPSG:4326). Field names are found by looking at values."""
+    rows, shown = [], False
+    with open(path) as f:
+        for line in f:
+            line = line.strip().lstrip('\x1e')
+            if not line:
+                continue
+            ft = json.loads(line)
+            p = ft.get('properties') or {}
+            if not shown:
+                print('index fields:', {k: (str(v)[:60] if v is not None else None) for k, v in p.items()}, flush=True)
+                shown = True
+            url = next((str(v) for v in p.values() if isinstance(v, str) and v.lower().startswith('http') and v.lower().endswith('.pdf')), None)
+            if not url:
+                continue
+            lce = p.get('NO_LCE_L') or p.get('no_lce_l') or next((v for k, v in p.items() if 'LCE' in k.upper()), None)
+            if not lce:
+                lce = os.path.basename(url).split('_')[0]
+            name = next((p[k] for k in p if k.upper() in ('HYDRONYME', 'NOM', 'TOPONYME', 'NOM_LAC')), '') or ''
+            year = next((p[k] for k in p if 'ANNEE' in k.upper() or 'YEAR' in k.upper()), None)
+            try:
+                year = int(str(year)[:4]) if year else None
+            except ValueError:
+                year = None
+            g = ft.get('geometry')
+            pts = [pt for ln in lines_of(g) for pt in ln] if g else []
+            if not pts and g and g.get('type') == 'Point':
+                pts = [g['coordinates']]
+            if not pts:
+                continue
+            xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+            rows.append([f'qc-{lce}', flip_name(str(name)), round(min(xs), 4), round(min(ys), 4), round(max(xs), 4), round(max(ys), 4), url, year])
+    rows.sort(key=lambda r: r[0])
+    with open(os.path.join(OUT, 'pdfs.json'), 'w') as f:
+        json.dump(rows, f, separators=(',', ':'), ensure_ascii=False)
+    print(f'pdf charts: {len(rows)}', flush=True)
+
+
 def flip_name(n):
     """'Saint-Jean, Lac' -> 'Lac Saint-Jean'"""
     if ', ' in n:
@@ -297,6 +339,8 @@ if __name__ == '__main__':
         ontario()
     elif cmd == 'quebec':
         quebec(sys.argv[2])
+    elif cmd == 'pdfs':
+        pdfs(sys.argv[2])
     elif cmd == 'zones':
         zones()
     elif cmd == 'index':

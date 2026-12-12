@@ -1,0 +1,33 @@
+# Lists Quebec lakes whose government depth chart is a scanned PDF (GBLQ download index, CC-BY 4.0)
+# into data/depth/pdfs.json, so the app can link the chart. Run it by hand from the Actions tab.
+name: Build PDF depth chart list
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: build-depth
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GDAL
+        run: sudo apt-get update -q && sudo apt-get install -y -q gdal-bin
+      - name: Quebec download index
+        run: |
+          mkdir -p /tmp/ix && cd /tmp/ix
+          curl -fsSL --retry 5 -o ix.zip https://stqc380donopppdtce01.blob.core.windows.net/donnees-ouvertes/Bathymetrie/Lacs/DQ/Index_bathymetries_json.zip
+          unzip -q -o ix.zip && find . -type f | head
+          f=$(find . -iname '*.json' -o -iname '*.geojson' | head -1)
+          echo "file: $f"; ogrinfo -q -so "$f" | head -5
+          ogr2ogr -f GeoJSONSeq -t_srs EPSG:4326 -lco COORDINATE_PRECISION=5 ix.geojsons "$f"
+          cd "$GITHUB_WORKSPACE" && mkdir -p data/depth && python3 scripts/build_depth.py pdfs /tmp/ix/ix.geojsons
+          grep -o '"qc-00621[^]]*' data/depth/pdfs.json || true
+      - name: Save to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/depth/pdfs.json
+          git commit -q -m "Update list of Quebec PDF depth charts" || { echo "no changes"; exit 0; }
+          git push
