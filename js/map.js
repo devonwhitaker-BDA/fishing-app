@@ -27,17 +27,22 @@ export function createMap(el) {
 }
 
 // Load outline and contours for a place (once per place).
-export async function loadLake(m, place, signal) {
+export async function loadLake(m, place, signal, fromGps = false) {
   const key = `${place.lat.toFixed(4)},${place.lon.toFixed(4)}`;
   if (m.key === key && m.lake) return m.lake;
   m.key = key; m.lake = null;
-  let outline = null, source = null;
-  try { outline = await lakeOutline(place.lat, place.lon, signal); if (outline) source = 'ontario'; } catch { /* service down or blocked */ }
+  let outline = null, source = null, outlineErr = false;
+  // GPS is often taken from shore, so look a little further out for the lake.
+  try {
+    outline = await lakeOutline(place.lat, place.lon, signal, 400);
+    if (!outline && fromGps) outline = await lakeOutline(place.lat, place.lon, signal, 1500);
+    if (outline) source = 'ontario';
+  } catch { outlineErr = true; }
   if (!outline && place.osm) { try { outline = await osmOutline(place.osm, signal); if (outline) source = 'osm'; } catch { /* ignore */ } }
   let b = outline ? bbox(outline.geometry) : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
   let contours = [], contourErr = false;
   try { contours = await depthContours(b, signal); } catch { contourErr = true; }
-  const lake = { place, outline, source, bounds: b, contours, contourErr };
+  const lake = { place, outline, source, bounds: b, contours, contourErr, outlineErr };
   if (m.key === key && !signal?.aborted) m.lake = lake;
   return lake;
 }

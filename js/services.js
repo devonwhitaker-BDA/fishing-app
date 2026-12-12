@@ -53,10 +53,10 @@ const LIO = 'https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN
 
 // Outline of the surveyed lake at (or within 400 m of) a point, from Ontario's Bathymetry Index.
 // Returns { name, surveyYear, geometry } or null.
-export async function lakeOutline(lat, lon, signal) {
+export async function lakeOutline(lat, lon, signal, distanceM = 400) {
   const q = new URLSearchParams({
     geometry: `${lon},${lat}`, geometryType: 'esriGeometryPoint', inSR: '4326',
-    spatialRel: 'esriSpatialRelIntersects', distance: '400', units: 'esriSRUnit_Meter',
+    spatialRel: 'esriSpatialRelIntersects', distance: String(distanceM), units: 'esriSRUnit_Meter',
     outFields: 'PROJECT_NAME,SURVEY_YEAR', returnGeometry: 'true', outSR: '4326',
     maxAllowableOffset: '0.0003', geometryPrecision: '5', f: 'geojson',
   });

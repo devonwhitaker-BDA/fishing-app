@@ -181,8 +181,9 @@ import { parseDepthFt, ftToM } from './spots.js';
 
   function renderMap(d, top) {
     const sec = $('whereSec');
-    if (!st.place) { sec.hidden = true; return; }
     sec.hidden = false;
+    $('map').hidden = !st.place; $('mapKey').hidden = !st.place;
+    if (!st.place) { $('mapSum').textContent = 'Search for your lake or tap GPS above to see a depth map with the best spots for today.'; $('mapNote').textContent = ''; return; }
     if (!mapObj) {
       mapObj = createMap($('map'));
       if (!mapObj) { $('map').hidden = true; $('mapKey').hidden = true; $('mapSum').textContent = 'The map could not be loaded. Check your connection and reload.'; return; }
@@ -208,7 +209,8 @@ import { parseDepthFt, ftToM } from './spots.js';
     $('mapSum').textContent = bits.join(' ');
 
     const notes = [];
-    if (lake.contourErr) notes.push('Depth lines could not be loaded right now.');
+    if (lake.contourErr || (lake.outlineErr && !lake.contours.length)) notes.push('Couldn’t reach Ontario’s lake depth service just now, so depth lines and spots are missing. Try again in a minute.');
+    else if (!lake.contours.length && !lake.outline && st.prov !== 'QC') notes.push('No depth-surveyed lake was found at this spot. Search the lake by name (like “Lake Simcoe”), or try GPS from closer to the water.');
     else if (!lake.contours.length) notes.push((st.prov === 'QC' ? 'Depth maps are built in for Ontario lakes only' : 'Ontario has no depth survey for this water') + ', so only the wind and spots on the shore are shown. Use your sonar to find the depth above.');
     else if (lake.outline?.surveyYear) notes.push(`Depth lines from an Ontario government survey (${lake.outline.surveyYear}). They are approximate and not for navigation.`);
     else notes.push('Depth lines from Ontario government surveys. They are approximate and not for navigation.');
@@ -354,7 +356,7 @@ import { parseDepthFt, ftToM } from './spots.js';
     if (st.zone != null) await setZone(st.zone, st.prov, false);
     if (mapObj || window.L) {
       if (!mapObj) { $('whereSec').hidden = false; mapObj = createMap($('map')); }
-      if (mapObj) loadLake(mapObj, p, sig).then(() => { if (!sig.aborted) render(); }).catch(() => {});
+      if (mapObj) loadLake(mapObj, p, sig, fromGps).then(() => { if (!sig.aborted) render(); }).catch(() => {});
     }
     setStatus(msgs.join(' ') || `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`, msgs.length > 0);
     render();
