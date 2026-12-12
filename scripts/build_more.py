@@ -320,7 +320,7 @@ def qc(gpkg):
             with open(os.path.join(LAKES, f'{lid}.json'), 'w') as f:
                 json.dump(body, f, separators=(',', ':'), ensure_ascii=False)
             box = bd.bbox_of([c[1] for c in old['c']] + (bd.lines_of(o) if o else []))
-            rows.append([lid, old['n'], 'QC', *[round(v, 4) for v in box], old.get('y')])
+            rows.append([lid, old['n'], 'QC', *[round(v, 4) for v in box], old.get('y')] + ([] if old['c'] else ['img']))
             continue
         else:
             contours, year, name = [], None, L['name']
@@ -328,7 +328,8 @@ def qc(gpkg):
                 continue
         if not contours and L['pdf']:
             extra['img'] = f'data/depth/charts/{lid}.jpg'
-            need_img.append(f'{lid} {L["pdf"]}')
+            if not os.path.exists(os.path.join(OUT, 'charts', f'{lid}.jpg')):
+                need_img.append(f'{lid} {L["pdf"]}')
         row = write_lake(lid, name, 'QC', year, L['geom'], contours, extra)
         if row:
             rows.append(row)
