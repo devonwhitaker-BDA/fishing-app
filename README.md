@@ -44,8 +44,9 @@ Opening `index.html` directly from disk won't work, because browsers block loadi
 |---|---|---|
 | Weather | [Open-Meteo](https://open-meteo.com) | Free, no key |
 | Lake search | [OpenStreetMap Nominatim](https://nominatim.org) | Free; please keep usage light (one search at a time) |
-| Which zone you're in | Land Information Ontario, Fisheries Management Zone layer | Queried by your coordinates |
-| Lake outlines and depth contours | Land Information Ontario, Bathymetry Index and Bathymetry Line layers | Approximate, never for navigation |
+| Which zone you're in | Land Information Ontario, Fisheries Management Zone layer | Saved in `data/ontario/fmz-zones.json` |
+| Lake depth charts, Ontario | Land Information Ontario, Bathymetry Index and Bathymetry Line layers (3,533 lakes) | Saved in `data/depth/`; approximate, never for navigation |
+| Lake depth charts, Quebec | [Géobase des bathymétries de lac du Québec](https://www.donneesquebec.ca/recherche/dataset/bathymetries-lacs) (MELCCFP, CC-BY 4.0, 2,210 lakes) | Saved in `data/depth/`; approximate, never for navigation |
 | Map tiles | Esri World Imagery, OpenStreetMap | Map drawn with [Leaflet](https://leafletjs.com) |
 | Seasons and limits | [Ontario Fishing Regulations Summary](https://www.ontario.ca/document/ontario-fishing-regulations-summary), 2026 | Transcribed into `data/ontario/fmz-N.json` |
 | Quebec periods and limits | [Sport fishing in Québec – periods, limits and exceptions](https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements), April 1 2026 – March 31 2027 | Transcribed into `data/quebec/zone-<slug>.json` |
@@ -60,6 +61,16 @@ Each `data/ontario/fmz-N.json` keeps the official wording **verbatim**: season t
 Waterbody exceptions, species exceptions and fish sanctuaries are matched to your lake by name, or by distance when the regulations give coordinates. Matching is a best effort: the box only says rules *may* apply, and links to the official zone page and the Fish ON-Line map for exact boundaries.
 
 Quebec is simpler: every period on the official page has exact dates, so each rule in `data/quebec/zone-<slug>.json` stores the verbatim text plus ISO `from`/`to` dates (`js/quebec.js`). A species not named in a zone falls under that zone's "Other species" rows. Outfitters, ZECs, wildlife reserves and parks can set their own rules; the app says so.
+
+### Depth charts
+
+The depth charts are saved with the app, so it doesn't call the provincial map servers. The **Build lake depth charts** job (`.github/workflows/build-depth.yml`, run by hand from the repo's Actions tab) downloads them with `scripts/build_depth.py`, simplifies the lines to about 10 m, and commits:
+
+- `data/depth/index.json` — one row per lake: id, name, province, bounding box, survey year
+- `data/depth/lakes/<id>.json` — that lake's outline (Ontario) and depth lines
+- `data/ontario/fmz-zones.json` — Ontario zone boundaries for the zone lookup
+
+The app (`js/depth.js`) finds the lake you're on from the index, then loads only that lake's file. If the saved charts are missing it falls back to the live Ontario service. Re-run the job now and then to pick up newly surveyed lakes.
 
 ### Updating for a new year
 
@@ -96,7 +107,10 @@ js/services.js      weather, place search, GPS, zone lookup
 js/draw.js          lure illustrations (SVG)
 js/map.js           "Where to fish" map (Leaflet)
 js/spots.js         wind-blown shore and suggested spots (pure functions)
+js/depth.js         finds and loads the saved depth chart for a spot
+scripts/            build_depth.py: downloads and saves the depth charts
 data/ontario/       2026 Ontario regulations, one file per zone
 data/quebec/        2026–27 Quebec periods and limits, one file per zone
+data/depth/         saved lake depth charts, Ontario and Quebec
 test/               node:test unit tests
 ```
