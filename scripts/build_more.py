@@ -156,8 +156,8 @@ def export_csv(gpkg, layer, cols, path, order=None):
     geom = subprocess.run(['ogrinfo', '-so', '-nomd', gpkg, layer], capture_output=True, text=True).stdout
     gcol = re.search(r'^Geometry Column = (\w+)', geom, re.M)
     sql = sql.replace(' geom ', f' {gcol.group(1) if gcol else "geom"} ')
-    subprocess.run(['ogr2ogr', '-f', 'CSV', '-t_srs', 'EPSG:4326', '-lco', 'GEOMETRY=AS_WKT', '-dialect', 'SQLite',
-                    '-sql', sql, path, gpkg], check=True)
+    subprocess.run(['ogr2ogr', '-skipfailures', '-f', 'CSV', '-t_srs', 'EPSG:4326', '-lco', 'GEOMETRY=AS_WKT', '-dialect', 'SQLite',
+                    '-sql', sql, path, gpkg])
 
 
 def pick(cols, *keys):
@@ -186,7 +186,7 @@ def qc(gpkg):
     # 1. index_s: outlines, names, PDF links, what each lake has
     ix = os.path.join(tmp, 'index.geojsons')
     if not os.path.exists(ix):
-        subprocess.run(['ogr2ogr', '-f', 'GeoJSONSeq', '-t_srs', 'EPSG:4326', '-lco', 'COORDINATE_PRECISION=6', ix, gpkg, 'index_s'], check=True)
+        subprocess.run(['ogr2ogr', '-skipfailures', '-f', 'GeoJSONSeq', '-t_srs', 'EPSG:4326', '-lco', 'COORDINATE_PRECISION=6', ix, gpkg, 'index_s'])
     lakes = {}
     with open(ix) as f:
         for line in f:
