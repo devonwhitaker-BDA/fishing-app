@@ -37,12 +37,13 @@ export async function loadLake(m, place, signal, fromGps = false) {
     outline = await lakeOutline(place.lat, place.lon, signal, 400);
     if (!outline && fromGps) outline = await lakeOutline(place.lat, place.lon, signal, 1500);
     if (outline) source = 'ontario';
-  } catch { outlineErr = true; }
-  if (!outline && place.osm) { try { outline = await osmOutline(place.osm, signal); if (outline) source = 'osm'; } catch { /* ignore */ } }
+  } catch (e) { outlineErr = String(e?.message || e); }
+  let osmErr = false;
+  if (!outline && place.osm) { try { outline = await osmOutline(place.osm, signal); if (outline) source = 'osm'; } catch (e) { osmErr = String(e?.message || e); } }
   let b = outline ? bbox(outline.geometry) : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
   let contours = [], contourErr = false;
-  try { contours = await depthContours(b, signal); } catch { contourErr = true; }
-  const lake = { place, outline, source, bounds: b, contours, contourErr, outlineErr };
+  try { contours = await depthContours(b, signal); } catch (e) { contourErr = String(e?.message || e); }
+  const lake = { place, outline, source, bounds: b, contours, contourErr, outlineErr, osmErr };
   if (m.key === key && !signal?.aborted) m.lake = lake;
   return lake;
 }

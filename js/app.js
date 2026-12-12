@@ -215,6 +215,9 @@ import { parseDepthFt, ftToM } from './spots.js';
     else if (lake.outline?.surveyYear) notes.push(`Depth lines from an Ontario government survey (${lake.outline.surveyYear}). They are approximate and not for navigation.`);
     else notes.push('Depth lines from Ontario government surveys. They are approximate and not for navigation.');
     if (!lake.outline) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
+    // Short status so problems can be reported from a screenshot.
+    const errs = [lake.outlineErr && `outline: ${lake.outlineErr}`, lake.osmErr && `osm: ${lake.osmErr}`, lake.contourErr && `depth: ${lake.contourErr}`].filter(Boolean);
+    notes.push(`[Map check: ${st.place.lat.toFixed(4)}, ${st.place.lon.toFixed(4)} · ${st.prov || '?'} · outline ${lake.outline ? (lake.source === 'osm' ? 'OSM' : `Ontario “${lake.outline.name}”`) : 'none'} · ${lake.contours.length} depth lines · ${spots.length} spots${errs.length ? ' · errors: ' + errs.join('; ') : ''}]`);
     $('mapNote').textContent = notes.join(' ');
   }
 
