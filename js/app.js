@@ -6,6 +6,8 @@ import {
 import { seasonStatus, parseLimits, speciesRules, aggregateFor, findExceptions, fmtDate } from './regs.js';
 import { getWeather, searchPlaces, reversePlace, lookupZone, gpsPosition, loadZone, parseCoords } from './services.js';
 import { lureSVG } from './draw.js';
+import { createMap, loadLake, drawMap, compass } from './map.js';
+import { parseDepthFt, ftToM } from './spots.js';
 
 {
   const $ = id => document.getElementById(id);
@@ -18,8 +20,9 @@ import { lureSVG } from './draw.js';
   const st = {
     place: store.get('place', null), zone: null, zoneData: null, zoneErr: null,
     wx: null, sp: store.get('sp', 'wal'), clar: store.get('clar', 'stained'), unit: store.get('unit', 'C'),
-    over: {},
+    over: {}, gps: null,
   };
+  let mapObj = null;
 
   // ---------- species picker ----------
   $('sp').innerHTML = Object.entries(SPECIES).map(([k, s]) => `<option value="${k}">${esc(s.name)}</option>`).join('');
@@ -172,6 +175,44 @@ import { lureSVG } from './draw.js';
     $('facts').innerHTML = facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
 
     renderRegs(d);
+    renderMap(d, top);
+  }
+
+  function renderMap(d, top) {
+    const sec = $('whereSec');
+    if (!st.place) { sec.hidden = true; return; }
+    sec.hidden = false;
+    if (!mapObj) {
+      mapObj = createMap($('map'));
+      if (!mapObj) { $('map').hidden = true; $('mapKey').hidden = true; $('mapSum').textContent = 'The map could not be loaded. Check your connection and reload.'; return; }
+    }
+    mapObj.map.invalidateSize();
+    const lake = mapObj.lake && mapObj.key === `${st.place.lat.toFixed(4)},${st.place.lon.toFixed(4)}` ? mapObj.lake : null;
+    if (!lake) { $('mapSum').textContent = 'Loading the lake map…'; $('mapNote').textContent = ''; return; }
+
+    const sp = SPECIES[st.sp];
+    const ft = top ? (parseDepthFt(depthFor(st.sp, d.ctx)) || parseDepthFt(top.lure.depth)) : null;
+    const bandM = ft ? [ftToM(ft[0]), ftToM(ft[1])] : null;
+    const windFrom = st.wx?.current?.wind_direction_10m ?? null;
+    const sanct = (st.zoneData?.sanctuaries || []).filter(s => Number.isFinite(s.lat) && s.lon >= lake.bounds[0] - 0.02 && s.lon <= lake.bounds[2] + 0.02 && s.lat >= lake.bounds[1] - 0.02 && s.lat <= lake.bounds[3] + 0.02)
+      .map(s => ({ name: s.name, lat: s.lat, lon: s.lon, text: [s.dates, s.text].filter(Boolean).join(' — ') }));
+    const { spots, shore } = drawMap(mapObj, { bandM, windFrom, windKmh: d.windK, sanctuaries: sanct, gps: st.gps });
+
+    const bits = [];
+    if (bandM && lake.contours.length) bits.push(`Orange lines show ${ft[0]}–${ft[1]} ft (${bandM[0].toFixed(1)}–${bandM[1].toFixed(1)} m), where ${sp.name.toLowerCase()} should be right now.`);
+    else if (bandM) bits.push(`Fish should be around ${ft[0]}–${ft[1]} ft right now.`);
+    if (shore.length) bits.push(`The dashed yellow line is the shore the ${Math.round(d.windK)} km/h ${compass(windFrom)} wind is blowing into — baitfish get pushed there.`);
+    else if (windFrom != null && d.windK < 8) bits.push('The wind is light, so there is no strong wind-blown shore today.');
+    if (spots.length) bits.push(`Numbered pins are the best-looking starting points: tap one to see why.`);
+    $('mapSum').textContent = bits.join(' ');
+
+    const notes = [];
+    if (lake.contourErr) notes.push('Depth lines could not be loaded right now.');
+    else if (!lake.contours.length) notes.push('Ontario has no depth survey for this water, so only the wind and spots on the shore are shown. Use your sonar to find the depth above.');
+    else if (lake.outline?.surveyYear) notes.push(`Depth lines from an Ontario government survey (${lake.outline.surveyYear}). They are approximate and not for navigation.`);
+    else notes.push('Depth lines from Ontario government surveys. They are approximate and not for navigation.');
+    if (!lake.outline) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
+    $('mapNote').textContent = notes.join(' ');
   }
 
   const fmtClock = h => { const x = ((h % 24) + 24) % 24; const hh = Math.floor(x), mm = Math.round((x - hh) * 60); return `${hh % 12 || 12}:${String(mm).padStart(2, '0')} ${hh < 12 ? 'am' : 'pm'}`; };
@@ -244,7 +285,8 @@ import { lureSVG } from './draw.js';
   let ctl;
   function setStatus(msg, err) { $('status').textContent = msg; $('status').className = err ? 'err' : ''; }
 
-  async function choosePlace(p) {
+  async function choosePlace(p, fromGps = false) {
+    if (!fromGps) st.gps = null;
     st.place = p; st.over = {}; st.wx = null; st.zone = null; st.zoneData = null; st.zoneErr = null;
     store.set('place', p);
     $('results').innerHTML = '';
@@ -261,6 +303,10 @@ import { lureSVG } from './draw.js';
     if (zone.status === 'fulfilled') st.zone = zone.value;
     else { st.zoneErr = 'Couldn’t look up the zone automatically.'; msgs.push('Zone lookup failed — choose your zone in the rules section.'); }
     if (st.zone) await setZone(st.zone, false);
+    if (mapObj || window.L) {
+      if (!mapObj) { $('whereSec').hidden = false; mapObj = createMap($('map')); }
+      if (mapObj) loadLake(mapObj, p, sig).then(() => { if (!sig.aborted) render(); }).catch(() => {});
+    }
     setStatus(msgs.join(' ') || `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`, msgs.length > 0);
     render();
   }
@@ -302,7 +348,8 @@ import { lureSVG } from './draw.js';
     try {
       const p = await gpsPosition();
       const r = await reversePlace(p.lat, p.lon).catch(() => null);
-      choosePlace({ name: r?.name || 'Your location', detail: r?.detail || '', lat: p.lat, lon: p.lon });
+      st.gps = { lat: p.lat, lon: p.lon };
+      choosePlace({ name: r?.name || 'Your location', detail: r?.detail || '', lat: p.lat, lon: p.lon }, true);
     } catch (e) { setStatus(e.message, true); }
   });
 

@@ -9,6 +9,12 @@ A web app that helps you pick the best lure and technique for the fish you're af
 
 It recommends a lure, colour, depth, speed and how to fish it, with two backups and an 18-hour bite forecast.
 
+A **Where to fish** map shows your lake on satellite imagery with:
+- the depth contours where your fish should be right now (from Ontario's lake depth surveys, 10,000+ lakes)
+- the shore the wind is blowing into, where baitfish get pushed
+- up to three numbered starting spots, where that depth meets a steep drop-off or the windy shore
+- fish sanctuaries (no fishing) nearby
+
 For **Ontario** it also shows whether your species is **in season today**, the **catch limits** (sport and conservation licence), **size limits**, and any **lake-specific exceptions or fish sanctuaries** near you, for your Fisheries Management Zone (FMZ).
 
 > Always check the official regulations before you keep a fish. This app is a guide, not legal advice.
@@ -37,6 +43,8 @@ Opening `index.html` directly from disk won't work, because browsers block loadi
 | Weather | [Open-Meteo](https://open-meteo.com) | Free, no key |
 | Lake search | [OpenStreetMap Nominatim](https://nominatim.org) | Free; please keep usage light (one search at a time) |
 | Which zone you're in | Land Information Ontario, Fisheries Management Zone layer | Queried by your coordinates |
+| Lake outlines and depth contours | Land Information Ontario, Bathymetry Index and Bathymetry Line layers | Approximate, never for navigation |
+| Map tiles | Esri World Imagery, OpenStreetMap | Map drawn with [Leaflet](https://leafletjs.com) |
 | Seasons and limits | [Ontario Fishing Regulations Summary](https://www.ontario.ca/document/ontario-fishing-regulations-summary), 2026 | Transcribed into `data/ontario/fmz-N.json` |
 
 Contains information licensed under the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
@@ -78,6 +86,8 @@ js/lures.js         species and lure knowledge base
 js/regs.js          season parser, limits, exception matching (pure functions)
 js/services.js      weather, place search, GPS, zone lookup
 js/draw.js          lure illustrations (SVG)
+js/map.js           "Where to fish" map (Leaflet)
+js/spots.js         wind-blown shore and suggested spots (pure functions)
 data/ontario/       2026 Ontario regulations, one file per zone
 test/               node:test unit tests
 ```

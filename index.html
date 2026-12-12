@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -52,6 +53,22 @@
         </div>
         <div class="bite" id="bite"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="band spotsec" id="whereSec" hidden>
+    <div class="wrap">
+      <h3>Where to fish</h3>
+      <p class="sub" id="mapSum"></p>
+      <div id="map" role="region" aria-label="Lake map with suggested spots"></div>
+      <div class="key" id="mapKey">
+        <span><i class="k kb"></i>Depth where fish should be now</span>
+        <span><i class="k kw"></i>Shore the wind is blowing into</span>
+        <span><i class="k kp">1</i>Suggested spots</span>
+        <span><i class="k ks"></i>Fish sanctuary, no fishing</span>
+        <span><i class="k kc"></i>Other depth lines</span>
+      </div>
+      <p class="sub small" id="mapNote"></p>
     </div>
   </section>
 
@@ -107,6 +124,7 @@
     <p><strong>Always check the official regulations before you keep a fish.</strong> Rules change, and individual lakes, rivers and sanctuaries can have their own exceptions. You need a valid Ontario fishing licence and Outdoors Card.</p>
   </div>
 </footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>
