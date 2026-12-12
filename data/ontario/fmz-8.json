@@ -1,0 +1,1976 @@
+{
+  "zone": 8,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-8",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "The following species are not present in this Zone and are closed to fishing all year: Atlantic salmon, brown trout, channel catfish, crappie, Muskellunge, Pacific salmon",
+    "FMZ 8 is part of the Northeast Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 15",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 30 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "February 15 to March 15 and third Saturday in May to September 30",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6; not more than 2 greater than 61 centimetres, of which not more than 1 greater than 86 centimetres, and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": "View these waterbodies and additional information on Fish ON-Line.",
+      "waters": [
+        {
+          "name": "Alvin Lake",
+          "lat": 49.1228,
+          "lon": -81.6439
+        },
+        {
+          "name": "Andrew Lake",
+          "lat": 48.4403,
+          "lon": -80.4825
+        },
+        {
+          "name": "Armitage Lake",
+          "lat": 48.3856,
+          "lon": -79.9053
+        },
+        {
+          "name": "Arnold Lake 6",
+          "lat": 48.2253,
+          "lon": -79.8667
+        },
+        {
+          "name": "Arrow Lake",
+          "lat": 48.3897,
+          "lon": -80.7792
+        },
+        {
+          "name": "Babs Lake",
+          "lat": 47.6772,
+          "lon": -80.7142
+        },
+        {
+          "name": "Bea Lake",
+          "lat": 48.3456,
+          "lon": -79.8658
+        },
+        {
+          "name": "Bear Lake (Duff Lake)",
+          "lat": 49.2064,
+          "lon": -81.2875
+        },
+        {
+          "name": "Bow Lake",
+          "lat": 48.3872,
+          "lon": -80.7828
+        },
+        {
+          "name": "Briere Lake 30 (McEvay Lake 30)",
+          "lat": 48.3178,
+          "lon": -80.595
+        },
+        {
+          "name": "Brinnie Lake",
+          "lat": 48.4206,
+          "lon": -79.9703
+        },
+        {
+          "name": "Burt Lake 4",
+          "lat": 48.0603,
+          "lon": -80.3572
+        },
+        {
+          "name": "Burt Lake 5",
+          "lat": 48.0708,
+          "lon": -80.3517
+        },
+        {
+          "name": "Camp 22 Lake",
+          "lat": 47.6092,
+          "lon": -83.1056
+        },
+        {
+          "name": "Canyon Lake",
+          "lat": 47.915,
+          "lon": -80.7186
+        },
+        {
+          "name": "Carlyle Lake",
+          "lat": 48.5464,
+          "lon": -79.8306
+        },
+        {
+          "name": "Charles Lake",
+          "lat": 47.8675,
+          "lon": -80.6864
+        },
+        {
+          "name": "Chown Lake 15",
+          "lat": 47.7092,
+          "lon": -80.5897
+        },
+        {
+          "name": "Collacutt Lake",
+          "lat": 47.7008,
+          "lon": -79.9989
+        },
+        {
+          "name": "Collins Lake",
+          "lat": 48.5128,
+          "lon": -79.9794
+        },
+        {
+          "name": "Cootie Lake",
+          "lat": 48.2769,
+          "lon": -80.5744
+        },
+        {
+          "name": "Deep Lake",
+          "lat": 48.5225,
+          "lon": -80.8378
+        },
+        {
+          "name": "Devil’s Punch Bowl Lake",
+          "lat": 48.7622,
+          "lon": -80.7983
+        },
+        {
+          "name": "Dewhirst Lake",
+          "lat": 48.4619,
+          "lon": -80.0092
+        },
+        {
+          "name": "Docks Lake",
+          "lat": 47.8747,
+          "lon": -81.9136
+        },
+        {
+          "name": "Dorothy Lake",
+          "lat": 48.2342,
+          "lon": -80.0078
+        },
+        {
+          "name": "Downey Lake",
+          "lat": 47.8775,
+          "lon": -83.3542
+        },
+        {
+          "name": "Driscoll Lake",
+          "lat": 48.385,
+          "lon": -79.8986
+        },
+        {
+          "name": "Else Lake",
+          "lat": 49.0172,
+          "lon": -81.1639
+        },
+        {
+          "name": "Elspeth Lake",
+          "lat": 48.2917,
+          "lon": -80.7056
+        },
+        {
+          "name": "Emerald Lake",
+          "lat": 48.8728,
+          "lon": -81.1319
+        },
+        {
+          "name": "Eno Lake",
+          "lat": 49.11,
+          "lon": -80.4614
+        },
+        {
+          "name": "Fade Lake",
+          "lat": 48.5628,
+          "lon": -80.1481
+        },
+        {
+          "name": "Ferguson Lake",
+          "lat": 48.2564,
+          "lon": -80.0433
+        },
+        {
+          "name": "Fisher Lake",
+          "lat": 48.5931,
+          "lon": -80.8842
+        },
+        {
+          "name": "Flyline Lake",
+          "lat": 47.6031,
+          "lon": -83.0722
+        },
+        {
+          "name": "Gale Lake",
+          "lat": 48.165,
+          "lon": -80.2458
+        },
+        {
+          "name": "Garrison Lake",
+          "lat": 48.4831,
+          "lon": -80.0042
+        },
+        {
+          "name": "Gary Lake",
+          "lat": 47.5906,
+          "lon": -81.4289
+        },
+        {
+          "name": "George Lake",
+          "lat": 47.5208,
+          "lon": -81.8606
+        },
+        {
+          "name": "Gerry Lake",
+          "lat": 47.9717,
+          "lon": -80.7167
+        },
+        {
+          "name": "Giunta Lake",
+          "lat": 48.3781,
+          "lon": -79.8967
+        },
+        {
+          "name": "Green Lake",
+          "lat": 48.5736,
+          "lon": -80.8728
+        },
+        {
+          "name": "Greenock Lake",
+          "lat": 48.3092,
+          "lon": -80.7342
+        },
+        {
+          "name": "Grey Lake",
+          "lat": 48.2919,
+          "lon": -80.5794
+        },
+        {
+          "name": "Harvey Lake",
+          "lat": 47.6053,
+          "lon": -83.0819
+        },
+        {
+          "name": "Heart Lake",
+          "lat": 48.5775,
+          "lon": -80.8842
+        },
+        {
+          "name": "Hewitt Lake",
+          "lat": 48.5131,
+          "lon": -80.0286
+        },
+        {
+          "name": "Holster Lake",
+          "lat": 48.2686,
+          "lon": -80.7403
+        },
+        {
+          "name": "Hope Lake",
+          "lat": 48.3794,
+          "lon": -81.4383
+        },
+        {
+          "name": "Hornet Lake 42",
+          "lat": 47.8636,
+          "lon": -81.9056
+        },
+        {
+          "name": "Hutch Lake",
+          "lat": 48.3208,
+          "lon": -80.7211
+        },
+        {
+          "name": "Imperial Lake",
+          "lat": 48.4911,
+          "lon": -79.8083
+        },
+        {
+          "name": "Island Lake",
+          "lat": 48.7956,
+          "lon": -80.5572
+        },
+        {
+          "name": "James Lake",
+          "lat": 47.8778,
+          "lon": -80.6856
+        },
+        {
+          "name": "Jessup Lake",
+          "lat": 48.2678,
+          "lon": -80.5717
+        },
+        {
+          "name": "John Lake",
+          "lat": 47.8806,
+          "lon": -80.7264
+        },
+        {
+          "name": "June Lake",
+          "lat": 48.4869,
+          "lon": -80.8358
+        },
+        {
+          "name": "Kidney Lake",
+          "lat": 49.2428,
+          "lon": -81.3106
+        },
+        {
+          "name": "Knothole Lake",
+          "lat": 47.7119,
+          "lon": -81.4611
+        },
+        {
+          "name": "La Violette Lake",
+          "lat": 48.5628,
+          "lon": -80.8614
+        },
+        {
+          "name": "Lake 1 - Ivanhoe Township",
+          "lat": 48.1281,
+          "lon": -82.5264
+        },
+        {
+          "name": "Lake 2 (A Lake) - Somme Township",
+          "lat": 47.6744,
+          "lon": -81.8589
+        },
+        {
+          "name": "Lake 3 (Tahill Lake) - Somme Township",
+          "lat": 47.6797,
+          "lon": -81.8614
+        },
+        {
+          "name": "Lake 4 - Silk Township",
+          "lat": 48.0589,
+          "lon": -82.5258
+        },
+        {
+          "name": "Lake 5 - Teetzel Township",
+          "lat": 49.4953,
+          "lon": -82.3197
+        },
+        {
+          "name": "Lake 9 - Ivanhoe Township",
+          "lat": 48.1439,
+          "lon": -82.5217
+        },
+        {
+          "name": "Lake 9 - Middleboro Township",
+          "lat": 47.8558,
+          "lon": -81.8061
+        },
+        {
+          "name": "Lake 9 - Teetzel Township",
+          "lat": 49.5139,
+          "lon": -82.3303
+        },
+        {
+          "name": "Lake 10 - Teetzel Township",
+          "lat": 49.5236,
+          "lon": -82.3292
+        },
+        {
+          "name": "Lake 11 - Pearce Township",
+          "lat": 49.585,
+          "lon": -82.3197
+        },
+        {
+          "name": "Lake 15 - Nimitz Township",
+          "lat": 47.6417,
+          "lon": -83.1403
+        },
+        {
+          "name": "Lake 36B - Somme Township",
+          "lat": 47.6864,
+          "lon": -81.8686
+        },
+        {
+          "name": "Lake 42 - Ivanhoe Township",
+          "lat": 48.0989,
+          "lon": -82.5297
+        },
+        {
+          "name": "Lake 50 - Ivanhoe Township",
+          "lat": 48.07,
+          "lon": -82.5233
+        },
+        {
+          "name": "Lake 52 - Ivanhoe Township",
+          "lat": 48.0619,
+          "lon": -82.5258
+        },
+        {
+          "name": "Lake 53 - Ivanhoe Township",
+          "lat": 48.0617,
+          "lon": -82.5231
+        },
+        {
+          "name": "Lake 56 - English Township",
+          "lat": 48.0242,
+          "lon": -81.2869
+        },
+        {
+          "name": "Lake 64 - Guilfoyle Township",
+          "lat": 49.8206,
+          "lon": -82.3303
+        },
+        {
+          "name": "Lake 68 - Guilfoyle Township",
+          "lat": 49.8303,
+          "lon": -82.3333
+        },
+        {
+          "name": "Lake 222412 - Reeves Township",
+          "lat": 48.2214,
+          "lon": -82.0481
+        },
+        {
+          "name": "Leatherleaf Lake",
+          "lat": 47.675,
+          "lon": -83.1919
+        },
+        {
+          "name": "Little Club Lake",
+          "lat": 48.4603,
+          "lon": -80.8136
+        },
+        {
+          "name": "Little Elephant Head 23 Lake",
+          "lat": 47.5786,
+          "lon": -81.3867
+        },
+        {
+          "name": "Little Gibson Lake",
+          "lat": 48.4519,
+          "lon": -80.8169
+        },
+        {
+          "name": "Mall Lake",
+          "lat": 48.3417,
+          "lon": -79.8833
+        },
+        {
+          "name": "Matti Lake",
+          "lat": 47.8047,
+          "lon": -83.1447
+        },
+        {
+          "name": "Maurice Lake",
+          "lat": 47.87,
+          "lon": -80.6906
+        },
+        {
+          "name": "McCulloch Lake",
+          "lat": 48.5164,
+          "lon": -80.0839
+        },
+        {
+          "name": "McEvay Lake 18",
+          "lat": 48.2917,
+          "lon": -80.6536
+        },
+        {
+          "name": "Mearow Lake",
+          "lat": 47.7617,
+          "lon": -80.1036
+        },
+        {
+          "name": "Midway Lake",
+          "lat": 48.1669,
+          "lon": -82.4844
+        },
+        {
+          "name": "Milligan Lake",
+          "lat": 48.6303,
+          "lon": -80.1267
+        },
+        {
+          "name": "Moon Lake",
+          "lat": 47.6717,
+          "lon": -81.0608
+        },
+        {
+          "name": "Mountain Lake",
+          "lat": 47.8269,
+          "lon": -80.1667
+        },
+        {
+          "name": "Neannin Lake",
+          "lat": 47.7844,
+          "lon": -81.375
+        },
+        {
+          "name": "Neezin Lake",
+          "lat": 47.8189,
+          "lon": -81.3525
+        },
+        {
+          "name": "Nelson Lake",
+          "lat": 48.2378,
+          "lon": -79.8753
+        },
+        {
+          "name": "Packsack Lake",
+          "lat": 48.8392,
+          "lon": -80.2869
+        },
+        {
+          "name": "Pall Lake",
+          "lat": 48.3489,
+          "lon": -79.8842
+        },
+        {
+          "name": "Partridge Lake",
+          "lat": 48.6972,
+          "lon": -81.0161
+        },
+        {
+          "name": "Pearl Lake",
+          "lat": 47.8672,
+          "lon": -81.8836
+        },
+        {
+          "name": "Pothole 6",
+          "lat": 48.4758,
+          "lon": -79.9994
+        },
+        {
+          "name": "Potvin Lake",
+          "lat": 48.2975,
+          "lon": -80.5858
+        },
+        {
+          "name": "Price Lake",
+          "lat": 49.1231,
+          "lon": -81.6414
+        },
+        {
+          "name": "Ramey Lake",
+          "lat": 48.3006,
+          "lon": -79.8869
+        },
+        {
+          "name": "Ray Lake",
+          "lat": 47.4847,
+          "lon": -81.8625
+        },
+        {
+          "name": "Regis Lake",
+          "lat": 47.76,
+          "lon": -83.2417
+        },
+        {
+          "name": "Roger Lake (Chester Lake 34)",
+          "lat": 47.5172,
+          "lon": -81.8606
+        },
+        {
+          "name": "Round Lake",
+          "lat": 48.4828,
+          "lon": -80.8361
+        },
+        {
+          "name": "Rozon Lake",
+          "lat": 48.2631,
+          "lon": -79.88
+        },
+        {
+          "name": "Scotties Lake 48",
+          "lat": 47.6706,
+          "lon": -81.2131
+        },
+        {
+          "name": "Seahorse Lake",
+          "lat": 48.3125,
+          "lon": -79.8803
+        },
+        {
+          "name": "Sigs Lake",
+          "lat": 47.6936,
+          "lon": -80.6889
+        },
+        {
+          "name": "Sootheran Lake",
+          "lat": 47.7761,
+          "lon": -83.3497
+        },
+        {
+          "name": "South Triple Lake",
+          "lat": 48.4383,
+          "lon": -80.8039
+        },
+        {
+          "name": "Strong Lake",
+          "lat": 47.99,
+          "lon": -80.705
+        },
+        {
+          "name": "Sullivan Lake",
+          "lat": 48.2778,
+          "lon": -79.7061
+        },
+        {
+          "name": "Susanne Lake",
+          "lat": 47.6011,
+          "lon": -81.8628
+        },
+        {
+          "name": "Tailleurs Lake",
+          "lat": 49.0589,
+          "lon": -81.2081
+        },
+        {
+          "name": "Taylor Lake 43",
+          "lat": 47.8664,
+          "lon": -81.9058
+        },
+        {
+          "name": "Thackeray Lake 9",
+          "lat": 48.3958,
+          "lon": -79.8992
+        },
+        {
+          "name": "Thrasher Lake",
+          "lat": 48.3589,
+          "lon": -79.8744
+        },
+        {
+          "name": "Tracy Lake",
+          "lat": 49.2672,
+          "lon": -81.2967
+        },
+        {
+          "name": "Trotter Lake",
+          "lat": 47.9642,
+          "lon": -81.9339
+        },
+        {
+          "name": "Vannier Lake",
+          "lat": 48.3036,
+          "lon": -79.8828
+        },
+        {
+          "name": "Verte Lake",
+          "lat": 48.8835,
+          "lon": -81.1244
+        },
+        {
+          "name": "Wanatangua Lake",
+          "lat": 47.6283,
+          "lon": -81.4564
+        },
+        {
+          "name": "Wee Lake",
+          "lat": 47.9533,
+          "lon": -81.9186
+        },
+        {
+          "name": "Whopper Lake",
+          "lat": 47.825,
+          "lon": -81.8778
+        },
+        {
+          "name": "Wine Lake",
+          "lat": 47.8189,
+          "lon": -81.8731
+        },
+        {
+          "name": "Wiskin Lake",
+          "lat": 49.1992,
+          "lon": -81.2911
+        },
+        {
+          "name": "Wolverton Lake",
+          "lat": 48.2756,
+          "lon": -80.7331
+        },
+        {
+          "name": "Wright’s Lake",
+          "lat": 47.8333,
+          "lon": -81.8931
+        },
+        {
+          "name": "Wuskwi Lake",
+          "lat": 47.8428,
+          "lon": -83.2328
+        },
+        {
+          "name": "Yarrow Lake 10",
+          "lat": 47.8944,
+          "lon": -80.6925
+        },
+        {
+          "name": "Yarrow Lake 19",
+          "lat": 47.9025,
+          "lon": -80.7308
+        }
+      ]
+    },
+    {
+      "species": "Lake Trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": "View these waterbodies and additional information on Fish ON-Line.",
+      "waters": [
+        {
+          "name": "Blue Lake",
+          "lat": 49.1872,
+          "lon": -81.2714
+        },
+        {
+          "name": "Clearwater Lake",
+          "lat": 48.6881,
+          "lon": -80.995
+        },
+        {
+          "name": "Crawfish Lake",
+          "lat": 48.8556,
+          "lon": -81.1197
+        },
+        {
+          "name": "Doucette Lake",
+          "lat": 48.9142,
+          "lon": -80.6408
+        },
+        {
+          "name": "Duck Lake",
+          "lat": 49.3394,
+          "lon": -82.3594
+        },
+        {
+          "name": "Elmer Lake",
+          "lat": 47.8786,
+          "lon": -80.8336
+        },
+        {
+          "name": "Eva Lake (Clear Lake)",
+          "lat": 49.2528,
+          "lon": -82.2283
+        },
+        {
+          "name": "Flipper Lake",
+          "lat": 48.8283,
+          "lon": -80.275
+        },
+        {
+          "name": "Jerry Lake",
+          "lat": 49.5203,
+          "lon": -80.3242
+        },
+        {
+          "name": "Ketchini Lake",
+          "lat": 47.8503,
+          "lon": -81.9072
+        },
+        {
+          "name": "Kwitosse Lake",
+          "lat": 47.785,
+          "lon": -81.3811
+        },
+        {
+          "name": "Laidlaw Lake",
+          "lat": 48.9344,
+          "lon": -81.7972
+        },
+        {
+          "name": "Laughton Lake (Lake 15F-47)",
+          "lat": 49.2511,
+          "lon": -80.7294
+        },
+        {
+          "name": "Long Lake",
+          "lat": 47.8161,
+          "lon": -80.1375
+        },
+        {
+          "name": "Lulu Lake",
+          "lat": 48.3289,
+          "lon": -79.8811
+        },
+        {
+          "name": "Macfie Lake",
+          "lat": 47.7492,
+          "lon": -81.3964
+        },
+        {
+          "name": "Mary Lake",
+          "lat": 48.8919,
+          "lon": -80.8292
+        },
+        {
+          "name": "Miller Lake",
+          "lat": 47.6608,
+          "lon": -80.7233
+        },
+        {
+          "name": "Mistango Lake",
+          "lat": 49.1231,
+          "lon": -80.4533
+        },
+        {
+          "name": "Nansen Lake",
+          "lat": 49.2483,
+          "lon": -82.2264
+        },
+        {
+          "name": "Nellie Lake",
+          "lat": 48.7953,
+          "lon": -80.7928
+        },
+        {
+          "name": "Nettie Lake",
+          "lat": 48.2219,
+          "lon": -79.9892
+        },
+        {
+          "name": "Paddy Lake",
+          "lat": 48.8828,
+          "lon": -81.1375
+        },
+        {
+          "name": "Pallet Lake",
+          "lat": 48.8467,
+          "lon": -81.1169
+        },
+        {
+          "name": "Pearce 24 Lake",
+          "lat": 49.6553,
+          "lon": -82.3061
+        },
+        {
+          "name": "Perry Lake",
+          "lat": 48.5281,
+          "lon": -80.1061
+        },
+        {
+          "name": "Pine Lake",
+          "lat": 49.2428,
+          "lon": -79.9075
+        },
+        {
+          "name": "Rancourt Lake",
+          "lat": 49.08,
+          "lon": -81.2092
+        },
+        {
+          "name": "Return Lake",
+          "lat": 48.9894,
+          "lon": -81.7786
+        },
+        {
+          "name": "Secret Lake 38",
+          "lat": 47.7822,
+          "lon": -81.6964
+        },
+        {
+          "name": "Semple Lake",
+          "lat": 48.0011,
+          "lon": -81.3
+        },
+        {
+          "name": "Sibbald Lake",
+          "lat": 48.8086,
+          "lon": -80.5753
+        },
+        {
+          "name": "Smith Lake",
+          "lat": 49.9086,
+          "lon": -81.9933
+        },
+        {
+          "name": "Star Lake",
+          "lat": 49.3567,
+          "lon": -81.7889
+        },
+        {
+          "name": "Starvation Lake",
+          "lat": 49.4122,
+          "lon": -80.4553
+        },
+        {
+          "name": "Sunny Lake",
+          "lat": 48.1611,
+          "lon": -80.5333
+        },
+        {
+          "name": "Traill Lake",
+          "lat": 48.8569,
+          "lon": -80.3064
+        },
+        {
+          "name": "Wendigo Lake",
+          "lat": 47.87,
+          "lon": -79.6992
+        },
+        {
+          "name": "Zinger Lake",
+          "lat": 49.4236,
+          "lon": -80.7431
+        }
+      ]
+    },
+    {
+      "species": "Northern pike",
+      "title": null,
+      "season": null,
+      "limits": "S-2; not more than 1 greater than 71 centimetres and C-1; must be less than 71 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Kesagami Lake",
+          "lat": 50.3258,
+          "lon": -80.24
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": null,
+      "limits": "S-2 and C-2; none between 35-55 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Porcupine Lake",
+          "lat": 48.485,
+          "lon": -81.1881
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Blanche River - Marquis Township",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Blanche River and its tributaries - including the Moose, Wright, Pontleroy and St. Jean Baptiste creeks, and the Englehart, Larder and Misema rivers, and the Wabi River and tributaries",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Commando Lake - Glackmeyer Township",
+      "lat": 49.0667,
+      "lon": -81.0167,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Saturday before second Sunday in February and September 16 to December 31"
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from second Sunday in February to September 15",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Edgar Lake",
+      "lat": 50.3667,
+      "lon": -80.3833,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and November 1 to December 31"
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-2; not more than 1 greater than 71 centimetres, and C-1; must be less than 71 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Groundhog River (The Pot) - Beardmore and Tucker Townships",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 15 to July 15"
+        }
+      ]
+    },
+    {
+      "name": "Groundhog River - Reeves, Melrose, Strachan, Montcalm and Poulett Townships, from the bridge on Highway 101, downstream to the mouth of the Nat River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake sturgeon",
+          "season": "open from January 1 to April 14 and July 1 to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Groundhog River - Keith Township, between the base of the Horwood Dam downstream to where it enters Groundhog Lake",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Labyrinth Lake - including that part of Waterhen Creek downstream from the Access Road Bridge",
+      "lat": 48.2294,
+      "lon": -79.5217,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Northern pike",
+          "season": "open from January 1 to April 15 and third Friday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Smallmouth bass",
+          "season": "open from January 1 to April 15 and Friday before fourth Saturday in June to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": "open from January 1 to March 31 and third Friday in May to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Little Abitibi River - McQuibban and Sangster Townships, from boundary between the two townships to a line at longitude 80°36′30″ W",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Little Abitibi River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 15 to June 30 in the following areas: Little Abitibi River - McQuibban Township, from Pierre Lake Road to part of Pierre Lake lying east of longitude 80°39′30″ W; Little Abitibi River and Montreuil Lake - Swartman Township, between northern narrows of Pierre Lake to portion lying east of longitude 80°47′ W"
+        }
+      ]
+    },
+    {
+      "name": "Big Club Lake - Bond and Macklem Townships",
+      "lat": 48.4625,
+      "lon": -80.8108,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Esker Lake Provincial Park - all lakes in or partially in the park",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Lake 57 - Timmins Township",
+      "lat": 48.2961,
+      "lon": -80.6747,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Nayowin Lake - Burrows Township",
+      "lat": 47.7908,
+      "lon": -81.3775,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Pack Can Lake - Garrison Township",
+      "lat": 48.465,
+      "lon": -79.9914,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Pallet Lake - Nordica Township",
+      "lat": 48.2681,
+      "lon": -80.6514,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Alexander Lake - McEvay Township",
+      "lat": 48.2833,
+      "lon": -80.5833,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Big Club Lake",
+      "lat": 48.4625,
+      "lon": -80.8108,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lake 57",
+      "lat": 48.2833,
+      "lon": -80.6667,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Nayowin Lake",
+      "lat": 47.7908,
+      "lon": -81.3775,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Pack Can Lake",
+      "lat": 48.465,
+      "lon": -79.9914,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Pallet Lake",
+      "lat": 48.2753,
+      "lon": -80.6514,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Commando Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Saturday before second Sunday in February and September 16 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Larder Lake - Hearst, McFadden, McVittie and McGarry Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Anthead Lake",
+      "lat": 49.9667,
+      "lon": -80.6667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Bateman Lake - Tomlinson Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Bill’s Lake",
+      "lat": 50.1167,
+      "lon": -80.6,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Bounce Lake",
+      "lat": 49.8,
+      "lon": -80.7,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Brayley Lake - Blakelock Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Burnt Lake",
+      "lat": 49.7,
+      "lon": -80.55,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Deluxe Lake",
+      "lat": 49.8667,
+      "lon": -80.75,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Echo Lake",
+      "lat": 50.0,
+      "lon": -80.6,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Edgar Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Esker Lake",
+      "lat": 49.8333,
+      "lon": -80.75,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Floodwood Lake - Tweed and Blakelock Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "French Lake",
+      "lat": 49.65,
+      "lon": -80.5,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Hill’s Lake - Cochrane District",
+      "lat": 49.8833,
+      "lon": -80.5667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Keith Lake (Walter’s Lake)",
+      "lat": 49.75,
+      "lon": -80.6333,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Larry Lake",
+      "lat": 49.7333,
+      "lon": -80.5667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Lauzon Lake",
+      "lat": 49.8167,
+      "lon": -80.8,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Little Wakwayowkastic Lake",
+      "lat": 49.8167,
+      "lon": -80.55,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Louise Lake (Choppa Lake)",
+      "lat": 49.8333,
+      "lon": -80.6,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Magiskan Lake - Blakelock Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Marsh Lake",
+      "lat": 49.9667,
+      "lon": -80.6,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "McParlon Lake",
+      "lat": 50.15,
+      "lon": -80.7,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Mego Lake - Blakelock Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Mikwam Lake - Blakelock Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Moose Lake",
+      "lat": 49.6667,
+      "lon": -80.5667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Moving Rock Lake",
+      "lat": 49.8167,
+      "lon": -80.6333,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Nettogami Lake",
+      "lat": 50.2167,
+      "lon": -80.5667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "North Choppa Lake",
+      "lat": 49.85,
+      "lon": -80.5833,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "North French Lake",
+      "lat": 49.75,
+      "lon": -80.6333,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "North Unknown Lake",
+      "lat": 49.8,
+      "lon": -80.6833,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Partridge Lake",
+      "lat": 50.4,
+      "lon": -80.3167,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Payntouk Lake - Tomlinson Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Piyagoskogau Lake",
+      "lat": 50.2333,
+      "lon": -80.4167,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Pot Hole Lake",
+      "lat": 50.1333,
+      "lon": -80.6667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Rainy Lake",
+      "lat": 50.0833,
+      "lon": -80.6,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Sand Lake",
+      "lat": 49.7333,
+      "lon": -80.7167,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Snare Lake - Newman Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "South Choppa Lake",
+      "lat": 49.8167,
+      "lon": -80.6167,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "South West Kesagami Lake",
+      "lat": 50.2833,
+      "lon": -80.3833,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Steve’s Lake",
+      "lat": 50.0833,
+      "lon": -80.6333,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Today Lake",
+      "lat": 49.85,
+      "lon": -80.6833,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Tomorrow Lake",
+      "lat": 49.9167,
+      "lon": -80.6833,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Twopeak Lake - Newman Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Unknown Lake",
+      "lat": 49.7833,
+      "lon": -80.65,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Verana Lake",
+      "lat": 49.8167,
+      "lon": -80.55,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "West Choppa Lake",
+      "lat": 49.8333,
+      "lon": -80.6333,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Yesterday Lake",
+      "lat": 49.8333,
+      "lon": -80.7167,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Yesterday River Lake",
+      "lat": 49.8167,
+      "lon": -80.7667,
+      "dates": "January 1 to Friday before third Saturday in May and November 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Blanche River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Borden Lake - Borden Township, waters east of a line drawn from a point on the south shore at 47°51′23″ N , 83°13′25″ W to a point on the north shore at 47°51′55″ N , 83°13′32″ W",
+      "lat": 47.8564,
+      "lon": -83.2236,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Borden Lake - Cochrane Township, waters north of a line drawn from a point at the east shore at 47°51′58″ N , 83°16′55″ W to a point on the west shore at 47°51′58″ N , 83°17′25″ W",
+      "lat": 47.8661,
+      "lon": -83.2819,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Chapleau River (Kebsquasheshing River) - Chapleau Township, from the centerline of the C.P.R. track upstream for 100 metres and downstream for 300 metres",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Crooked Creek System - Marquis, Blain, and Eby Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Duckbreast and Groves Lakes - beginning at the narrowing of the south end of Duckbreast Lake (47°40′ N , 81°38′ W ), continuing in a southerly direction through the creek and extending 100 m into the north end of Groves Lake (47°38′ N , 81°36′ W ), encompassing the waters locally known as Spruce Lake",
+      "lat": 47.6667,
+      "lon": -81.6333,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Firth Creek (Spawning Creek) - Milner Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Floodwood River - McQuibban Township, the part of the river within McQuibban Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Groundhog River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Horwood Lake - Dale Township, from a point on the Woman River 1 kilometre upstream from its confluence with the Rush River, downstream to Horwood Lake and all waters of Horwood Lake within Dale Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Horwood Lake - Horwood and Keith Townships, Cornice Creek downstream from the Keith Township boundary to Horwood Lake including all waters of Horwood Lake within 2 kilometres of the Cornice Creek mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Horwood Lake - Horwood Township, from the outflow of Great Pike Lake downstream to Horwood Lake and including all waters of Horwood Lake within 300 metres of the creek mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Horwood Lake - Horwood Township, Marl Creek downstream from the Horwood Township boundary to Horwood Lake and including all waters of Horwood Lake within 1.8 kilometres of the Marl Creek mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Horwood Lake - Horwood Township, Swayze River downstream from the Horwood Township boundary to Horwood Lake and including all waters of Horwood Lake within 800 metres of the Swayze River mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Horwood Lake - Keith Township, the portion known as Hoodoo Lake or Hoodoo Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Kapakita Creek - Maisonville Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Kenogaming Lake - Kenogaming Township, from the outflow of Kaneki Lake downstream to Kenogaming Lake and including the waters of the adjacent bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Little Abitibi Lake - McQuibban Township, waters in the northern part of the lake within McQuibban Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Little Abitibi River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Mattagami River - Gouin and Hassard Townships, between the dam at Kenogamissi Falls to a point on the Kenogamissi Lake at approximately (48°02′ N , 81°32′30″ W )",
+      "lat": 48.0333,
+      "lon": -81.5417,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mattagami River - Mahaffy Township, lying between the Lower Sturgeon hydro dam and downstream to the northern boundary of Mahaffy Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mattagami River - Mountjoy Township, from the face of Sandy Falls power dam downstream to the boundary of Mountjoy Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mesomikenda Lake - waters known as the West Arm - Somme and Neville Townships including waters of the Somme River in Neville Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Michiwakenda Lake - from the outflow of Okawakenda Lake downstream to Michiwakenda Lake and including the waters of the northwest bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Minisinakwa Lake - from the northern point of the first island at the mouth of the Makami River (47°40′ N , 81°45′ W ) continuing north for 13 kilometres to 100 metres north of the top of the falls on the Makami River (47°46′ N , 81°46′ W )",
+      "lat": 47.6667,
+      "lon": -81.75,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Minisinakwa Lake - from Benneweis Bay (47°34′ N , 81°43′ W ) and continuing west for 3 kilometres up Benneweis Creek to the first small pond excluding the unnamed Lake (47°34′ N , 81°44′ W )",
+      "lat": 47.5667,
+      "lon": -81.7167,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Minisinakwa River - Noble, Togo and Mattagami Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mollie River - Champagne Township, Territorial District of Sudbury",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mons Creek (Hay Creek) - Usnac Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Nabakwasi River - all waters east of the power transmission line to the mouth of the Opikinimika River and upstream to the outflow of Ola Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Nabakwasi River - from the outflow of Nabakwasi Lake downstream to the confluence with the Minisinakwa River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Nebskwashi River - Chapleau Township, from Highway 129 downstream to a narrowing of the river at 47°49′34″ N , 83°23′36″ W",
+      "lat": 47.8261,
+      "lon": -83.3933,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Opasatika River, Crow Creek, Wolfe Creek, Montcalm Creek, and South Crow Creek - McCrea Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Opishing Lake - Hillary Township, waters of Kamiskotia River and Opishing Lake between Highway 101 and first narrows on Opishing Lake at latitude 48°14′06″ N",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Porcupine River - from 200 metres upstream of the old N.R. Crossing on the South Porcupine River downstream to Porcupine Lake and all waters within 200 metres of the river mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Twenty-Six Mile Creek - Robb and Turnbull Townships, between Kamiskotia Lake and Christmas Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Waterhen Creek - Ossian Township, from Waterhen Lake to the mouth of the creek as it flows into Labyrinth Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Departure Lake and Poplar Rapids River - Haggart Township, lying south of a line from a point on the west shore of Departure Lake at 49°13′22″ N , 81°48′22″ W and the peninsula on the east shore at 49°13′44″ N , 81°48′11″ W and the inflow of the Poplar Rapids River upstream to the first rapids, including 500 metres of Sydere Creek measured upstream from the mouth where it enters the Poplar Rapids River",
+      "lat": 49.2228,
+      "lon": -81.8061,
+      "dates": "April 1 to June 30",
+      "text": null
+    },
+    {
+      "name": "Little Abitibi River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 15 to June 30",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Thorning River - from the mouth of the river at Harris Lake upstream to the junction of the first creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 15 to June 30",
+      "text": null
+    },
+    {
+      "name": "Groundhog River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 15 to July 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Wakusimi River - Griffin, Seaton and Lisgar Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "from day after Labour Day to December 31",
+      "text": null
+    }
+  ]
+}

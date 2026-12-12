@@ -3,7 +3,7 @@
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 const DAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-const NTH = { first: 1, '1st': 1, second: 2, '2nd': 2, third: 3, '3rd': 3, fourth: 4, '4th': 4, last: -1 };
+const NTH = { 1: 1, 2: 2, 3: 3, 4: 4, first: 1, '1st': 1, second: 2, '2nd': 2, third: 3, '3rd': 3, fourth: 4, '4th': 4, last: -1 };
 
 // Local-date helpers (never toISOString: dates here are calendar days, not instants).
 const day = (y, m, d) => new Date(y, m, d);
@@ -20,7 +20,7 @@ function nthWeekday(year, month, weekday, n) {
 
 // Resolve one date phrase for a given year. Returns a Date or null if not understood.
 export function resolveDate(text, year) {
-  let t = text.trim().toLowerCase().replace(/\s+/g, ' ');
+  let t = text.trim().toLowerCase().replace(/\s+/g, ' ').replace(/^the /, '');
   if (t === 'labour day') return nthWeekday(year, 8, 1, 1);
   let ld = t.match(/^last day (?:in|of) (\w+)$/);
   if (ld && MONTHS.includes(ld[1])) return day(year, MONTHS.indexOf(ld[1]) + 1, 0);
@@ -31,7 +31,7 @@ export function resolveDate(text, year) {
     const back = (ref.getDay() - DAYS.indexOf(m[1]) + 7) % 7 || 7;
     return day(ref.getFullYear(), ref.getMonth(), ref.getDate() - back);
   }
-  m = t.match(/^(first|1st|second|2nd|third|3rd|fourth|4th|last) (\w+) (?:in|of) (\w+)$/);
+  m = t.match(/^(first|1st|second|2nd|third|3rd|fourth|4th|last|[1-4]) (\w+) (?:in|of) (\w+)$/);
   if (m && DAYS.includes(m[2]) && MONTHS.includes(m[3])) return nthWeekday(year, MONTHS.indexOf(m[3]), DAYS.indexOf(m[2]), NTH[m[1]]);
   m = t.match(/^(\w+) (\d{1,2})$/);
   if (m && MONTHS.includes(m[1])) return day(year, MONTHS.indexOf(m[1]), +m[2]);

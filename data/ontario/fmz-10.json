@@ -1,0 +1,2541 @@
+{
+  "zone": 10,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-10",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "All lakes on Manitoulin Island are a part of Zone 10 except South Bay (Zone 13) and Lake Wolsey (Zone 14).",
+    "There are some regulatory exemptions in place on Manitoulin Island. Please go to Manitoulin Island - inland waters under Exceptions to Zone 10 Regulations.",
+    "All waters north of Highway 17 and all waters west of where the east bank of the Serpent River crosses Highway 17 are open year-round for largemouth and smallmouth bass.",
+    "FMZ 10, with the exception of Cockburn Island, Michipicoten Island, St. Joseph Island and Manitoulin Island, is part of the Northeast Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to Labour Day",
+          "limits": "S-2; not more than 1 greater than 40 centimetres, and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to November 30",
+          "limits": "S-6 and C-3"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 122 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6; not more than 1 greater than 61 centimetres, none greater than 86 centimetres, and C-2; none greater than 61 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to the third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; none greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": "View these waterbodies and additional information on Fish ON-Line.",
+      "waters": [
+        {
+          "name": "Annie Lake",
+          "lat": 47.2769,
+          "lon": -81.3833
+        },
+        {
+          "name": "Antoine Lake",
+          "lat": 47.8956,
+          "lon": -84.8431
+        },
+        {
+          "name": "Barager’s Lake",
+          "lat": 47.4558,
+          "lon": -81.4164
+        },
+        {
+          "name": "Betts Lake",
+          "lat": 47.1228,
+          "lon": -81.2822
+        },
+        {
+          "name": "Beulah Lake",
+          "lat": 47.2669,
+          "lon": -81.3961
+        },
+        {
+          "name": "Big Beaver Lake (South Odin Lake)",
+          "lat": 47.1014,
+          "lon": -81.2511
+        },
+        {
+          "name": "Boot Lake",
+          "lat": 47.61,
+          "lon": -80.9472
+        },
+        {
+          "name": "Brilliant Lake",
+          "lat": 46.6764,
+          "lon": -84.1506
+        },
+        {
+          "name": "Broder Lake 23",
+          "lat": 46.3967,
+          "lon": -80.9572
+        },
+        {
+          "name": "Brown’s Lake (Lampman 39)",
+          "lat": 47.1594,
+          "lon": -81.2231
+        },
+        {
+          "name": "Camp Lake",
+          "lat": 47.1164,
+          "lon": -81.2956
+        },
+        {
+          "name": "Caput Lake",
+          "lat": 47.5567,
+          "lon": -81.2058
+        },
+        {
+          "name": "Crane Lake",
+          "lat": 47.6114,
+          "lon": -80.4417
+        },
+        {
+          "name": "Crystal Lake",
+          "lat": 47.1433,
+          "lon": -81.3019
+        },
+        {
+          "name": "Daniel Lake",
+          "lat": 47.2081,
+          "lon": -81.3897
+        },
+        {
+          "name": "Dwyer Lake",
+          "lat": 46.6508,
+          "lon": -80.4014
+        },
+        {
+          "name": "Eli Lake",
+          "lat": 47.2275,
+          "lon": -81.4069
+        },
+        {
+          "name": "Felix Lake (Lake 28)",
+          "lat": 47.2117,
+          "lon": -81.4011
+        },
+        {
+          "name": "Finn Lake",
+          "lat": 46.6481,
+          "lon": -84.2694
+        },
+        {
+          "name": "Franks Lake",
+          "lat": 46.8997,
+          "lon": -83.5064
+        },
+        {
+          "name": "Gay Lake",
+          "lat": 47.5961,
+          "lon": -81.1464
+        },
+        {
+          "name": "Hook Lake",
+          "lat": 47.5906,
+          "lon": -81.1458
+        },
+        {
+          "name": "Ingrid Lake 20",
+          "lat": 47.3083,
+          "lon": -81.3894
+        },
+        {
+          "name": "Jackson Lake",
+          "lat": 46.5942,
+          "lon": -80.6189
+        },
+        {
+          "name": "Jarvis Lake 9",
+          "lat": 46.6744,
+          "lon": -84.1608
+        },
+        {
+          "name": "Jen Lake",
+          "lat": 47.2939,
+          "lon": -81.4019
+        },
+        {
+          "name": "Jones Lake",
+          "lat": 46.9067,
+          "lon": -83.4842
+        },
+        {
+          "name": "Kaufman Lake",
+          "lat": 46.6706,
+          "lon": -84.1769
+        },
+        {
+          "name": "Lake 6 (Clem’s Lake) - Beulah Township",
+          "lat": 47.2411,
+          "lon": -81.4075
+        },
+        {
+          "name": "Lake 6 - Garibaldi Township",
+          "lat": 47.4236,
+          "lon": -81.4161
+        },
+        {
+          "name": "Lake 7",
+          "lat": 47.3786,
+          "lon": -81.4447
+        },
+        {
+          "name": "Lake 8",
+          "lat": 47.7303,
+          "lon": -83.3861
+        },
+        {
+          "name": "Lake 16 (Heerschap Lake)",
+          "lat": 47.295,
+          "lon": -81.4175
+        },
+        {
+          "name": "Lake 27 (Hydro Lake)",
+          "lat": 47.1881,
+          "lon": -81.2642
+        },
+        {
+          "name": "Lake 33 (Weasel Lake)",
+          "lat": 47.1756,
+          "lon": -81.0128
+        },
+        {
+          "name": "Lake 48",
+          "lat": 47.2464,
+          "lon": -81.3778
+        },
+        {
+          "name": "Lake 58",
+          "lat": 47.6719,
+          "lon": -83.4803
+        },
+        {
+          "name": "Lake 59",
+          "lat": 47.6736,
+          "lon": -83.4883
+        },
+        {
+          "name": "Lake 64 (Little Jens Lake)",
+          "lat": 47.2917,
+          "lon": -81.3936
+        },
+        {
+          "name": "Laurence Lake",
+          "lat": 46.9119,
+          "lon": -83.4994
+        },
+        {
+          "name": "Lawson Lake 15",
+          "lat": 47.8206,
+          "lon": -83.7358
+        },
+        {
+          "name": "Leta Lake",
+          "lat": 47.6594,
+          "lon": -80.6503
+        },
+        {
+          "name": "Little Beaver Lake",
+          "lat": 47.0992,
+          "lon": -81.2561
+        },
+        {
+          "name": "Lue Lake",
+          "lat": 47.1333,
+          "lon": -81.2886
+        },
+        {
+          "name": "Mike Lake",
+          "lat": 47.5897,
+          "lon": -83.1386
+        },
+        {
+          "name": "Mile Lake",
+          "lat": 47.4236,
+          "lon": -80.8197
+        },
+        {
+          "name": "Monday Lake",
+          "lat": 47.2497,
+          "lon": -81.4069
+        },
+        {
+          "name": "Moonshine Lake",
+          "lat": 47.2478,
+          "lon": -82.1114
+        },
+        {
+          "name": "Outpost 6",
+          "lat": 47.1731,
+          "lon": -81.0553
+        },
+        {
+          "name": "Pat Lake - MacMurchy Township",
+          "lat": 47.5944,
+          "lon": -81.1514
+        },
+        {
+          "name": "Pat Lake - Nimitz Township",
+          "lat": 47.5933,
+          "lon": -83.1386
+        },
+        {
+          "name": "Paul Lake",
+          "lat": 47.4583,
+          "lon": -81.8767
+        },
+        {
+          "name": "Pheasant Lake",
+          "lat": 47.3089,
+          "lon": -81.4114
+        },
+        {
+          "name": "Phyl’s Lake",
+          "lat": 47.4864,
+          "lon": -82.9894
+        },
+        {
+          "name": "Red Bark Lake",
+          "lat": 47.5747,
+          "lon": -83.2347
+        },
+        {
+          "name": "Roadhouse Lake 19",
+          "lat": 47.6222,
+          "lon": -80.5106
+        },
+        {
+          "name": "Roadhouse Lake 20",
+          "lat": 47.6181,
+          "lon": -80.4836
+        },
+        {
+          "name": "Seagull Lake",
+          "lat": 47.1642,
+          "lon": -81.2172
+        },
+        {
+          "name": "Stripcut Lake",
+          "lat": 47.5481,
+          "lon": -82.9803
+        },
+        {
+          "name": "Suzuki Lake",
+          "lat": 47.2672,
+          "lon": -81.3792
+        },
+        {
+          "name": "Tower Lake",
+          "lat": 47.2769,
+          "lon": -82.1214
+        },
+        {
+          "name": "Tremble Lake",
+          "lat": 47.4692,
+          "lon": -80.9175
+        },
+        {
+          "name": "Twin Lake South",
+          "lat": 47.4675,
+          "lon": -81.4419
+        },
+        {
+          "name": "Walroth Lake",
+          "lat": 47.4569,
+          "lon": -81.4383
+        },
+        {
+          "name": "White Bark Lake",
+          "lat": 47.5764,
+          "lon": -83.2286
+        },
+        {
+          "name": "Wiener Lake",
+          "lat": 47.6786,
+          "lon": -83.4092
+        },
+        {
+          "name": "Wrench Lake",
+          "lat": 47.1133,
+          "lon": -81.1567
+        }
+      ]
+    },
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-1 and C-0; must be greater than 55 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Moss Lake",
+          "lat": 46.6503,
+          "lon": -84.1572
+        },
+        {
+          "name": "Lost Loon Lake",
+          "lat": 46.6814,
+          "lon": -84.1403
+        }
+      ]
+    },
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "fourth Saturday in April to Labour Day",
+      "limits": "S-1 and C-0; must be greater than 56 centimetres",
+      "text": "All tributaries to Lake Superior in Zone 10 described as follows:",
+      "waters": [
+        {
+          "name": "That portion of the Montreal River (in Zone 9) downstream from the falls",
+          "lat": 47.238,
+          "lon": -84.6449
+        },
+        {
+          "name": "Batchewana River - downstream from the falls",
+          "lat": 46.987,
+          "lon": -84.5241
+        },
+        {
+          "name": "Chippewa River - downstream from the falls",
+          "lat": 46.9299,
+          "lon": -84.4254
+        },
+        {
+          "name": "Carp River - downstream from the road crossing (46°57′43.09″ N , 84°35′2.16″ W ) where the Carp River Weir Road (east bank of the river) fords the river and joins the Carp Road (west bank of the river)",
+          "lat": 46.962,
+          "lon": -84.5839
+        },
+        {
+          "name": "Harmony River - downstream from the hydro line crossing the river",
+          "lat": 46.8508,
+          "lon": -84.3483
+        },
+        {
+          "name": "From the boundary between Zone 7 and Zone 10 to the north shore of the Montreal River, all tributaries downstream from the first falls, rapids, dams or lakes or the entire stream if there are no falls, rapids, dams or lakes",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-2 and C-1; not more than 1 greater than 40 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Maquon Lake - Stone Township",
+          "lat": 47.6994,
+          "lon": -84.6464
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-2 and C-1; no size limit",
+      "text": null,
+      "waters": [
+        {
+          "name": "Azure Lake",
+          "lat": 47.46,
+          "lon": -81.8694
+        },
+        {
+          "name": "Bass Lake",
+          "lat": 46.2211,
+          "lon": -82.8981
+        },
+        {
+          "name": "Bellows Lake (Horseshoe Lake)",
+          "lat": 46.3189,
+          "lon": -82.3406
+        },
+        {
+          "name": "Blackies Lake",
+          "lat": 47.4486,
+          "lon": -81.4394
+        },
+        {
+          "name": "Cedar Lake (Lake 56)",
+          "lat": 47.2133,
+          "lon": -80.8619
+        },
+        {
+          "name": "Elizabeth Lake",
+          "lat": 46.2442,
+          "lon": -81.6339
+        },
+        {
+          "name": "Geneva Lake",
+          "lat": 46.7644,
+          "lon": -81.5419
+        },
+        {
+          "name": "Gowganda Lake",
+          "lat": 47.6383,
+          "lon": -80.7831
+        },
+        {
+          "name": "Isabel Lake (Beauty Lake)",
+          "lat": 47.535,
+          "lon": -80.6028
+        },
+        {
+          "name": "Jerry Lake",
+          "lat": 47.5869,
+          "lon": -81.1492
+        },
+        {
+          "name": "Kecil Lake",
+          "lat": 46.2594,
+          "lon": -82.2992
+        },
+        {
+          "name": "Lake 34 (Plier Lake)",
+          "lat": 47.2847,
+          "lon": -80.9647
+        },
+        {
+          "name": "Loon Lake",
+          "lat": 46.2122,
+          "lon": -81.7081
+        },
+        {
+          "name": "Memoir Lake",
+          "lat": 47.5044,
+          "lon": -82.9817
+        },
+        {
+          "name": "Miller Lake",
+          "lat": 47.6603,
+          "lon": -80.7239
+        },
+        {
+          "name": "Mount Lake",
+          "lat": 46.6753,
+          "lon": -82.7308
+        },
+        {
+          "name": "Ortona Lake (Tee Lake)",
+          "lat": 46.4967,
+          "lon": -82.2356
+        },
+        {
+          "name": "Rocky Island Lake",
+          "lat": 46.9183,
+          "lon": -83.0228
+        },
+        {
+          "name": "Shoofly Lake",
+          "lat": 47.2264,
+          "lon": -81.3792
+        },
+        {
+          "name": "Upper Island Lake (Island Lake)",
+          "lat": 46.6739,
+          "lon": -84.2531
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Broker Lake",
+          "lat": 46.1453,
+          "lon": -80.9961
+        },
+        {
+          "name": "Fraleck Lake",
+          "lat": 46.9144,
+          "lon": -80.8825
+        },
+        {
+          "name": "George Lake - Killarney Provincial Park",
+          "lat": 46.0289,
+          "lon": -81.3978
+        },
+        {
+          "name": "Kakakise Lake - Killarney Provincial Park",
+          "lat": 46.0633,
+          "lon": -81.3208
+        },
+        {
+          "name": "Lower Matagamasi Lake",
+          "lat": 46.8389,
+          "lon": -80.4844
+        },
+        {
+          "name": "Peter Lake",
+          "lat": 46.4917,
+          "lon": -83.8736
+        },
+        {
+          "name": "Stouffer Lake",
+          "lat": 47.0686,
+          "lon": -80.6831
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "February 15 to March 15 and third Saturday in May to Labour Day",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Avery Lake",
+          "lat": 47.1439,
+          "lon": -81.2328
+        },
+        {
+          "name": "Barnet Lake",
+          "lat": 47.1811,
+          "lon": -81.1775
+        },
+        {
+          "name": "Burwash Lake",
+          "lat": 47.1294,
+          "lon": -81.0461
+        },
+        {
+          "name": "Chrysler Lake",
+          "lat": 47.4711,
+          "lon": -81.1075
+        },
+        {
+          "name": "Edna Lake",
+          "lat": 47.0789,
+          "lon": -81.2292
+        },
+        {
+          "name": "Flagg (47°47′33″ N , 84°17′51″ W ) and Gould lakes (47°48′33″ N , 84°17′07″ W ) and all connecting waters and tributaries - District of Algoma",
+          "lat": 47.7925,
+          "lon": -84.2975
+        },
+        {
+          "name": "Lake 44",
+          "lat": 47.1806,
+          "lon": -81.0939
+        },
+        {
+          "name": "Lake 65 - Valin Township",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lake 79 - Valin Township",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Leask Lake",
+          "lat": 47.2108,
+          "lon": -81.0886
+        },
+        {
+          "name": "Little Burwash Lake",
+          "lat": 47.1325,
+          "lon": -81.0919
+        },
+        {
+          "name": "Little Chiblow Lake",
+          "lat": 46.3569,
+          "lon": -83.1325
+        },
+        {
+          "name": "Little Prune Lake",
+          "lat": 47.1806,
+          "lon": -81.1072
+        },
+        {
+          "name": "Meteor Lake",
+          "lat": 47.3025,
+          "lon": -81.3986
+        },
+        {
+          "name": "Neault Lake",
+          "lat": 47.2106,
+          "lon": -80.9872
+        },
+        {
+          "name": "Pilon Lake",
+          "lat": 46.4956,
+          "lon": -82.4008
+        },
+        {
+          "name": "Prune Lake",
+          "lat": 47.1886,
+          "lon": -81.1289
+        },
+        {
+          "name": "Scotia Lake",
+          "lat": 47.0722,
+          "lon": -81.3775
+        },
+        {
+          "name": "Tikamaganda Lake",
+          "lat": 47.5081,
+          "lon": -84.17
+        },
+        {
+          "name": "Welcome Lake",
+          "lat": 47.0947,
+          "lon": -83.6356
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "third Saturday in May to Labour Day",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Bell Lake - Goschen Township, Killarney Provincial Park",
+          "lat": 46.1272,
+          "lon": -81.2092
+        },
+        {
+          "name": "Johnnie Lake - Carlyle Township, Killarney Provincial Park",
+          "lat": 46.0981,
+          "lon": -81.2314
+        }
+      ]
+    },
+    {
+      "species": "Largemouth and smallmouth bass combined",
+      "title": null,
+      "season": "open all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "All waters north of Highway 17 and all waters west of where the east bank of the Serpent River crosses Highway 17",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Muskellunge",
+      "title": null,
+      "season": null,
+      "limits": "S-1; must be greater than 137 centimetres, and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Echo River and Echo Lake (46°33'36\" N , 83°58'28\" W. ) – downstream from the dam (46°34'27\" N , 83°56'07\" W. ) to Zone 14",
+          "lat": 46.56,
+          "lon": -83.9744
+        },
+        {
+          "name": "Mississagi River – downstream from the dam at Red Rock Lake to Zone 14",
+          "lat": 46.3156,
+          "lon": -83.2908
+        },
+        {
+          "name": "Serpent River – downstream from Highway 17 to Zone 14",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thessalon River – downstream from Rydal Dam to Zone 14",
+          "lat": 46.3653,
+          "lon": -83.7419
+        },
+        {
+          "name": "Wanapitae River – downstream of Sturgeon Chutes to the French River",
+          "lat": 46.0719,
+          "lon": -80.8306
+        }
+      ]
+    },
+    {
+      "species": "Rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "Bob Lake 29",
+          "lat": 47.6014,
+          "lon": -81.155
+        },
+        {
+          "name": "Bridget Lake",
+          "lat": 47.8953,
+          "lon": -84.8572
+        },
+        {
+          "name": "Broder Lake 23",
+          "lat": 46.3967,
+          "lon": -80.9572
+        },
+        {
+          "name": "Bud Lake 20",
+          "lat": 47.4639,
+          "lon": -81.8653
+        },
+        {
+          "name": "Coyne Lake",
+          "lat": 47.4075,
+          "lon": -81.4178
+        },
+        {
+          "name": "Deer Lake",
+          "lat": 46.7875,
+          "lon": -83.8919
+        },
+        {
+          "name": "Dobie Lake",
+          "lat": 47.6006,
+          "lon": -80.8186
+        },
+        {
+          "name": "Felix Lake (Lake 28)",
+          "lat": 47.2117,
+          "lon": -81.4011
+        },
+        {
+          "name": "Groom Lake",
+          "lat": 47.1133,
+          "lon": -81.2992
+        },
+        {
+          "name": "Horne Lake",
+          "lat": 46.3908,
+          "lon": -82.6492
+        },
+        {
+          "name": "Jackson Lake",
+          "lat": 46.5942,
+          "lon": -80.6189
+        },
+        {
+          "name": "Malbeuf Lake",
+          "lat": 46.8075,
+          "lon": -80.8711
+        },
+        {
+          "name": "Margaret Lake",
+          "lat": 47.2708,
+          "lon": -81.3819
+        },
+        {
+          "name": "Minnow Lake",
+          "lat": 46.5394,
+          "lon": -82.7278
+        },
+        {
+          "name": "Moon Lake",
+          "lat": 46.6711,
+          "lon": -82.6608
+        },
+        {
+          "name": "Moose Lake",
+          "lat": 47.5511,
+          "lon": -80.6067
+        },
+        {
+          "name": "Prospect Lake",
+          "lat": 46.3728,
+          "lon": -83.4767
+        },
+        {
+          "name": "Rainbow Lake",
+          "lat": 46.3683,
+          "lon": -83.4964
+        },
+        {
+          "name": "Robertson Lake (Mud Lake)",
+          "lat": 46.7839,
+          "lon": -84.2622
+        },
+        {
+          "name": "Sandplains Lake",
+          "lat": 47.5233,
+          "lon": -80.6642
+        },
+        {
+          "name": "Twentythree Lake",
+          "lat": 46.5447,
+          "lon": -82.6964
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "La Cloche Lake - Harrow Township",
+          "lat": 46.1342,
+          "lon": -82.0442
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": null,
+      "limits": "S-1 and C-0; must be greater than 50 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Gough Lake (Birch Lake) - Gough Township",
+          "lat": 46.3006,
+          "lon": -81.975
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "All of the waters within the boundaries and all of the waters of which a portion falls within the boundaries of the geographic Townships of Schembri and Scriven in the Territorial District of Sudbury and Way-White, Wlasy, Bracci and Tupper in the Territorial District of Algoma, excepting those portions of Government Creek and Sawmill Creek in Tupper Townships in the Territorial District of Algoma from the centreline of Highway 17 to the shore of Lake Superior (Refer to Government Creek and Sawmill Creek for additional fish sanctuary restrictions )",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to February 14 and March 16 to Friday before third Saturday in May and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Biscotasi Lake",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Closed to angling for all species from April 1 to June 15 in the following areas: 100 metres east and west of the centre point of the C.P.R. Hogsback Channel trestle (Lillie Township) and 200 metres north and south of the railway tracks; 100 metres east and west of the centre point of the C.P.R. trestle (Margaret Township) and 200 metres north and south of the railway tracks; from the eastern most Ramsey Dam (47°11′03″ N , 82°10′06″ W ) extending downstream 500 metres"
+        }
+      ]
+    },
+    {
+      "name": "Blue Jay Creek - from bridge on Concession 4 (Tehkummah Township), downstream to the mouth of Blue Jay Creek on Lake Huron",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 1 to Friday before second Saturday in May and September 25 to October 31"
+        }
+      ]
+    },
+    {
+      "name": "Blue Jay Creek - Tehkummah Township",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "name": "Carol Lake",
+      "lat": 47.5686,
+      "lon": -84.6228,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish Sanctuary - no fishing from January 1 to July 31 and October 16 to December 31"
+        },
+        {
+          "species": "Aurora Trout",
+          "season": "open from August 1 to October 15",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Aurora Trout",
+          "season": null,
+          "limits": "S-1 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "East Goulais River - from Laughing Lake (46°56'57\" N , 83°40'29\" W ) (Menard Township) to the Goulais River (46°52'15\" N , 83°58'43\" W )",
+      "lat": 46.9492,
+      "lon": -83.6747,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial flies may be used"
+        }
+      ]
+    },
+    {
+      "name": "French River - those waters north of Highway 64 and west of Highway 69 starting at the Highway 69 bridge on the French River and proceeding downstream to Georgian Bay including all connected waters within the boundaries of the French River Provincial Park",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-4 and C-2; any size",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": "open January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1, must be greater than 137 centimetres and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": "open January 1 to 3 Sunday in March and third Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4; not more than 1 greater than 61 centimetres, none greater than 86 centimetres, C-2; none greater than 61 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 43 and 60 centimetres, not more than 1 greater than 60 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Garden River - from Ranger Lake (46°52'12\" N , 83°34'37\" W ) to Garden Lake (46°45'21\" N , 83°41'55\" W )",
+      "lat": 46.87,
+      "lon": -83.5769,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial flies may be used"
+        }
+      ]
+    },
+    {
+      "name": "Gong Lake - Handleman Township",
+      "lat": 47.07,
+      "lon": -83.5361,
+      "rules": [
+        {
+          "species": "Brook trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-2 and C-1; not more than 1 greater than 40 centimetres",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to Labour Day",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Goulais River (Whitman Dam to Lake Superior)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1, must be greater than 137 centimetres, C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": "open January 1 to March 31 and July 1 to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Greenhorn Lake - Jarvis Township",
+      "lat": 46.6647,
+      "lon": -84.1256,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to July 31 and October 16 to December 31"
+        },
+        {
+          "species": "Aurora trout",
+          "season": "open from August 1 to October 15",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Aurora trout",
+          "season": null,
+          "limits": "S-1, C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Kirkpatrick Lake - Sayer and LeCaron Townships, the rivers and streams of Kirkpatrick Lake extending 800 metres from the lake and an unnamed stream connecting Robb and Elbow Lakes",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from fourth Saturday in April to May 25"
+        }
+      ]
+    },
+    {
+      "name": "Kirkpatrick Lake (Blue Lake) - Sayer and LeCaron Townships",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Lake 21",
+      "lat": 47.6228,
+      "lon": -80.9528,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish Sanctuary - no fishing from January 1 to July 31 and October 16 to December 31"
+        },
+        {
+          "species": "Aurora Trout",
+          "season": "open from August 1 to October 15",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Aurora Trout",
+          "season": null,
+          "limits": "S-1 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Manitoulin Island - inland waters including Cockburn Island (check exceptions to Zone 10 regulations for lake specific restrictions)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-2 and C-1; no size limit",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from January 1 to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": "open from January 1 to March 31 and third Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Rainbow trout",
+          "season": "open from fourth Saturday in April to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Yellow perch",
+          "season": "open from January 1 to March 31 and third Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-25; possession limit of 50, and C-12; possession limit of 25",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "McGovern Lake - Olsen Township",
+      "lat": 47.0958,
+      "lon": -84.3417,
+      "rules": [
+        {
+          "species": "Brook trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-2 and C-1; not more than 1 greater than 40 centimetres",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to Labour Day",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Pancake Lake - Kincaid Township",
+      "lat": 47.0719,
+      "lon": -84.6156,
+      "rules": [
+        {
+          "species": "Brook trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-2 and C-1; not more than 1 greater than 40 centimetres",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to Labour Day",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Sorley Lake",
+      "lat": 46.4597,
+      "lon": -82.4761,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish Sanctuary - no fishing from January 1 to July 31 and October 16 to December 31"
+        },
+        {
+          "species": "Aurora Trout",
+          "season": "open from August 1 to October 15",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Aurora Trout",
+          "season": null,
+          "limits": "S-1 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Spanish River - downstream from the Highway 6 bridge and the Aux Sables River from its confluence at the Spanish River upstream to Highway 17",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Spanish River - Town of Espanola, the waters extending from the dam at Domtar Incorporated to the Highway 6 bridge",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Spanish River - downstream from Espanola excluding Gagans Pond (Victoria Township)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Solo Creek and Thor Lake - Territorial District of Sudbury, the waters of Solo Creek and Thor Lake from the C.N.R. bridge on Solo Creek north to Thor Lake",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 15 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Thor and Edna Lakes - from a line 90 degrees due north and another line 90 degrees due east from the center of the island situated on Edna Lake (47°05′ N , 81°13′ W ), at the mouth of the Vermilion River north through the river 400 metres into Thor Lake (47°09′ N , 81°18′ W )",
+      "lat": 47.0833,
+      "lon": -81.2167,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 15 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Thor Lake - Frechette Township",
+      "lat": 47.1347,
+      "lon": -81.2811,
+      "rules": [
+        {
+          "species": "Lake trout",
+          "season": "open from February 15 to March 15 and third Saturday in May to Labour Day",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Dwyer Lake",
+      "lat": 46.6508,
+      "lon": -80.4014,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Lake 2 - Nahwegezhic Township",
+      "lat": 47.0467,
+      "lon": -83.7908,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Lake 24 - Gaudry Township",
+      "lat": 47.0664,
+      "lon": -83.7917,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Lake Superior Provincial Park and the surrounding Townships of Redsky and Restoule (except Anjigami Lake), Roy, Stoney, Sugananaqueb, Barnes, Beaudin, Bullock, Cannard, Greenwood, Grootenboer, Labonte, and Larson, Home and Peever north of the Montreal River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Poem Lake",
+      "lat": 47.0536,
+      "lon": -83.795,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Saddle Lake",
+      "lat": 46.9528,
+      "lon": -83.7881,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    },
+    {
+      "name": "Sill Lake",
+      "lat": 46.7733,
+      "lon": -84.2497,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Acid Lake - Killarney Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Barron Lake - Stobie Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Batchawana Lake - Norberg Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Bonhomme Lake - Aylmer Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Bowland Lake - Howey Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Burke Lake - Killarney Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Caswell Lake - Aylmer Township",
+      "lat": 46.8667,
+      "lon": -80.75,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Chief Lake - Tilton and Broder Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Colin Scott Lake- McCarthy Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "David Lake - Hansen and Goschen Townships, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Davis Lake - McConnell Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Dewdney Lake - Mackelcan Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Edna Lake - McCarthy Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Elboga Lake - Muldrew Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Foy Lake - Foy Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Franks Lake-Mackelcan Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Grace Lake - Curtin Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Great Mountain Lake - Hansen Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Killarney Lake - Killarney Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lake 27 - Kelly Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lake 37 - Aylmer Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Little Turkey Lake - Wishart Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lumsden Lake - Killarney Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Marjorie Lake - McConnell Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Nellie Lake - Roosevelt Township, Killarney Provincial Park",
+      "lat": 46.1333,
+      "lon": -81.5167,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Norway Lake - Killarney and Carlyle Townships, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "O.S.A. Lake - Killarney Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Potvin Lake - Kelly Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Rand Lake - Bowell Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Ruth-Roy Lake - Carlyle Township, Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Silvester Lake - Mackelcan Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Spanish River",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Teardrop Lake - Killarney Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "White Oak Lake - Tilton Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "White Pine Lake - McLeod Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "White Rock Lake - McNie Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Whitefish Channel (Whitefish Creek) - City of Sault Ste. Marie, between St. Mary’s Island and Whitefish Island",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Wishart Lake - Wishart Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Wolf Lake - Mackelcan Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Geographic Townships of Schembri and Scriven in the Territorial District of Sudbury and Way-White, Wlasy, Bracci and Tupper in the Territorial District of Algoma",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before third Saturday in May and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Conacher Lake - Shingwaukonce Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Darragh Lake - Otter Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Duval Lake - Slievert Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Elbow Lake (Onedee Lake) - Sayer Township",
+      "lat": 46.65,
+      "lon": -83.1333,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Horner Lake - Shingwaukonce Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Kirkpatrick Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Primeau Lake - Shingwaukonce Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Robb Lake - Sayer Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Townline Lake - Sayer Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "White Bear Lake - Sayer Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Carol Lake - Beulah Township",
+      "lat": 47.5686,
+      "lon": -84.6228,
+      "dates": "January 1 to July 31 and October 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Lake 21 - Tyrrell Township",
+      "lat": 47.6228,
+      "lon": -80.9528,
+      "dates": "January 1 to July 31 and October 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Sorley Lake - Buckles Township",
+      "lat": 46.4597,
+      "lon": -82.4761,
+      "dates": "January 1 to July 31 and October 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Government Creek and tributaries - Tupper Township, except the portion between centre of Highway 17 and Lake Superior Shore",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to June 15 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Sawmill Creek and tributaries - Tupper Township, except the portion between centre of Highway 17 and Lake Superior Shore",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to February 14 and March 16 to June 15 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Kukagami Lake - Davis, Kelly, Rahbun and Scadding Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Nelson Lake - Bowell Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Basswood Lake (Wakwekobi Lake) - Day, Gladstone and Kirkwood Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Chiblow Lake - Montgomery, Patton, Scarfe and Juillette Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Helenbar Lake - Hembruff Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Big Horseshoe Lake - LeCaron Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Spanish River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Bobowash Lake - Raimbault Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Dollyberry Lake - Beange and Raimbault Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Ezma Lake - Nicholas Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Flack Lake - Raimbault Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Fullerton Lake (Lanark Lake) - Raimbault Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Gibberry Lake - Beange and Raimbault Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Jim Christ Lake - Raimbault Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Kirk Lake - LeCaron Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Rawhide Lake - Viel and Piche Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Samreid Lake - Raimbault Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Semiwite Lake - Hembruff and Raimbault Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": null
+    },
+    {
+      "name": "Greenhorn Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from January 1 to July 31 and October 16 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Blue Jay Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May and September 25 to October 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Manitou River - from the bridge on the Government Road (Tehkummah Township) downstream to the mouth of the Manitou River at Michael’s Bay of Lake Huron",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May and September 25 to October 31",
+      "text": null
+    },
+    {
+      "name": "Solo Creek and Thor Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "March 15 to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Thor and Edna Lakes",
+      "lat": null,
+      "lon": null,
+      "dates": "March 15 to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Vondet Lake and Vondet Creek - Shelley Township, the waters of Vondet Lake and Vondet Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "March 15 to June 15",
+      "text": null
+    },
+    {
+      "name": "Alton Creek - Peterson Township, flowing into South Old Woman River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Bar River - Laird and MacDonald Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Bass Creek - Town of Northeastern Manitoulin and the Islands, from the culvert at Highway 6 downstream to the mouth of Bass Creek at Shequiandah Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Bellevue Creek and tributaries - Vankoughnet Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Clay River - Goodwillie Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Cranberry Creek and tributaries - Fenwick and Pennefeather Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Crazy Creek - Goodwillie Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Devlin Creek - Peever Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Downey Creek and tributaries - Tilley Township, except the portion between centre of Highway 17 and Lake Superior shore",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Forte Creek - Rabazo Township, downstream of Mission Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Frater Creek - Labonte and Labelle Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Havilland Creek and tributaries - Havilland Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Jones Creek and tributaries - Tilley and Archibald Townships, except the portion between centre of Highway 17 and Lake Superior shore",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "June Creek - Giles Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Kelly Creek and tributaries - Pennefeather Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Lamon Creek and tributaries - Dennis Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Laughing Creek - Peever Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mamainse Creek and tributaries - within the A. McDonnel Mining location and the North Montreal (Sand Bay) Mining location except the portion between centre of Highway 17 and Lake Superior shore",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Metheany Creek - Slater Township, between Highway 17 and Lake Superior",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mica Bay Creek and tributaries - Kincaid Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Montreal River (flowing into Lake Superior) and Indian River - McParland Township, from 300 metres out from the river mouth to the northern boundary of McParland Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Montreal River (flowing into Lake Superior) at Jeff Creek - Loach Township, from 250 metres out from creek mouth to 2.6 kilometres up creek (at top of rapids)",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Montreal River and Bunny Creek - McParland Township, from 400 metres south of the mouth of Bunny Creek northeast 600 metres east of the creek mouth and Bunny Creek upstream 800 metres to top of first rapids",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Muldrew Bay - Onaping Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Nagasin Lake - Caouette and Caverly Townships, all of Bland Bay, Fagus Bay, and Bird Bath Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Nebskwashi River and Highbrush Lake - Caverly Township, from a point on the Nebskwashi River at 47°43′11″ N , 83°34′23″ W northeast to a line drawn between the west shore of Highbrush Lake at 47°44′11″ N , 83°33′13″ W and a point on the southeast shore at 47°44′00″ N , 83°32′44″ W",
+      "lat": 47.7197,
+      "lon": -83.5731,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Noisy Creek - Dulhut Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Northland Creek - Deroche Township, Highway 556 to the Goulais River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Perry Creek and tributaries - Gaudette Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Probyn Creek and tributaries - Fenwick Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Rainbow Creek and tributaries - Hodgins Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Ronnie’s Creek - Labelle Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Salter Creek - LaRonde Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Sheppard Creek and tributaries - Deroche Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Silver Creek and tributaries - Hodgins Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Stokely Creek and tributaries - Vankoughnet Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Stony Creek and tributaries - Hodgins Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Taylor Creek and tributaries - Vankoughnet Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Thielman Creek and tributaries - Pennefeather Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Unnamed Creek - Bray Township, at Gargantua Harbour of Lake Superior",
+      "lat": 47.5667,
+      "lon": -84.9667,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Wanapitei River - The waters of that part of the Wanapitei River from the outer wall of the northernmost Bailey bridge (Fraleck Township) to the site of the abandoned Poupore Bridge at the mouth of the Wanapitei River (Rathbun Township)",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Wenebegon Lake and River - Langlois and Lynch Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Whitman Creek - Daumont and Gaudette Townships, between Devil’s Lake (Deil Lake) and the Goulais River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Kirkpatrick Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 25",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Banana Lake - Dalmas Township",
+      "lat": null,
+      "lon": null,
+      "dates": "August 24 to December 31",
+      "text": null
+    },
+    {
+      "name": "Kagawong River - Billings Township, from the bridge on Highway 540 downstream to the bridge on Henry Street in the Village of Kagawong",
+      "lat": null,
+      "lon": null,
+      "dates": "September 25 to October 31",
+      "text": null
+    },
+    {
+      "name": "Mindemoya River - Carnarvon Township, from the bridge on Highway 551/542 downstream to the bridge on Highway 551",
+      "lat": null,
+      "lon": null,
+      "dates": "September 25 to October 31",
+      "text": null
+    }
+  ]
+}

@@ -1,0 +1,1239 @@
+{
+  "zone": 5,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-5",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "Holders of non-Canadian resident recreational fishing licences who are camping on Crown land may not take fish in excess of the conservation catch and possession limits.",
+    "Rainbow smelt may not be used as bait or possessed for use as bait.",
+    "The following species are not present in this Zone and are closed to fishing all year: Atlantic salmon, Channel catfish, Pacific salmon",
+    "FMZ 5 is part of the Northwest Bait Management Zone ( BMZ ).",
+    "Conservation Fishing Licence limits must be followed when camping on Crown land in portions of Zone 5 (that is, within shaded area on map ).",
+    "The Zone-wide daily catch and retain limits and possession limits for walleye and sauger combined and lake trout is different for non-Canadian residents than for Ontario and Canadian residents.",
+    "Non-Canadian residents shall not possess more fish on board the vessel they are angling from than the applicable daily limit for that species."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-10 and C-5"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": "Ontario and Canadian residents",
+          "season": "January 1 to September 30",
+          "limits": "S-2; not more than 1 greater than 56 centimetres from September 1 to September 30, and C-1; no size limit"
+        },
+        {
+          "label": "Non-Canadian residents",
+          "season": "January 1 to September 30",
+          "limits": "Daily catch and retain limit: S-1 and C-1, no size limit; Possession limit: S-2, not more than 1 greater than 56 centimetres from September 1 to September 30, and C-1, no size limit"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-4 and C-2; must be less than 35 centimetres from January 1 to June 30"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 102 centimetres and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-4 and C-2; none greater than 75 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": "Ontario and Canadian residents",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        {
+          "label": "Non-Canadian residents",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "Daily catch and retain limit: S-2 and C-2; not more than 1 greater than 46 centimetres; Possession limit: S-4 and C-2; not more than 1 greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Lake trout",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": "Centre for Northern Forest Ecosystem Research Lakes: contact Atikokan work centre for more information",
+      "waters": [
+        {
+          "name": "Lake 20",
+          "lat": 49.1294,
+          "lon": -92.1386
+        },
+        {
+          "name": "Lake 26",
+          "lat": 49.1231,
+          "lon": -92.1444
+        },
+        {
+          "name": "Lake 39",
+          "lat": 49.095,
+          "lon": -92.1656
+        },
+        {
+          "name": "Lake 42 (research lakes)",
+          "lat": 49.0847,
+          "lon": -92.16
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Seahorse Lake",
+          "lat": 49.1008,
+          "lon": -93.3008
+        }
+      ]
+    },
+    {
+      "species": "Muskellunge",
+      "title": null,
+      "season": null,
+      "limits": "S-1; must be greater than 122 centimetres and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Burditt Lake",
+          "lat": 48.9536,
+          "lon": -93.7786
+        },
+        {
+          "name": "Despair Lake",
+          "lat": 48.8753,
+          "lon": -93.6594
+        },
+        {
+          "name": "Esox Lake",
+          "lat": 49.1006,
+          "lon": -93.265
+        },
+        {
+          "name": "Feather Lake (Quill Lake) - Pipestone Chain",
+          "lat": 49.0064,
+          "lon": -93.7075
+        },
+        {
+          "name": "Footprint Lake",
+          "lat": 48.9003,
+          "lon": -93.6083
+        },
+        {
+          "name": "Lower Manitou Lake",
+          "lat": 49.2542,
+          "lon": -92.9886
+        },
+        {
+          "name": "Manomin Lake",
+          "lat": 48.8667,
+          "lon": -93.7203
+        },
+        {
+          "name": "Meggisi Lake",
+          "lat": 49.2844,
+          "lon": -92.5819
+        },
+        {
+          "name": "Pipestone Lake - Pipestone Chain",
+          "lat": 49.0833,
+          "lon": -93.55
+        },
+        {
+          "name": "Schistose Lake",
+          "lat": 49.1547,
+          "lon": -93.605
+        },
+        {
+          "name": "Slender Lake",
+          "lat": 49.0333,
+          "lon": -93.6989
+        },
+        {
+          "name": "Weld Lake",
+          "lat": 49.0275,
+          "lon": -93.6686
+        }
+      ]
+    },
+    {
+      "species": "Muskellunge",
+      "title": null,
+      "season": null,
+      "limits": "S-1; must be greater than 137 centimetres, and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Rowan Lake",
+          "lat": 49.3167,
+          "lon": -93.55
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Dinorwic Lake (49°37′40″ N , 92°33′25″ W ) - including Minnehaha Lake (49°31′27″ N , 92°38′45″ W ) , Rock Lake (49°32′37\" N , 92°35′51\" W ) and Turtlepond Lake (49°32'43\" N , 92°36′46\" W )",
+      "lat": 49.6278,
+      "lon": -92.5569,
+      "rules": [
+        {
+          "species": "Crappie",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and Sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 46–58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and Sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2;none between 46–58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and Sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2;none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Dryberry Lake (49°32'49\" N , 93°51'00\" W ) - including Northwest Bay (48°49'47\" N , 92°42'15\" W ), Point Bay (49°34'38\" N , 93°44'01\" W ) and Point Lake (48°09'40\" N , 91°32'15\" W )",
+      "lat": 49.5469,
+      "lon": -93.85,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish or fish parts may not be possessed or used as bait from January 1 to Friday before third Saturday in May"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only barbless hooks may be used from January 1 to Friday before third Saturday in May"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-1; any size",
+          "text": "All anglers: Daily catch and retain limit"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-2; not more than 1 greater than 65 centimetres, and C-1; any size",
+          "text": "All anglers: Possession limit"
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Eagle Lake",
+      "lat": 49.7,
+      "lon": -93.2167,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "No angling at night for any species"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-1; any size",
+          "text": "All anglers: Daily catch and retain limit"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-2; not more than 1 greater than 65 centimetres, and C-1; any size",
+          "text": "All anglers: Possession limit"
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Eagle Lake - portions of Eagle Lake including Whiteclay Narrows, Brule Narrows, Niven Bay, Bunyon Lake, Godson Creek, Kekekwa Creek, Wawapus Creek, Bear Narrows, Froghead Bay, Rice Bay, Violet Lake, One Mile Rapids, Two Mile Rapids, Meridian Bay",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "name": "Experimental Lakes Area - Pine Road Area, Dryden District, Lakes 111, 189, 191, 221, 222, 223, 224, 239, 260, 305, 373, 375, 377, 378, 382, 442, 622, 623, 626 and 658",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Closed to angling all year – contact the Dryden office for more details"
+        }
+      ]
+    },
+    {
+      "name": "Kakagi Lake (Crow Lake) - Kenora District",
+      "lat": 49.2167,
+      "lon": -93.8667,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to June 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake of the Woods - all portions of Lake of the Woods excluding waters of Clearwater Bay (49°42'23\" N , 94°45'13\" W ), Deception Bay, Woodchuck Bay, Kendall Inlet, Echo Bay (49°39'00\" N , 94°53'58\" W ), Cul de Sac Lake (49°37'54\" N , 94°49'47\" W ) and Whitefish Bay (49°22'25\" N , 94°08'17\" W ), including Regina (49°24'32\" N , 94°02'13\" W ), Snake, Boot (48°43'13\" N , 93°23'05\" W ), Ghost (49°21'42\" N , 94°14'08\" W ), Brule (49°23'11\" N , 94°13'42\" W ), Devils (49°14'47\" N , 94°05'07\" W ), Atikaminike (49°14'29\" N , 94°02'36\" W ), Camp (49°15'11\" N , 94°02'26\" W ), Cloverleaf (49°25'12\" N , 94°07'58\" W ), Log (49°26'14\" N , 94°09'52\" W ), Reedy (49°25'15\" N , 94°05'27\" W ), Willow (48°36'33\" N , 92°47'13\" W ) and Sammons bays (49°23'45\" N , 93°59'28\" W ), and Knickerbocker (49°23'16\" N , 94°18'27\" W ), Louis (49°25'30\" N , 94°17'08\" W ), Cross (49°28'04\" N , 94°19'08\" W ), and Alfred inlets (49°13'34\" N , 94°07'25\" W )",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake Trout",
+          "season": null,
+          "limits": "S-0 and C-0",
+          "text": "All anglers"
+        }
+      ]
+    },
+    {
+      "name": "Lake of the Woods - including waters of the Western Peninsula, Aulneau Peninsula, Cul de Sac Lake (49°37'54\" N , 94°49'47\" W ) and an unnamed lake at 49°36′ N , 94°51′ W",
+      "lat": 49.6317,
+      "lon": -94.8297,
+      "rules": [
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-4 and C-2",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to June 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4; none between 43–70 centimetres, not more than 1 greater than 70 centimetres, and C-2; none greater than 43 centimetres",
+          "text": "Canadian and Ontario Residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2; none between 43–70 centimetres, not more than 1 greater than 70 centimetres, and C-2; none greater than 43 centimetres",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4; none between 43–70 centimetres, not more than 1 greater than 70 centimetres and C-2; none greater than 43 centimetres",
+          "text": "Non-Canadian residents: Possession limit"
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake of the Woods - Sabaskong Bay (49°09′ N , 94°09″ W ) - Godson Township, Kenora District",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "name": "Lake of the Woods - Echo Bay (49°39'00\" N , 94°53'58\" W ), Cul de Sac Lake (49°37'54\" N , 94°49'47\" W ), Clearwater Bay (49°42'23\" N , 94°45'13\" W ), Deception Bay (49°42′ N., 94°48′ W ), Woodchuck Bay (49°41′ N., 94°2′ W ) and Kendall Inlet (49°44′ N., 94°52′ W )",
+      "lat": 49.65,
+      "lon": -94.8994,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish or fish parts may not be possessed or used as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Barbless hooks only"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": null,
+          "text": "All anglers: A lake trout tag is required to catch and retain lake trout. In addition to a sport or conservation fishing licence, anglers must have a valid lake trout tag to catch and retain them from these waters."
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": null,
+          "text": "All anglers: For more information about lake trout tags or to apply for one, contact Kenora work centre."
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from third Saturday in May to September 30",
+          "limits": "S-0 and C-0 (except for tag holders)",
+          "text": "All anglers"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": null,
+          "text": "All anglers: Only 1 barbless hook may be used and for lake trout."
+        }
+      ]
+    },
+    {
+      "name": "Lake of the Woods - Whitefish Bay (49°22'25\" N , 94°08'17\" W ) - including Regina (49°24'32\" N , 94°02'13\" W ), Snake, Boot (48°43'13\" N , 93°23'05\" W ), Ghost (49°21'42\" N , 94°14'08\" W ), Brule (49°23'11\" N , 94°13'42\" W ), Devils (49°14'47\" N , 94°05'07\" W ), Atikaminike (49°14'29\" N , 94°02'36\" W ), Camp (49°15'11\" N , 94°02'26\" W ), Cloverleaf (49°25'12\" N , 94°07'58\" W ), Log (49°26'14\" N , 94°09'52\" W ), Reedy (49°25'15\" N , 94°05'27\" W ), Clipper, Willow (48°36'33\" N , 92°47'13\" W ) and Sammons bays (49°23'45\" N , 93°59'28\" W ) and Knickerbocker (49°23'16\" N , 94°18'27\" W ), Louis (49°25'30\" N , 94°17'08\" W ), Cross (49°28'04\" N , 94°19'08\" W ), Alfred inlets (49°13'34\" N , 94°07'25\" W )",
+      "lat": 49.3736,
+      "lon": -94.1381,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Possession and/or use of fish or fish parts as bait is prohibited from January 1 to Friday before third Saturday in May"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only barbless hooks may be used from January 1 to Friday before the third Saturday in May"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-1; any size",
+          "text": "All anglers: Daily catch and retain limit"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-2; not more than 1 greater than 65 centimetres, and C-1; any size",
+          "text": "All anglers: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Quetico Provincial Park",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only barbless hooks may be used"
+        }
+      ]
+    },
+    {
+      "name": "Rainy Lake",
+      "lat": 48.7222,
+      "lon": -93.2614,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 122 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-1 and C-1; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Rainy Lake - Squirrel Falls between Namakan Lake and Rainy Lake, downstream for 250 metres on the north shore and 200 metres on the south shore from the Canadian Kettle Falls Dam",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Rainy Lake Stanjikoming Bay, Big Canoe River (48°48′ N , 93°13′ W ), Falls River and Pipestone River from Stokes Bay of Rainy Lake upstream to first rapids, Little Canoe River (48°54′ N , 93°18′ W ), Crooked Narrows to Sand Island Falls of Redgut Bay, Halfway Inlet and Lost Bay, Porter Inlet of Redgut Bay, Rat River Bay from the narrows and small island at the entrance to Rat River Bay, upstream to, and including the first rapids of both the West Branch Rat River and the East Branch Rat River",
+      "lat": 48.8,
+      "lon": -93.2167,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "name": "Rainy River - from dam in Fort Frances downstream to Wheeler’s Point at Lake of the Woods",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-4 and C-2",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to June 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres",
+          "text": "Ontario and Canadian residents: from January 1 to the last day in February and third Saturday in May to December 31"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; must be less than 46 centimetres",
+          "text": "Ontario and Canadian residents: from March 1 to April 14"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": null,
+          "text": "Non-Canadian residents: season"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; not more than 1 greater than 46 centimetres",
+          "text": "Non-Canadian residents: daily catch and retain from January 1 to the last day in February, and third Saturday in May to December 31"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; must be less than 46 centimetres",
+          "text": "Non-Canadian residents: daily catch and retain from March 1 to April 14"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres",
+          "text": "Non-Canadian residents: possession limit: January 1 to the last day in February and third Saturday in May to December 31"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; must be less than 46 centimetres",
+          "text": "Non-Canadian residents: possession Limit: March 1 to April 14"
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Rainy River - from Rainy Lake downstream to the Fort Frances dam",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 122 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-1 and C-1; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Seine River System - from Kettle Point of Rainy Lake upstream to Sturgeon Falls Dam (Crilly Dam), situated immediately north of Highway 11, including Little Grassy, Grassy (48°39'53\" N , 92°43'05\" W ), Shoal, Wild Potato (48°43'00\" N , 92°28'36\" W ) and Partridge Crop Lakes (48°43'46\" N , 92°22'12\" W )",
+      "lat": 48.6647,
+      "lon": -92.7181,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 122 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-1 and C-1; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; must be between 35-45 centimetres or greater than 70 centimetres, not more than 1 greater than 70 centimetres, and sauger any size",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Shoal Lake above Ash Rapids - Kenora District",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live baitfish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-4 and C-2",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to June 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Wabigoon Lake (49°44′09″ N , 92°43′52″ W ) - including Butler Lake (49°40′24″ N , 92°39′02″ W ), Larson Lake (49°38′23″ N , 92°37′06″ W ), Mile Lake (49°40′53″ N , 92°46′43″ W ), Olsen Lake (49°39′06″ N , 92°37′47″ W ), Paulson Lake (49°37′26″ N , 92°36′54″ W ) and Trap Lake (49°39′34″ N , 92°47′19″ W )",
+      "lat": 49.7358,
+      "lon": -92.7311,
+      "rules": [
+        {
+          "species": "Crappie",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2; none between 46-58 centimetres, not more than 1 greater than 58 centimetres",
+          "text": "Non-Canadian residents: Possession limit"
+        }
+      ]
+    },
+    {
+      "name": "Wabigoon Lake - Zealand Township, 100 metres from Christie Island",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – no fishing from April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "name": "Winnipeg River System - from outflow of Lake of the Woods to the Manitoba Border including the waters of Big Sand Lake (50°06'45\" N , 94°37'54\" W ), Eaglenest Lake (50°12'35\" N , 95°08'27\" W ), English River, from the Winnipeg and English Rivers upstream to the Caribou Falls dam, Gun Lake (49°56'41\" N , 94°40'12\" W ), Hidden Lake (50°04’56“N., 94°35’58“W.), Little Sand Lake (50°02'11\" N , 94°41'05\" W ), Lost Lake (50°01’16”N., 94°39’39”W.), MacFarlane River to Ena Lake Dam (49°58'35\" N , 94°32'03\" W ), Middle Lake (49°46'54\" N , 94°36'21\" W ), Muriel Lake (49°48'40\" N , 94°40'51\" W ), Pistol Lake (49°59'49\" N , 94°42'38\" W ) and Roughrock Lake (50°06'41\" N , 94°45'56\" W ), Swan Lake (50°03'57\" N , 94°54'43\" W ) and Tetu Lake (50°10'54\" N , 95°02'18\" W )",
+      "lat": 50.1125,
+      "lon": -94.6317,
+      "rules": [
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-4 and C-2",
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to June 30",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": "open from January 1 to March 14 and third Saturday in May to December 31",
+          "limits": null,
+          "text": "All anglers"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-4 and C-2",
+          "text": "Ontario and Canadian residents"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-1",
+          "text": "Non-Canadian residents: Daily catch and retain limit"
+        },
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-1",
+          "text": "Non-Canadian residents: Possession limit"
+        },
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "must be between 35-45 centimetres",
+          "text": "All anglers"
+        },
+        {
+          "species": "Sauger",
+          "season": null,
+          "limits": "not more than 1 greater than 45 centimetres",
+          "text": "All anglers"
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-15 and C-10",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Winnipeg River (west branch) - from Norman Dam to westerly tip of Tunnel Island, thence in a southwesterly direction to the north-east survey post Lot B, Plan M33 (part of Location A16)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "name": "High Lake - Territorial District of Kenora",
+      "lat": 49.7,
+      "lon": -95.1333,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Grimshaw Lake",
+      "lat": 48.9667,
+      "lon": -93.0667,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Rainy Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Lilac Lake - between Little Vermilion Lake and Lac la Croix",
+      "lat": 48.2833,
+      "lon": -92.3667,
+      "dates": "from January 1 to May 31 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Trout Lake - between Little Vermilion Lake and Lac la Croix",
+      "lat": 48.2833,
+      "lon": -92.3333,
+      "dates": "from January 1 to May 31 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Scattergood Lake",
+      "lat": 49.2833,
+      "lon": -92.7,
+      "dates": "from January 1 to July 31 and September 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Crook Lake",
+      "lat": 49.0667,
+      "lon": -92.1333,
+      "dates": "from February 1 to June 30 and August 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Little Grey Trout Lake",
+      "lat": 49.05,
+      "lon": -92.05,
+      "dates": "from February 1 to June 30 and August 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Rutter Lake",
+      "lat": 49.0667,
+      "lon": -92.2,
+      "dates": "from February 1 to June 30 and August 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Secret Lake",
+      "lat": 49.0667,
+      "lon": -92.1333,
+      "dates": "from February 1 to June 30 and August 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Eagle Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to May 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Passover Creek - between the southern end of Meridian Bay of Eagle Lake (49°42′00\" N , 93°13′00\" W ) and Chancellor Lake",
+      "lat": 49.7,
+      "lon": -93.2167,
+      "dates": "from April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Crowrock Lake - upstream from the narrows at 49º00′00″ N , 91º43′50″ W",
+      "lat": 49.0,
+      "lon": -91.7306,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Ladysmith Creek and Unnamed Creek - Ladysmith Township, between Rugby Lake and the confluence of Ladysmith Creek and the unnamed creek flowing out of Tent Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Lake of the Woods",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Moose Creek - between Big Moose Lake and Cobble Lake including part of Cobble Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Nugget Creek - Zealand Township, between Hughes Creek and C.P.R. crossing at Wabigoon Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Rainy Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Rugby Lake - the northern arm that falls within Ladysmith and Rowell Townships",
+      "lat": 49.9578,
+      "lon": -92.9633,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Trout River - from the falls of Sakwite Lake to Otukamamoan Lake",
+      "lat": 49.0167,
+      "lon": -92.8833,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Wabigoon Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Wabigoon River - Satterly Township, Snake Bay Road to the Wabigoon Lake Indian Reserve",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "White Otter Lake",
+      "lat": 49.1167,
+      "lon": -91.8667,
+      "dates": "from April 1 to June 14",
+      "text": null
+    },
+    {
+      "name": "Winnipeg River",
+      "lat": null,
+      "lon": null,
+      "dates": "from April 1 to June 14",
+      "text": "refer to waterbody exceptions"
+    }
+  ]
+}
