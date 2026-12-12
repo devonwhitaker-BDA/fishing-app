@@ -4,6 +4,7 @@ import {
   lightAt, recommend, depthFor, biteAt, tempBase, biteLabel, bestWindows, fmtT, fmtHour,
 } from './engine.js';
 import { seasonStatus, parseLimits, speciesRules, aggregateFor, findExceptions, fmtDate } from './regs.js';
+import { markCharts, chartsNamed } from './depth.js';
 import { getWeather, searchPlaces, reversePlace, lookupZone, gpsPosition, loadZone, parseCoords } from './services.js';
 import { lureSVG } from './draw.js';
 import { QC_ZONES, qcZone, qcRulesFor, qcStatus, qcExceptions, qcExceptionUrl, qcZoneInfoUrl, QC_MAP_URL } from './quebec.js';
@@ -201,7 +202,11 @@ import { parseDepthFt, ftToM } from './spots.js';
     const { spots, shore } = drawMap(mapObj, { bandM, windFrom, windKmh: d.windK, sanctuaries: sanct, gps: st.gps });
 
     const bits = [];
-    if (bandM && lake.contours.length) bits.push(`Orange lines show ${ft[0]}–${ft[1]} ft (${bandM[0].toFixed(1)}–${bandM[1].toFixed(1)} m), where ${sp.name.toLowerCase()} should be right now.`);
+    const hasBand = bandM && lake.contours.some(c => c.depth >= bandM[0] - 0.5 && c.depth <= bandM[1] + 0.5);
+    if (bandM && lake.contours.length && !hasBand) {
+      const ds = [...new Set(lake.contours.map(c => c.depth))].sort((a, b) => a - b);
+      bits.push(`Fish should be around ${ft[0]}–${ft[1]} ft right now, but this chart only has lines at ${ds.slice(0, 5).map(x => Math.round(x / 0.3048)).join(', ')}${ds.length > 5 ? '…' : ''} ft — so the pins sit on the closest line; work ${bandM[1] < ds[0] ? 'shallower, between it and shore' : 'a bit deeper'}.`);
+    } else if (bandM && lake.contours.length) bits.push(`Orange lines show ${ft[0]}–${ft[1]} ft (${bandM[0].toFixed(1)}–${bandM[1].toFixed(1)} m), where ${sp.name.toLowerCase()} should be right now.`);
     else if (bandM) bits.push(`Fish should be around ${ft[0]}–${ft[1]} ft right now.`);
     if (shore.length) bits.push(`The dashed yellow line is the shore the ${Math.round(d.windK)} km/h ${compass(windFrom)} wind is blowing into — baitfish get pushed there.`);
     else if (windFrom != null && d.windK < 8) bits.push('The wind is light, so there is no strong wind-blown shore today.');
@@ -213,6 +218,10 @@ import { parseDepthFt, ftToM } from './spots.js';
     const yr = lake.surveyYear || lake.outline?.surveyYear;
     if (lake.contourErr || (lake.outlineErr && !lake.contours.length)) notes.push(lake.bundled ? 'The lake depth charts couldn’t be loaded just now. Reload the page to try again.' : 'Couldn’t reach Ontario’s lake depth service just now, so depth lines and spots are missing. Try again in a minute.');
     else if (!lake.contours.length) notes.push('There’s no government depth chart for the water at this spot (Ontario and Quebec charts are built in). If you’re on a lake, search it by name (like “Lake Simcoe”) or try GPS from closer to the water. Until then only the wind is shown — use your sonar for depth.');
+    if (!lake.contours.length && !lake.contourErr) {
+      const others = chartsNamed(st.place.name);
+      if (others.length) notes.push(`Note: ${others.length === 1 ? 'another lake' : `${others.length} other lakes`} called ${st.place.name} ${others.length === 1 ? 'does' : 'do'} have a chart (${others.slice(0, 3).map(r => `near ${((r[4] + r[6]) / 2).toFixed(2)}, ${((r[3] + r[5]) / 2).toFixed(2)}`).join('; ')}). Search the name again and pick the result marked “Depth chart”.`);
+    }
     else notes.push(`Depth lines from ${lake.chartName ? `the ${who} government chart of ${lake.chartName}` : `an ${who} government survey`}${yr ? ` (${yr})` : ''}. They are approximate and not for navigation.`);
     if (!lake.outline && lake.contours.length) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
     // Short status so problems can be reported from a screenshot.
@@ -401,11 +410,11 @@ import { parseDepthFt, ftToM } from './spots.js';
     }
     setStatus('Searching…');
     try {
-      const rows = await searchPlaces(q);
+      const rows = await markCharts(await searchPlaces(q));
       if (!rows.length) return setStatus('No places found. Try adding the town or province, e.g. "Rice Lake, Ontario".', true);
       if (rows.length === 1) return choosePlace(rows[0]);
       setStatus('Which one?');
-      $('results').innerHTML = rows.map((r, i) => `<li><button type="button" data-i="${i}">${esc(r.name)}<small>${esc(r.detail)}</small></button></li>`).join('');
+      $('results').innerHTML = rows.map((r, i) => `<li><button type="button" data-i="${i}">${esc(r.name)}${r.chart ? ' <span class="tag">Depth chart</span>' : r.chart === false && r.water ? ' <span class="tag no">No depth chart</span>' : ''}<small>${esc(r.detail)}</small></button></li>`).join('');
       $('results').onclick = ev => { const b = ev.target.closest('button'); if (b) choosePlace(rows[+b.dataset.i]); };
     } catch {
       setStatus('Place search is unavailable right now. You can type coordinates instead, like 44.40, -79.42.', true);
@@ -449,7 +458,7 @@ import { parseDepthFt, ftToM } from './spots.js';
   } else if (linkQ) {
     $('q').value = linkQ;
     setStatus('Searching…');
-    searchPlaces(linkQ).then(rows => rows.length ? choosePlace(rows[0]) : setStatus(`No places found for “${linkQ}”.`, true))
+    searchPlaces(linkQ).then(markCharts).then(rows => rows.length ? choosePlace(rows[0]) : setStatus(`No places found for “${linkQ}”.`, true))
       .catch(() => setStatus('Place search is unavailable right now.', true));
   } else if (st.place) choosePlace(st.place);
 }

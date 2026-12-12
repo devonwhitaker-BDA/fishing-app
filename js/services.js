@@ -22,7 +22,7 @@ export async function getWeather(lat, lon, signal) {
 }
 
 export async function searchPlaces(text, signal) {
-  const q = new URLSearchParams({ q: text, format: 'jsonv2', limit: '6', addressdetails: '1' });
+  const q = new URLSearchParams({ q: text, format: 'jsonv2', limit: '8', addressdetails: '1' });
   const rows = await json(`https://nominatim.openstreetmap.org/search?${q}`, signal);
   return rows.map(r => ({
     name: r.name || r.display_name.split(',')[0],

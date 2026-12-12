@@ -1,10 +1,33 @@
 // Bundled lake depth charts (built by scripts/build_depth.py into data/depth/).
 // index.json rows: [id, name, prov, west, south, east, north, year]
 
-let indexP = null;
+let indexP = null, indexRows = null;
 export function depthIndex() {
-  if (!indexP) indexP = fetch('data/depth/index.json').then(r => (r.ok ? r.json() : null)).catch(() => null);
+  if (!indexP) indexP = fetch('data/depth/index.json').then(r => (r.ok ? r.json() : null)).then(j => (indexRows = j)).catch(() => null);
   return indexP;
+}
+
+const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// Saved charts of other lakes with exactly this name (index must already be loaded). For "wrong Lac Grand" hints.
+export function chartsNamed(name) {
+  const n = norm(name);
+  return n && indexRows ? indexRows.filter(r => norm(r[1]) === n) : [];
+}
+
+// Quick check for the search list: is there a saved chart whose box holds this point (padded by padM)?
+export async function chartNear(lat, lon, padM = 600) {
+  const idx = await depthIndex();
+  if (!idx) return null;
+  const padLat = padM / 110540, padLon = padM / (111320 * Math.cos(lat * Math.PI / 180));
+  return idx.find(r => lon >= r[3] - padLon && lon <= r[5] + padLon && lat >= r[4] - padLat && lat <= r[6] + padLat) || null;
+}
+
+// Mark each search result with chart (true/false/null when unknown) and put charted lakes first among water results.
+export async function markCharts(rows) {
+  const out = await Promise.all(rows.map(async r => ({ ...r, chart: r.water ? !!(await chartNear(r.lat, r.lon)) : false })));
+  const idx = await depthIndex();
+  if (!idx) return rows.map(r => ({ ...r, chart: null }));
+  return out.map((r, i) => [r, i]).sort((a, b) => (b[0].water - a[0].water) || (b[0].chart - a[0].chart) || a[1] - b[1]).map(x => x[0]);
 }
 
 const lakeCache = new Map();

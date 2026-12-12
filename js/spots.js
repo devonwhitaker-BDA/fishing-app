@@ -77,8 +77,16 @@ const thin = (a, n) => a.length <= n ? a : a.filter((_, i) => i % Math.ceil(a.le
 // band: [minM, maxM]. Returns [{lon, lat, score, reasons[]}]
 export function pickSpots({ contours = [], band, shore = [], windKmh = 0, count = 3 }) {
   const [lo, hi] = band;
-  const inBand = contours.filter(c => c.depth >= lo - 0.5 && c.depth <= hi + 0.5);
-  const deeper = contours.filter(c => c.depth >= hi + 1);
+  let inBand = contours.filter(c => c.depth >= lo - 0.5 && c.depth <= hi + 0.5);
+  let edge = null; // coarse charts (e.g. lines every 12 m): use the closest line and say which way the fish are
+  if (!inBand.length && contours.length) {
+    const gapTo = d => (d < lo ? lo - d : d - hi);
+    const best = contours.reduce((m, c) => (gapTo(c.depth) < gapTo(m.depth) ? c : m)).depth;
+    inBand = contours.filter(c => c.depth === best);
+    edge = best > hi ? 'shallower' : 'deeper';
+  }
+  const top = edge ? Math.max(hi, inBand[0].depth) : hi;
+  const deeper = contours.filter(c => c.depth >= top + 1);
   const all = contours.flatMap(c => c.coords);
   const ref = all[0] || shore[0]?.[0];
   if (!ref) return [];
@@ -91,7 +99,9 @@ export function pickSpots({ contours = [], band, shore = [], windKmh = 0, count 
   let scored;
   if (cand.length) {
     scored = cand.map(c => {
-      const reasons = [`${c.depth.toFixed(1)} m (${Math.round(c.depth / FT)} ft) — the depth fish should be at`];
+      const reasons = [edge
+        ? `${c.depth.toFixed(1)} m (${Math.round(c.depth / FT)} ft) line — the closest the chart has; fish should be a bit ${edge}${edge === 'shallower' ? ', between this line and shore' : ''}`
+        : `${c.depth.toFixed(1)} m (${Math.round(c.depth / FT)} ft) — the depth fish should be at`];
       let s = 0.2;
       if (deep.length) {
         const d = near(c.xy, deep);

@@ -45,3 +45,11 @@ test('spots sit on the target depth, favour the steep, windy east side, and are 
 test('no contours and no wind gives no spots', () => {
   assert.deepEqual(pickSpots({ contours: [], band: [2, 5], shore: [] }), []);
 });
+
+test('a coarse chart with no line in the band still gives spots on the closest line, flagged', () => {
+  const coarse = contours.filter(c => c.depth >= 8);
+  assert.ok(coarse.length, 'fixture has deep lines');
+  const spots = pickSpots({ contours: coarse, band: [2, 5], shore: [] });
+  assert.ok(spots.length >= 1);
+  assert.ok(spots[0].reasons[0].includes('closest the chart has') && spots[0].reasons[0].includes('shallower'));
+});

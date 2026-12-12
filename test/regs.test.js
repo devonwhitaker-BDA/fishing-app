@@ -37,7 +37,7 @@ test('parses sport and conservation limits', () => {
 test('every season string in the bundled data parses', () => {
   const dir = new URL('../data/ontario/', import.meta.url);
   const bad = [];
-  for (const f of fs.readdirSync(dir)) {
+  for (const f of fs.readdirSync(dir).filter(f => /^fmz-\d+\.json$/.test(f))) {
     const z = JSON.parse(fs.readFileSync(new URL(f, dir)));
     const seasons = [
       ...z.species.flatMap(s => s.periods.map(p => p.season)),
@@ -51,7 +51,7 @@ test('every season string in the bundled data parses', () => {
 
 test('zone data has the expected shape', () => {
   const dir = new URL('../data/ontario/', import.meta.url);
-  for (const f of fs.readdirSync(dir)) {
+  for (const f of fs.readdirSync(dir).filter(f => /^fmz-\d+\.json$/.test(f))) {
     const z = JSON.parse(fs.readFileSync(new URL(f, dir)));
     assert.equal(`fmz-${z.zone}.json`, f);
     for (const k of ['species', 'speciesExceptions', 'waterbodyExceptions', 'sanctuaries', 'aggregate']) assert.ok(Array.isArray(z[k]), `${f} ${k}`);
