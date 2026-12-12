@@ -1,0 +1,93 @@
+{
+  "zone": 1,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-1",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "That part of the Berens River that is between Zone 2 and Zone 4, is wholly within Zone 4.",
+    "That part of the Missinaibi River and Moose River that is between Zone 3 and Zone 8, is wholly within Zone 8.",
+    "Universal Transverse Mercator ( UTM ) coordinates are in UTM Zone 16.",
+    "In Zone 1, only one barbless hook may be used and live fish may not be used as bait or possessed for use as bait.",
+    "The following species are not present in this Zone and are closed to fishing all year: Atlantic salmon, brown trout, channel catfish, crappie, largemouth and smallmouth bass, muskellunge, rainbow trout, splake, sunfish, Pacific salmon"
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-5 and C-2; not more than one greater than 40 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 30 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "Open all year",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "Open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "Open all year",
+          "limits": "S-6; not more than two greater than 61 centimetres, of which not more than one greater than 86 centimetres, and C-2; not more than one greater than 61 centimetres, none greater than 86 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "Open all year",
+          "limits": "S-4 and C-2; not more than one greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "Open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [],
+  "waterbodyExceptions": [],
+  "sanctuaries": []
+}

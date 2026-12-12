@@ -1,0 +1,325 @@
+import { SPECIES } from './lures.js';
+import {
+  cToF, fToC, monthWaterC, estimateWaterC, pressureTrend, skyFromCloud, seasonOf, moonAge, moonName,
+  lightAt, recommend, depthFor, biteAt, tempBase, biteLabel, bestWindows, fmtT, fmtHour,
+} from './engine.js';
+import { seasonStatus, parseLimits, speciesRules, aggregateFor, findExceptions, fmtDate } from './regs.js';
+import { getWeather, searchPlaces, reversePlace, lookupZone, gpsPosition, loadZone, parseCoords } from './services.js';
+import { lureSVG } from './draw.js';
+
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('fh:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem('fh:' + k, JSON.stringify(v)); } catch { /* private mode */ } },
+  };
+
+  const st = {
+    place: store.get('place', null), zone: null, zoneData: null, zoneErr: null,
+    wx: null, sp: store.get('sp', 'wal'), clar: store.get('clar', 'stained'), unit: store.get('unit', 'C'),
+    over: {},
+  };
+
+  // ---------- species picker ----------
+  $('sp').innerHTML = Object.entries(SPECIES).map(([k, s]) => `<option value="${k}">${esc(s.name)}</option>`).join('');
+  $('sp').value = st.sp;
+  document.querySelector(`#clar input[value="${st.clar}"]`).checked = true;
+  $('fahr').checked = st.unit === 'F';
+
+  // ---------- time helpers (weather times are local to the lake, without offset) ----------
+  const parts = s => s.split(/[-T:]/).map(Number);
+  const dayNum = s => { const [y, m, d] = parts(s); return Date.UTC(y, m - 1, d) / 86400000; };
+  const hourOf = (s, base) => { const p = parts(s); return (dayNum(s) - base) * 24 + p[3] + (p[4] || 0) / 60; };
+
+  function derive() {
+    const wx = st.wx;
+    let today, h0, month, sun;
+    if (wx) {
+      const cur = wx.current.time;
+      today = new Date(...(([y, m, d]) => [y, m - 1, d])(parts(cur)));
+      const base = dayNum(cur);
+      h0 = hourOf(cur, base);
+      const di = wx.daily.time.indexOf(cur.slice(0, 10));
+      sun = {
+        rise: hourOf(wx.daily.sunrise[di], base), set: hourOf(wx.daily.sunset[di], base),
+        rise2: hourOf(wx.daily.sunrise[di + 1] || wx.daily.sunrise[di], base + 1), set2: hourOf(wx.daily.sunset[di + 1] || wx.daily.sunset[di], base + 1),
+      };
+    } else {
+      const n = new Date();
+      today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+      h0 = n.getHours() + n.getMinutes() / 60;
+      const R = [7.8, 7.2, 7.3, 6.6, 5.9, 5.5, 5.6, 6.2, 6.9, 7.5, 7.2, 7.7], S = [16.9, 17.6, 19.3, 20.0, 20.6, 21.0, 20.9, 20.3, 19.4, 18.4, 16.8, 16.5];
+      const m = n.getMonth();
+      sun = { rise: R[m], set: S[m], rise2: R[m], set2: S[m] };
+    }
+    month = today.getMonth();
+    const lat = st.place?.lat ?? 45;
+
+    const live = {};
+    if (wx) {
+      const di = wx.daily.time.indexOf(wx.current.time.slice(0, 10));
+      live.water = estimateWaterC(wx.daily.temperature_2m_mean.slice(Math.max(0, di - 9), di + 1));
+      live.cloud = wx.current.cloud_cover;
+      live.wind = wx.current.wind_speed_10m;
+      const hi = wx.hourly.time.findIndex(t => t >= wx.current.time.slice(0, 13));
+      const pr = pressureTrend(wx.hourly.surface_pressure.slice(Math.max(0, hi - 12), hi + 1), live.cloud);
+      live.trend = pr.front ? 'front' : pr.trend;
+      live.pDelta = pr.delta;
+      live.rain = wx.current.precipitation;
+      live.air = wx.current.temperature_2m;
+      const week = wx.daily.temperature_2m_mean.slice(Math.max(0, di - 6), di + 1);
+      live.ice = live.water <= 2 && week.reduce((a, b) => a + b, 0) / week.length < -4;
+      live.hi = hi;
+    }
+    const waterC = st.over.water ?? live.water ?? monthWaterC(month, lat);
+    const skyKey = st.over.sky ?? (live.cloud != null ? skyFromCloud(live.cloud) : 'part');
+    const cloud = st.over.sky ? { sun: 15, part: 50, over: 85 }[st.over.sky] : (live.cloud ?? 50);
+    const windK = st.over.wind ?? live.wind ?? 10;
+    const trendKey = st.over.trend ?? live.trend ?? 'steady';
+    const ice = st.over.ice ?? live.ice ?? (waterC <= 1.5 && (month <= 2 || month === 11));
+    const ctx = {
+      waterF: cToF(waterC), light: lightAt(h0, sun, cloud, live.rain || 0), wind: windK / 1.609,
+      clar: st.clar, trend: trendKey === 'front' ? 'rising' : trendKey, front: trendKey === 'front',
+      season: seasonOf(month, lat), ice, unit: st.unit,
+    };
+    return { today, h0, sun, month, waterC, skyKey, cloud, windK, trendKey, ice, ctx, live };
+  }
+
+  function series(d) {
+    const wx = st.wx, out = [];
+    const base = tempBase(st.sp, d.ctx.waterF, d.ice);
+    const age0 = moonAge(new Date());
+    const start = Math.floor(d.h0);
+    for (let i = 0; i < 18; i++) {
+      const h = start + i;
+      let cloud = d.cloud, wind = d.ctx.wind, trend = d.ctx.trend, front = d.ctx.front;
+      if (wx && d.live.hi >= 0 && !st.over.sky && !st.over.wind && !st.over.trend) {
+        const j = d.live.hi + i;
+        if (j < wx.hourly.time.length) {
+          cloud = wx.hourly.cloud_cover[j]; wind = wx.hourly.wind_speed_10m[j] / 1.609;
+          const p = pressureTrend(wx.hourly.surface_pressure.slice(Math.max(0, j - 12), j + 1), cloud);
+          trend = p.trend; front = p.front;
+        }
+      }
+      out.push(biteAt(st.sp, base, { h, sun: d.sun, cloud, wind, trend, front, moon: age0 + i / 24 }));
+    }
+    return out;
+  }
+
+  // ---------- render ----------
+  function render() {
+    const d = derive();
+    const sp = SPECIES[st.sp];
+    const recs = recommend(st.sp, d.ctx);
+    const top = recs[0];
+    const placeTxt = st.place ? `${st.place.name}${st.zone ? ` · Zone ${st.zone}` : ''}` : 'Example conditions for this time of year — find your lake above';
+    $('where').textContent = placeTxt;
+
+    if (top) {
+      const l = top.lure, c = top.color;
+      $('art').innerHTML = lureSVG(l.kind, c.a, c.b, esc(`${l.name}, ${c.name}`));
+      $('lure').textContent = l.name;
+      $('chips').innerHTML = [
+        `<span class="chip"><i class="dot" style="background:${c.a}"></i>${esc(c.name)}</span>`,
+        `<span class="chip">Depth: ${esc(l.depth)}</span>`,
+        `<span class="chip">${{ f: 'Fast, reaction', m: 'Medium speed', s: 'Slow, finesse' }[l.speed]}</span>`,
+      ].join('');
+      $('how').textContent = l.how;
+      $('why').innerHTML = [...top.why.slice(0, 3), `Colour: ${c.note}`, `Fish location: ${depthFor(st.sp, d.ctx)}`].map(w => `<li>${esc(w)}</li>`).join('');
+    } else {
+      $('art').innerHTML = ''; $('lure').textContent = 'No good match for these conditions';
+      $('chips').innerHTML = ''; $('how').textContent = 'Try a different species or check the water temperature.'; $('why').innerHTML = '';
+    }
+
+    $('also').innerHTML = recs.slice(1, 3).map(r => `
+      <article class="card">
+        <div class="mini">${lureSVG(r.lure.kind, r.color.a, r.color.b, esc(r.lure.name))}</div>
+        <div><h4>${esc(r.lure.name)}</h4><p>${esc(r.color.name)} · ${esc(r.lure.depth)}</p><p>${esc(r.lure.how)}</p></div>
+      </article>`).join('') || '<p class="sub">No other strong picks for these conditions.</p>';
+
+    const ser = series(d);
+    const now = ser[0];
+    $('bite').innerHTML = `<div class="num">${now.score}</div><div><div class="lbl">${biteLabel(now.score)}</div><div class="cap">bite right now</div></div>`;
+    const max = Math.max(...ser.map(s => s.score));
+    const wins = bestWindows(ser);
+    $('bars').innerHTML = ser.map((s, i) => `
+      <div class="bar${wins.some(w => w.h === s.h) ? ' hot' : ''}" title="${fmtHour(s.h)}: ${s.score} ${s.tags.join(', ')}">
+        <i style="height:${Math.round(s.score / Math.max(max, 1) * 100)}%"></i><span>${i % 3 === 0 ? fmtHour(s.h) : ''}</span>
+      </div>`).join('');
+    $('windows').textContent = wins.length ? 'Best windows: ' + wins.map(w => `${fmtHour(w.h - 1)}–${fmtHour(w.h + 1)}${w.tags.length ? ` (${w.tags.join(', ')})` : ''}`).join(' and ') : '';
+
+    // conditions panel
+    const u = st.unit;
+    $('wUnit').textContent = u === 'F' ? '°F' : '°C';
+    if (document.activeElement !== $('water')) $('water').value = (u === 'F' ? cToF(d.waterC) : d.waterC).toFixed(1);
+    $('sky').value = d.skyKey;
+    if (document.activeElement !== $('wind')) $('wind').value = Math.round(d.windK);
+    $('trend').value = d.trendKey;
+    $('ice').checked = !!d.ice;
+    const src = (k, liveTxt) => st.over[k] != null ? 'yours' : st.wx ? liveTxt : 'typical for the month';
+    $('srcWater').textContent = `(${src('water', 'estimated from 10 days of air temps')})`;
+    $('srcSky').textContent = `(${src('sky', 'live')})`;
+    $('srcWind').textContent = `(${src('wind', 'live')})`;
+    $('srcTrend').textContent = `(${src('trend', st.wx ? `${d.live.pDelta >= 0 ? '+' : ''}${d.live.pDelta.toFixed(1)} hPa in 12 h` : 'live')})`;
+    const moon = moonAge(new Date());
+    const facts = [
+      ['Air', d.live.air != null ? `${u === 'F' ? Math.round(cToF(d.live.air)) + '°F' : Math.round(d.live.air) + '°C'}` : '—'],
+      ['Sunrise', fmtClock(d.sun.rise)], ['Sunset', fmtClock(d.sun.set)],
+      ['Moon', moonName(moon)], ['Light now', { night: 'Dark', low: 'Low light', bright: 'Bright' }[d.ctx.light]],
+      ['Season', { spr: 'Spring', sum: 'Summer', fall: 'Fall', win: 'Winter' }[d.ctx.season]],
+    ];
+    $('facts').innerHTML = facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+
+    renderRegs(d);
+  }
+
+  const fmtClock = h => { const x = ((h % 24) + 24) % 24; const hh = Math.floor(x), mm = Math.round((x - hh) * 60); return `${hh % 12 || 12}:${String(mm).padStart(2, '0')} ${hh < 12 ? 'am' : 'pm'}`; };
+
+  function renderRegs(d) {
+    const sp = SPECIES[st.sp];
+    const body = $('regsBody');
+    const zoneLink = n => `https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-${n}`;
+    const fishOnline = `https://gisapplication.lrc.gov.on.ca/FishONLine/Index.html?site=FishONLine&viewer=FishONLine&locale=en-US${st.zone ? `&FMZ=${st.zone}` : ''}`;
+    const zoneSel = `<div class="zonepick"><label class="field">Zone
+      <select id="zoneSel"><option value="">Choose…</option>${Array.from({ length: 20 }, (_, i) => `<option value="${i + 1}"${st.zone === i + 1 ? ' selected' : ''}>FMZ ${i + 1}</option>`).join('')}</select></label>
+      <a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zones-map">Zone map</a></div>`;
+    $('closed').hidden = true;
+
+    if (!st.place && !st.zone) {
+      body.innerHTML = `<div class="rhead"><h3>Seasons and limits</h3></div>
+        <p class="sub">Find your lake or use GPS to see whether ${esc(sp.name.toLowerCase())} season is open, plus catch and size limits for your Ontario Fisheries Management Zone. Or choose a zone:</p>${zoneSel}`;
+      return;
+    }
+    if (!st.zone) {
+      body.innerHTML = `<div class="rhead"><h3>Seasons and limits</h3></div>
+        <p class="sub">${st.zoneErr ? esc(st.zoneErr) : 'This spot doesn’t look like it’s in Ontario. Regulations are only built in for Ontario so far.'} If you’re in Ontario, choose your zone:</p>${zoneSel}`;
+      return;
+    }
+    if (!st.zoneData) { body.innerHTML = `<div class="rhead"><h3>Zone ${st.zone} rules</h3><p>Loading…</p></div>`; return; }
+
+    const z = st.zoneData;
+    const rules = speciesRules(z, st.sp);
+    const agg = aggregateFor(z, st.sp);
+    const exc = findExceptions(z, st.place, st.sp);
+    let anyClosed = false, anyOpen = false;
+
+    const ruleCards = rules.map(r => r.periods.map(p => {
+      const s = seasonStatus(p.season, d.today);
+      if (s.state === 'open') anyOpen = true; else if (s.state === 'closed') anyClosed = true;
+      const lim = parseLimits(p.limits);
+      const sizeTxt = lim ? lim.text.replace(/^S-\d+\s*(and\s*C-\d+)?;?\s*/i, '').trim() : '';
+      const when = s.state === 'open' ? (s.allYear ? 'All year' : `Until ${fmtDate(s.until)}`) : s.state === 'closed' ? (s.allYear ? 'Closed all year' : `Opens ${fmtDate(s.opens)}`) : 'Check the official page';
+      const catchRelease = lim && lim.sport === 0 && lim.cons === 0;
+      return `<div class="rule">
+        <h4>${esc(r.name)}${p.label ? ` — ${esc(p.label)}` : ''}</h4>
+        <span class="state ${s.state === 'zonewide' ? 'unknown' : s.state}">${s.state === 'open' ? 'Open' : s.state === 'closed' ? 'Closed' : 'Check'}</span><b>${esc(when)}</b>
+        <p class="season">Season: ${esc(p.season)}</p>
+        ${lim ? (catchRelease ? '<p class="size"><b>Catch and release only.</b> No fish may be kept.</p>' : `
+          <div class="lims"><div class="lim"><b>${lim.sport ?? '—'}</b><span>Sport licence</span></div><div class="lim"><b>${lim.cons ?? '—'}</b><span>Conservation licence</span></div></div>
+          ${sizeTxt ? `<p class="size">${esc(sizeTxt.replace(/^and\s+/i, ''))}</p>` : '<p class="size">No size limit listed.</p>'}`) : ''}
+      </div>`;
+    }).join('')).join('');
+
+    const aggTxt = agg.map(a => `<p class="size"><b>${esc(a.name)}:</b> ${esc(a.limits)}</p>`).join('');
+    const excTxt = exc.length ? `<div class="exc"><h4>${exc.some(e => e.rules.length) ? 'Special rules may apply here' : 'Special rules here for other species'}</h4>
+      <p>These exceptions in Zone ${st.zone} match ${esc(st.place?.name || 'this spot')} by name or are within a few kilometres. They override the zone-wide rules where they apply — check the exact boundaries.</p>
+      <ul>${exc.slice(0, 8).map(e => `<li><b>${esc(e.name)}</b>${e.type === 'sanctuary' ? ' (fish sanctuary)' : ''}: ${e.rules.length
+        ? e.rules.map(r => esc([r.species, r.season && `season ${r.season}`, r.limits, r.text].filter(Boolean).join(' · '))).join('; ')
+        : esc(`no special rule for ${sp.name.toLowerCase()} (special rules here cover ${[...new Set(e.other)].join(', ').toLowerCase() || 'other species'})`)}</li>`).join('')}</ul></div>` : '';
+
+    body.innerHTML = `<div class="rhead"><h3>${esc(sp.name)} in Zone ${st.zone}</h3><p>Zone-wide rules · today, ${esc(fmtDate(d.today))}</p></div>
+      ${rules.length ? `<div class="rules">${ruleCards}</div>` : `<p class="sub">No zone-wide rule for ${esc(sp.name.toLowerCase())} is listed in Zone ${st.zone}. It may not be present here${z.notes?.length ? ' — see the zone notes on the official page' : ''}.</p>`}
+      ${aggTxt}${excTxt}
+      <div class="links"><a href="${zoneLink(st.zone)}">Official Zone ${st.zone} regulations</a><a href="${fishOnline}">Lake-by-lake map (Fish ON-Line)</a>${z.pageUpdated ? `<span class="sub">Transcribed from the page updated ${esc(z.pageUpdated)}</span>` : ''}</div>
+      ${zoneSel.replace('Zone\n', 'Wrong zone? Pick it\n')}`;
+
+    if (anyClosed && !anyOpen) {
+      $('closed').hidden = false;
+      $('closed').textContent = `${sp.name} season is closed in Zone ${st.zone} today. In Ontario you may not target a species out of season, even for catch and release. Pick a species that's open.`;
+    }
+  }
+
+  // ---------- data loading ----------
+  let ctl;
+  function setStatus(msg, err) { $('status').textContent = msg; $('status').className = err ? 'err' : ''; }
+
+  async function choosePlace(p) {
+    st.place = p; st.over = {}; st.wx = null; st.zone = null; st.zoneData = null; st.zoneErr = null;
+    store.set('place', p);
+    $('results').innerHTML = '';
+    if (ctl) ctl.abort();
+    ctl = new AbortController();
+    const sig = ctl.signal;
+    setStatus(`Getting weather and rules for ${p.name}…`);
+    render();
+    const saved = store.get('zone:' + p.lat.toFixed(3) + ',' + p.lon.toFixed(3), null);
+    const [wx, zone] = await Promise.allSettled([getWeather(p.lat, p.lon, sig), saved ? Promise.resolve(saved) : lookupZone(p.lat, p.lon, sig)]);
+    if (sig.aborted) return;
+    const msgs = [];
+    if (wx.status === 'fulfilled') st.wx = wx.value; else msgs.push('Live weather is unavailable right now, so typical conditions are shown.');
+    if (zone.status === 'fulfilled') st.zone = zone.value;
+    else { st.zoneErr = 'Couldn’t look up the zone automatically.'; msgs.push('Zone lookup failed — choose your zone in the rules section.'); }
+    if (st.zone) await setZone(st.zone, false);
+    setStatus(msgs.join(' ') || `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`, msgs.length > 0);
+    render();
+  }
+
+  async function setZone(n, remember = true) {
+    st.zone = n; st.zoneData = null;
+    if (remember && st.place) store.set('zone:' + st.place.lat.toFixed(3) + ',' + st.place.lon.toFixed(3), n);
+    render();
+    try { st.zoneData = await loadZone(n); } catch (e) { st.zone = null; st.zoneErr = `Zone ${n} rules couldn't be loaded.`; }
+    render();
+  }
+
+  // ---------- events ----------
+  $('find').addEventListener('submit', async e => {
+    e.preventDefault();
+    const q = $('q').value.trim();
+    if (!q) return;
+    const c = parseCoords(q);
+    if (c) {
+      setStatus('Looking up that spot…');
+      const r = await reversePlace(c.lat, c.lon).catch(() => null);
+      return choosePlace({ name: r?.name || `${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}`, detail: r?.detail || '', ...c });
+    }
+    setStatus('Searching…');
+    try {
+      const rows = await searchPlaces(q);
+      if (!rows.length) return setStatus('No places found. Try adding the town or province, e.g. "Rice Lake, Ontario".', true);
+      if (rows.length === 1) return choosePlace(rows[0]);
+      setStatus('Which one?');
+      $('results').innerHTML = rows.map((r, i) => `<li><button type="button" data-i="${i}">${esc(r.name)}<small>${esc(r.detail)}</small></button></li>`).join('');
+      $('results').onclick = ev => { const b = ev.target.closest('button'); if (b) choosePlace(rows[+b.dataset.i]); };
+    } catch {
+      setStatus('Place search is unavailable right now. You can type coordinates instead, like 44.40, -79.42.', true);
+    }
+  });
+
+  $('gps').addEventListener('click', async () => {
+    setStatus('Finding you…');
+    try {
+      const p = await gpsPosition();
+      const r = await reversePlace(p.lat, p.lon).catch(() => null);
+      choosePlace({ name: r?.name || 'Your location', detail: r?.detail || '', lat: p.lat, lon: p.lon });
+    } catch (e) { setStatus(e.message, true); }
+  });
+
+  $('sp').addEventListener('change', e => { st.sp = e.target.value; store.set('sp', st.sp); render(); });
+  $('clar').addEventListener('change', e => { st.clar = e.target.value; store.set('clar', st.clar); render(); });
+  $('fahr').addEventListener('change', e => { st.unit = e.target.checked ? 'F' : 'C'; store.set('unit', st.unit); render(); });
+  $('water').addEventListener('change', e => {
+    const v = parseFloat(e.target.value);
+    if (Number.isFinite(v)) { st.over.water = st.unit === 'F' ? fToC(v) : v; render(); }
+  });
+  $('wind').addEventListener('change', e => { const v = parseFloat(e.target.value); if (Number.isFinite(v)) { st.over.wind = v; render(); } });
+  $('sky').addEventListener('change', e => { st.over.sky = e.target.value; render(); });
+  $('trend').addEventListener('change', e => { st.over.trend = e.target.value; render(); });
+  $('ice').addEventListener('change', e => { st.over.ice = e.target.checked; render(); });
+  $('reset').addEventListener('click', () => { st.over = {}; render(); });
+  $('regsBody').addEventListener('change', e => { if (e.target.id === 'zoneSel' && e.target.value) setZone(+e.target.value); });
+
+  render();
+  if (st.place) choosePlace(st.place);
+}

@@ -1,0 +1,215 @@
+{
+  "zone": 12,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-12",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "The Zone 12 boundary extends across the mouths of tributaries, except the Madawaska and Mississippi Rivers where the boundary extends upstream to the first dam.",
+    "Algonquin Park: Live fish may not be used as bait or possessed for use as bait.",
+    "Algonquin Park: Dip nets and baitfish traps may not be used to harvest baitfish.",
+    "Refer to the boundary waters section for information on licences and limits in boundary waters and remember that regulations differ between Ontario and Quebec. Anglers are responsible to ensure they are obeying the regulations of the waters where they are fishing.",
+    "American eel is a specially protected species and may not be caught or possessed under a recreational fishing licence.",
+    "The following species are not present in this Zone and are closed to fishing all year: Pacific salmon"
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout and rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout and splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1; must be greater than 45 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "Friday before third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 31 and Friday before third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "no limit"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 31 and Friday before third Saturday in May to December 31",
+          "limits": "S-5 and C-2; must be less than 40 centimetres from March 1 to June 15"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "American shad",
+      "title": null,
+      "season": "open all year",
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "Ottawa River - below Carillon Dam to Pointe Fortune",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [],
+  "sanctuaries": [
+    {
+      "name": "Lac des Chats (Ottawa River), - Madawaska River and Mississippi River - including waters of the Madawaska River downstream from the Arnprior Generating Station, Ottawa River from Dochart Creek to the lighthouse (45°27′03″ N , 76°21′02″ W ) and then east following the inter-provincial boundary to the south end of the CNR bridge at Lavergne Point (West Carleton Township), and the Mississippi River downstream from the Generating Station at the town of Galetta",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Thursday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Lake Timiskaming (Ottawa River) - Harris Township, Sutton Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "March 15 to June 15",
+      "text": null
+    },
+    {
+      "name": "Lac la Cave (Ottawa River) - from the Lake Timiskaming dam downstream to a line drawn due east from the southernmost point of land at the mouth of Fournier Creek in Poitras Township",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Ottawa River - between the Quebec Carillon Power House and Pointe Fortune",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Thursday before second Friday in May",
+      "text": null
+    },
+    {
+      "name": "Muskrat River - Renfrew County, from Highway 17 downstream through the City of Pembroke to its confluence with the Ottawa River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before third Saturday in May",
+      "text": null
+    }
+  ]
+}

@@ -1,0 +1,1420 @@
+{
+  "zone": 6,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-6",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "Non-Canadian residents camping on Crown land must follow conservation fishing licence limits.",
+    "Rainbow smelt may not be used as bait or possessed for use as bait."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to Labour Day",
+          "limits": "S-5 and C-2; not more than 1 greater than 30 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-15 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-2; not more than 1 greater than 56 centimetres from September 1 to September 30, no size limit the rest of the season and C-1; no size limit"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-4 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-4 and C-2; not more than 1 greater than or equal to 70 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-5 and C-2; no size limit",
+      "text": null,
+      "waters": [
+        {
+          "name": "Adrian Lake",
+          "lat": 48.4528,
+          "lon": -89.8161
+        },
+        {
+          "name": "Aldina Lake",
+          "lat": 48.3586,
+          "lon": -89.9781
+        },
+        {
+          "name": "Annette Lake",
+          "lat": 49.435,
+          "lon": -89.6636
+        },
+        {
+          "name": "Bateman Lake",
+          "lat": 48.5092,
+          "lon": -89.7547
+        },
+        {
+          "name": "Bell Lake",
+          "lat": 48.1044,
+          "lon": -89.7072
+        },
+        {
+          "name": "Birch Lake",
+          "lat": 48.1744,
+          "lon": -90.1217
+        },
+        {
+          "name": "Blake’s Lake",
+          "lat": 48.9492,
+          "lon": -88.4697
+        },
+        {
+          "name": "Caribou Lake",
+          "lat": 48.6231,
+          "lon": -88.6706
+        },
+        {
+          "name": "Caro Lake",
+          "lat": 49.1036,
+          "lon": -88.9639
+        },
+        {
+          "name": "Cavern Lake",
+          "lat": 48.8344,
+          "lon": -88.6597
+        },
+        {
+          "name": "Chub Lake",
+          "lat": 48.2817,
+          "lon": -89.5728
+        },
+        {
+          "name": "Deer Lake",
+          "lat": 49.06,
+          "lon": -88.3397
+        },
+        {
+          "name": "Devon Lake",
+          "lat": 48.155,
+          "lon": -89.8458
+        },
+        {
+          "name": "Devonline Lake",
+          "lat": 48.1592,
+          "lon": -89.8494
+        },
+        {
+          "name": "Downy Lake",
+          "lat": 48.2397,
+          "lon": -89.8694
+        },
+        {
+          "name": "Duchess Lake (Dutchies Lake)",
+          "lat": 48.8739,
+          "lon": -88.5717
+        },
+        {
+          "name": "Echo Lake",
+          "lat": 48.325,
+          "lon": -89.8925
+        },
+        {
+          "name": "Elbow Lake",
+          "lat": 48.1822,
+          "lon": -90.2731
+        },
+        {
+          "name": "Fall Lake",
+          "lat": 48.7975,
+          "lon": -88.6339
+        },
+        {
+          "name": "Five Minute Lake",
+          "lat": 48.6744,
+          "lon": -88.8011
+        },
+        {
+          "name": "Float Lake",
+          "lat": 48.3436,
+          "lon": -89.8889
+        },
+        {
+          "name": "Forrest Lake",
+          "lat": 48.1233,
+          "lon": -90.2539
+        },
+        {
+          "name": "Furcate Lake",
+          "lat": 48.7864,
+          "lon": -88.7639
+        },
+        {
+          "name": "Goddard Lake",
+          "lat": 49.7061,
+          "lon": -87.7272
+        },
+        {
+          "name": "Gold Lake",
+          "lat": 48.5014,
+          "lon": -89.7522
+        },
+        {
+          "name": "Golding Lake",
+          "lat": 48.5969,
+          "lon": -89.2333
+        },
+        {
+          "name": "Goodmorning Lakes North",
+          "lat": 48.7864,
+          "lon": -88.7008
+        },
+        {
+          "name": "Goodmorning Lakes South",
+          "lat": 48.7781,
+          "lon": -88.6964
+        },
+        {
+          "name": "Grande Lake",
+          "lat": 48.8192,
+          "lon": -88.6811
+        },
+        {
+          "name": "Hans’ Lake (McMaster Lake 79)",
+          "lat": 49.0314,
+          "lon": -88.5844
+        },
+        {
+          "name": "Hartington Lake 1 – Hartington Township",
+          "lat": 48.1511,
+          "lon": -89.9436
+        },
+        {
+          "name": "Hartington Lake 2 – Hartington Township",
+          "lat": 48.1422,
+          "lon": -89.955
+        },
+        {
+          "name": "Hartington Lake 3 – Hartington Township",
+          "lat": 48.1469,
+          "lon": -89.9492
+        },
+        {
+          "name": "Head Lake",
+          "lat": 48.2806,
+          "lon": -90.1583
+        },
+        {
+          "name": "Himdick Lake",
+          "lat": 48.7561,
+          "lon": -88.725
+        },
+        {
+          "name": "Inwood Lake",
+          "lat": 49.0194,
+          "lon": -90.4458
+        },
+        {
+          "name": "Jeff Lake",
+          "lat": 48.7206,
+          "lon": -88.6661
+        },
+        {
+          "name": "Joan Lake",
+          "lat": 48.1053,
+          "lon": -89.7272
+        },
+        {
+          "name": "Lauries Lakes 1",
+          "lat": 48.2503,
+          "lon": -90.2756
+        },
+        {
+          "name": "Lauries Lake 3 (Larrys Lake 3)",
+          "lat": 48.2378,
+          "lon": -90.2883
+        },
+        {
+          "name": "Lauries Lake 4 (Larrys Lake 4)",
+          "lat": 48.2417,
+          "lon": -90.2878
+        },
+        {
+          "name": "Lismore Lake 1",
+          "lat": 48.1578,
+          "lon": -89.945
+        },
+        {
+          "name": "Lismore Lake 2",
+          "lat": 48.1558,
+          "lon": -89.9517
+        },
+        {
+          "name": "Little Addie Lake",
+          "lat": 48.155,
+          "lon": -90.4172
+        },
+        {
+          "name": "Little Hawkeye Lake",
+          "lat": 48.6689,
+          "lon": -89.4611
+        },
+        {
+          "name": "Little Head Lake",
+          "lat": 48.2722,
+          "lon": -90.1392
+        },
+        {
+          "name": "Liver Lake",
+          "lat": 48.6092,
+          "lon": -88.9411
+        },
+        {
+          "name": "Lizard Lake",
+          "lat": 48.2425,
+          "lon": -89.8731
+        },
+        {
+          "name": "Loch Muich Lake",
+          "lat": 48.6039,
+          "lon": -90.3442
+        },
+        {
+          "name": "Lofquist Lake",
+          "lat": 49.0383,
+          "lon": -88.3392
+        },
+        {
+          "name": "Lorne’s Lake",
+          "lat": 49.0631,
+          "lon": -88.5992
+        },
+        {
+          "name": "Lower Moonshine Lake",
+          "lat": 48.8736,
+          "lon": -88.5997
+        },
+        {
+          "name": "Malborne Lake",
+          "lat": 49.1978,
+          "lon": -88.4208
+        },
+        {
+          "name": "Male Lake",
+          "lat": 49.2197,
+          "lon": -88.3758
+        },
+        {
+          "name": "Matson Lake",
+          "lat": 48.0967,
+          "lon": -89.7011
+        },
+        {
+          "name": "McKecknie Lake",
+          "lat": 48.1236,
+          "lon": -90.2392
+        },
+        {
+          "name": "Middle Moonshine Lake",
+          "lat": 48.8775,
+          "lon": -88.6011
+        },
+        {
+          "name": "Moonshine Lake",
+          "lat": 48.8814,
+          "lon": -88.6033
+        },
+        {
+          "name": "Morrison Lake",
+          "lat": 48.1858,
+          "lon": -89.8789
+        },
+        {
+          "name": "Mutt Lake",
+          "lat": 48.7236,
+          "lon": -88.6692
+        },
+        {
+          "name": "No Good Lake",
+          "lat": 49.05,
+          "lon": -88.35
+        },
+        {
+          "name": "Nunya Lake",
+          "lat": 49.4831,
+          "lon": -89.5908
+        },
+        {
+          "name": "Paradise Lake",
+          "lat": 48.6819,
+          "lon": -88.8056
+        },
+        {
+          "name": "Peridotite Lake",
+          "lat": 48.4928,
+          "lon": -89.7806
+        },
+        {
+          "name": "Peter’s Lake",
+          "lat": 48.9536,
+          "lon": -88.4828
+        },
+        {
+          "name": "Pocket Lake",
+          "lat": 48.8719,
+          "lon": -88.6775
+        },
+        {
+          "name": "Ranger Lake",
+          "lat": 48.3878,
+          "lon": -89.8694
+        },
+        {
+          "name": "Rock Lake",
+          "lat": 48.1869,
+          "lon": -90.0914
+        },
+        {
+          "name": "Roll Lake (Lake 19)",
+          "lat": 48.6417,
+          "lon": -88.9603
+        },
+        {
+          "name": "Sand Lake North",
+          "lat": 48.255,
+          "lon": -90.2403
+        },
+        {
+          "name": "Scott Lake 1",
+          "lat": 48.1808,
+          "lon": -90.3131
+        },
+        {
+          "name": "Scott Lake 2",
+          "lat": 48.1781,
+          "lon": -90.2969
+        },
+        {
+          "name": "Shale Lake",
+          "lat": 48.8933,
+          "lon": -88.7211
+        },
+        {
+          "name": "Shoepac Lake",
+          "lat": 49.0139,
+          "lon": -88.3797
+        },
+        {
+          "name": "Sitches Lake",
+          "lat": 48.6567,
+          "lon": -90.6408
+        },
+        {
+          "name": "South Fallingsnow East Lake",
+          "lat": 48.1392,
+          "lon": -89.7961
+        },
+        {
+          "name": "South Fallingsnow West Lake",
+          "lat": 48.1425,
+          "lon": -89.8
+        },
+        {
+          "name": "Stillwater Lake",
+          "lat": 49.0353,
+          "lon": -88.4047
+        },
+        {
+          "name": "Sunset Lake",
+          "lat": 48.7386,
+          "lon": -88.6819
+        },
+        {
+          "name": "Sunset Lake",
+          "lat": 48.2031,
+          "lon": -89.9389
+        },
+        {
+          "name": "Tear Drop Lake",
+          "lat": 48.6214,
+          "lon": -90.3667
+        },
+        {
+          "name": "Ten Minute Lake",
+          "lat": 48.3772,
+          "lon": -89.8706
+        },
+        {
+          "name": "Thompson Lake",
+          "lat": 48.8811,
+          "lon": -88.5783
+        },
+        {
+          "name": "Thompson Lake 2",
+          "lat": 48.2936,
+          "lon": -89.585
+        },
+        {
+          "name": "Thunder Lake",
+          "lat": 48.4986,
+          "lon": -89.7653
+        },
+        {
+          "name": "Tuesday Lake",
+          "lat": 48.7375,
+          "lon": -89.0878
+        },
+        {
+          "name": "Twin Mountain Lake",
+          "lat": 48.1797,
+          "lon": -89.8258
+        },
+        {
+          "name": "Unnamed Lake 9",
+          "lat": 49.0367,
+          "lon": -88.4722
+        },
+        {
+          "name": "Unnamed Lake 19",
+          "lat": 49.0364,
+          "lon": -88.4397
+        },
+        {
+          "name": "Unnamed Lake 20",
+          "lat": 49.0086,
+          "lon": -88.4789
+        },
+        {
+          "name": "Unnamed Lake 21",
+          "lat": 49.0008,
+          "lon": -88.4689
+        },
+        {
+          "name": "Unnamed Lake 22",
+          "lat": 48.9681,
+          "lon": -88.5358
+        },
+        {
+          "name": "Unnamed Lake 34",
+          "lat": 49.0319,
+          "lon": -88.4203
+        },
+        {
+          "name": "Unnamed Lake 39",
+          "lat": 48.9422,
+          "lon": -88.4292
+        },
+        {
+          "name": "Wasp Lake",
+          "lat": 48.2253,
+          "lon": -90.1867
+        },
+        {
+          "name": "West Arrow Lake",
+          "lat": 48.1264,
+          "lon": -90.4369
+        },
+        {
+          "name": "West Greenhue Lake",
+          "lat": 48.7003,
+          "lon": -89.4508
+        },
+        {
+          "name": "West MacDonald Lake",
+          "lat": 48.8378,
+          "lon": -88.6458
+        }
+      ]
+    },
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-1; must be greater than 56 centimetres, and C-0",
+      "text": "All tributaries to Lake Superior in Zone 6 described as follows:",
+      "waters": [
+        {
+          "name": "Current River downstream from the Boulevard Lake Dam",
+          "lat": 48.45,
+          "lon": -89.1833
+        },
+        {
+          "name": "Coldwater Creek downstream from Ouimet Canyon Road",
+          "lat": 48.75,
+          "lon": -88.6
+        },
+        {
+          "name": "Spring Creek downstream from Dorion Fish Culture Station",
+          "lat": 48.8333,
+          "lon": -88.6
+        },
+        {
+          "name": "Wolf River downstream from the lower falls",
+          "lat": 48.8494,
+          "lon": -88.5908
+        },
+        {
+          "name": "Black Sturgeon River downstream from the dam",
+          "lat": 48.9167,
+          "lon": -88.3833
+        },
+        {
+          "name": "Nipigon River, entire length including Jessie Lake, Polly Lake and Lake Helen",
+          "lat": 49.0722,
+          "lon": -88.2714
+        },
+        {
+          "name": "from the Pigeon River to the Nipigon River, all tributaries lying downstream from Highway 61 and Highway 11/17, including Sibley and Black Bay Peninsula and all islands and excluding those listed in the first 6 sub-bullets above",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-2 and C-1; no size limit",
+      "text": null,
+      "waters": [
+        {
+          "name": "Black Sturgeon Lake",
+          "lat": 49.3242,
+          "lon": -88.8594
+        },
+        {
+          "name": "Keemle Lake",
+          "lat": 49.2833,
+          "lon": -88.1167
+        },
+        {
+          "name": "Pasha Lake – Walters Township",
+          "lat": 49.7,
+          "lon": -87.7167
+        },
+        {
+          "name": "Pass Lake",
+          "lat": 48.5625,
+          "lon": -88.7347
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Shebandowan Lakes",
+          "lat": 48.6481,
+          "lon": -90.3228
+        }
+      ]
+    },
+    {
+      "species": "Rainbow Trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "Amanda Lake",
+          "lat": 49.4836,
+          "lon": -89.5683
+        },
+        {
+          "name": "Badger Lake",
+          "lat": 49.4967,
+          "lon": -89.5275
+        },
+        {
+          "name": "Danielle Lake",
+          "lat": 49.4878,
+          "lon": -89.5772
+        },
+        {
+          "name": "D'Arcy Lake",
+          "lat": 48.5969,
+          "lon": -88.6606
+        },
+        {
+          "name": "Dayle Lake",
+          "lat": 49.4144,
+          "lon": -89.6964
+        },
+        {
+          "name": "Dennis Lake",
+          "lat": 49.4819,
+          "lon": -89.5989
+        },
+        {
+          "name": "Hades Lake",
+          "lat": 48.7361,
+          "lon": -88.8161
+        },
+        {
+          "name": "Lake 81E",
+          "lat": 48.2283,
+          "lon": -89.9047
+        },
+        {
+          "name": "Pothole Lake",
+          "lat": 48.2297,
+          "lon": -89.8958
+        },
+        {
+          "name": "Sandybeach Lake",
+          "lat": 48.7783,
+          "lon": -88.7692
+        },
+        {
+          "name": "Uncle Al’s Lake",
+          "lat": 48.4422,
+          "lon": -89.8339
+        },
+        {
+          "name": "Ursus Lake",
+          "lat": 48.5931,
+          "lon": -89.0197
+        },
+        {
+          "name": "Wednesday Lake",
+          "lat": 48.7369,
+          "lon": -89.0964
+        }
+      ]
+    },
+    {
+      "species": "Rainbow Trout",
+      "title": "Additional fishing opportunities",
+      "season": null,
+      "limits": "S-1; must be greater than 69 centimetres, and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Neebing River",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Black Sturgeon River – downstream from the dam (48°55′ N , 88°23′ W ) to Lake Superior",
+          "lat": 48.9167,
+          "lon": -88.3833
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Arrow River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only barbless hooks may be used"
+        },
+        {
+          "species": "Brown trout",
+          "season": "open from fourth Saturday in April to September 30",
+          "limits": "S-0 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Arrow River – between the dam on Arrow Lake (Hardwick Township) and the upstream side of the bridge at Highway 593 (48°06'11″ N , 89°53'08″ W )",
+      "lat": 48.1031,
+      "lon": -89.8856,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial flies may be used"
+        }
+      ]
+    },
+    {
+      "name": "Arrow River – between the upstream side of the bridge at Highway 593 (48°06'11″ N , 89°53'06″ W ) and its confluence with the Pigeon River in Devon Township",
+      "lat": 48.1031,
+      "lon": -89.885,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        }
+      ]
+    },
+    {
+      "name": "Jessie Lake – Purdom Township",
+      "lat": 49.1886,
+      "lon": -88.3311,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-1; must be greater than 56 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from February 15 to March 15 and fourth Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lac des Mille Lacs (48°52′36″ N , 90°30′46″ W ), including Casino Lake (48°56″02″ N , 90°42″57″ W ), Cushing Lake (48°56″10″ N , 90°30″11″W), Panache Lake (48°54″39″ N , 90°26″34″ W ), Pike Lake (48°53″34″ N , 90°30″36″ W ) and all connecting waters between these lakes",
+      "lat": 48.8767,
+      "lon": -90.5128,
+      "rules": [
+        {
+          "species": "Northern pike",
+          "season": "open from January 1 to April 14 and second Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Helen",
+      "lat": 49.0722,
+      "lon": -88.2714,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-1; must be greater than 56 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipigon and its tributaries downstream from the first falls, rapids, dams or lakes or the entire stream if there are no falls, rapids, dams or lakes",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Also including: waters on the islands of Lake Nipigon – including Forgan Lake, Bonner Lake, Little Bonner Lake and Jackpot Lake (Madeline Lake); Gull River – downstream from the Highway 527 bridge; Kabitotikwia River – downstream from the Highway 527 bridge; Poshkokagan River – downstream from and including the rapids (49°25′45″ N , 89°04′55″ W ) located 13 kilometres upstream from the Black Sturgeon Road bridge; Wabinosh River – downstream from Wabinosh Lake; Little Jackfish River – downstream from the centre line of the CN railway bridge"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used when angling through the ice"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only 1 barbless hook may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "No person shall use stringers, impounding devices or live holding boxes"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "A person may hold fish, other than Brook Trout or Lake Trout, in a livewell"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "No possession of live Lake Trout or Brook Trout permitted"
+        },
+        {
+          "species": "Brook trout",
+          "season": "open from fourth Saturday in April to September 15",
+          "limits": "S-1; must be greater than 56 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from March 1 to September 30",
+          "limits": "S-2 and C-1; not more than 1 greater than 70 centimetres",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": "open from January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger",
+          "season": "open from January 1 to April 14 and June 10 to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipigon – Ombabika Bay (50°15′ N , 88°15′ W ) and Wabinosh Bay (50°02′ N , 88°50′ W ) and the tributaries of the bays up to the first barrier including the Little Jackfish River downstream from the centre line of the CN railway bridge and Wabinosh River downstream of Wabinosh Lake",
+      "lat": 50.25,
+      "lon": -88.25,
+      "rules": [
+        {
+          "species": "Walleye and sauger combined",
+          "season": null,
+          "limits": "S-2 and C-2; not more than 1 greater than 46 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipigon – West Bay, the waters lying north and west of the north tip of Boles Island",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Little Savanne River from the upstream side of the bridge at Railbed Road (49°05′57″ N , 90°18′16″ W ) to its confluence with the Savanne River (48°56′53″ N , 90°15′26″ W )",
+      "lat": 49.0992,
+      "lon": -90.3044,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "text": null
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – no fishing from April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "name": "McIntyre River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Rainbow trout",
+          "season": null,
+          "limits": "S-1; must be greater than 69 centimetres, and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "McIntyre River – from the footbridge to the dam on the University property in the City of Thunder Bay",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Nipigon River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Nipigon River and Nipigon Bay – the Nipigon River from the Alexander Falls Dam in Zone 6 to Nipigon Bay in Zone 9, and the waters of Nipigon Bay in Zone 9 north of a line drawn from Simpson Island (48°49'48″ N , 87°40'40″ W ) across the bay to the mainland at 48°51'21″ N , 87°38'47″ W",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye and sauger",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Nipigon River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – no fishing from January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31 in the following areas: Nipigon River – Backpool below the Alexander Dam east of a line drawn south from the Alexander Dam Log Chute to the northernmost tip of the point of land on the east shore of the Nipigon River; Nipigon River – Gapen's Pool (49°01′ N , 88°15′ W ) that part of the Nipigon River lying east of a line drawn north from the eastern shore abutment of Highway 11/17 bridges to the western tip of a point of land on the eastern shore of the outflow from Lake Helen; Nipigon River – Parmacheene (49°05′ N , 88°19′ W ) from the downstream edge of the Parmacheene C.N.R. bridge abutments, upstream approximately 400 metres to the first narrows"
+        }
+      ]
+    },
+    {
+      "name": "Polly Lake",
+      "lat": 49.1311,
+      "lon": -88.2661,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Brook trout",
+          "season": null,
+          "limits": "S-1; must be greater than 56 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Savanne River",
+      "lat": 48.9333,
+      "lon": -90.2833,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Savanne River - from One Mile Creek to Dexter Creek.",
+      "lat": 48.9333,
+      "lon": -90.2833,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary – no fishing from April 1 to May 31"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Argon Lake – Grand Trunk Pacific Block 2",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Gessie Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Henderson Lake – Grand Trunk Pacific Block 2",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Ice Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lake Nipigon",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "McIntyre River",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Savanne Lake – Grand Trunk Pacific Block 2",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Squeers Lake",
+      "lat": 48.5167,
+      "lon": -90.55,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Nipigon River",
+      "lat": null,
+      "lon": null,
+      "dates": "from January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Granite River and Saganaga Lake – Saganaga Falls",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Greenwater Creek – from the dam on Greenwater Creek to the first island in Upper Shebandowan Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Kashabowie River – from the dam on Kashabowie Lake to the island in Upper Shebandowan Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Little Gunflint Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Little North Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Little Savanne River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Maligne River and Curran Bay (Saganaga Lake)",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Pine River – near Gunflint Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Savanne River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Sawmill Creek and Sawmill Bay – Upper Shebandowan Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Swamp River and Swamp Bay of Lower Shebandowan Lake – Conacher and Hagey Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Weikwabinonaw River – between Marks Lake and Weikwabinonaw Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Weikwabinonaw River – from Marks Lake upstream to the Weikwabinonaw Lake Road",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    },
+    {
+      "name": "Weikwabinonaw River – from Trafalgar Bay on Northern Light Lake extending upstream to its confluence with Nelson Creek, including the unnamed lake known locally as Lily Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to May 31",
+      "text": null
+    }
+  ]
+}

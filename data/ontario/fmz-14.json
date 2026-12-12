@@ -1,0 +1,456 @@
+{
+  "zone": 14,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-14",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "All lakes on Manitoulin Island are a part of Zone 10 except South Bay (Zone 13) and Lake Wolsey (Zone 14). There are some regulatory exceptions in place on Manitoulin Island. Please refer to Manitoulin Island - inland waters under Exceptions to Zone 10 Regulations.",
+    "St. Mary’s River west of the compensating works gate and the canal lock in Sault Ste. Marie is in Zone 14.",
+    "The following species are not present in this Zone and are closed to fishing all year: brook trout, splake",
+    "The following areas of Georgian Bay have different regulations that are listed in the waterbody exceptions: Big Sound of Parry Sound, Iroquois Bay, St. Marys River"
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake herring (cisco)",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 1 and May 1 to December 31",
+          "limits": "S-2; in one day, possession limit of four, not more than one greater than 86 centimetres, and C-1; in one day, possession limit of two, not more than one greater than 86 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 1 and May 1 to December 31",
+          "limits": "S-2; in one day, possession limit of four, none between 41-56 centimetres, not more than one greater than 56 centimetres, and C-1; in one day, possession limit of two, none between 41-56 centimetres, not more than one greater than 56 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-25; in one day, possession limit of 50, and C-12; in one day, possession limit of 25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Lake trout",
+      "title": null,
+      "season": null,
+      "limits": "S-1 and C-0",
+      "text": "For additional clarity on Lake Trout regulations in Georgian Bay please refer to the map located at Fisheries Management Zone 14 ( FMZ 14)",
+      "waters": [
+        {
+          "name": "Georgian Bay - waters west and south of the Killbear Channel in Georgian Bay, in the District of Parry Sound. Western boundary from Green Point to the most northerly point of Hertzberg Island to Colin Rock to the most westerly point of North Limestone Island to the southwestern point of Sandy Island to the most northern point of the largest of the Umbrella Islands to the most northern point of Frying Pan Island to the most southern point of Sans Souci Island to Mainland Point. Eastern boundary from Oak Point to the lighthouse on Jones Islands to the lighthouse on Gordon Rocks to the most northerly point of Snake Island to the lighthouse on Snug Island due east to the mainland and the swing bridge connecting Rose Point to Parry Island. Includes Five Mile Bay and waters around McLaren and Isabella Island.",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Rainbow trout",
+      "title": null,
+      "season": null,
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "North Channel (Lake Huron) - waters lying west of a straight line from the most northerly point (45°48′28″ N , 81°35′44″ W ) on the water’s edge of Cape Smith (on Manitoulin Island) to the most southerly point (45°58′05″ N , 81°29′20″ W ) on the water’s edge of Red Rock Point (east of the Town of Killarney), and east of a straight line from the most southerly point (46°10′31″ N , 82°53′06″ W ) on the water’s edge along the shore of Mary Point (east of Blind River) to the most northerly point (45°59′52″ N , 82°48′40″ W ) on the water’s edge of Cape Roberts (on the west side of Bayfield Sound on Manitoulin Island)",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "McGregor Bay (Lake Huron) - north of a line drawn from the most westerly point of McGregor Point to the most easterly point of land of Little La Cloche Island, including Iroquois Bay",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "January 1 to March 1 and third Saturday in May to December 31",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Whitefish River-Curtin Township from the mouth at the North Channel of Lake Huron, upstream to the Frood Lake Dam, east of Highway 6",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Yellow perch",
+      "title": null,
+      "season": "January 1 to March 31 and third Saturday in May to December 31",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Lake Wolsey - Gordon and Mills Townships",
+          "lat": 45.8228,
+          "lon": -82.5247
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Big Sound of Parry Sound - waters of the Big Sound in Georgian Bay, in the District of Parry Sound. Western boundary line from Cadotte Point on Parry Island to the easternmost point of Killbear Provincial Park. Southern boundary is the swing bridge connecting Rose Point to Parry Island, including Parry Sound Harbour, Hay Bay, Deep Bay and Depot Harbour.",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only one line may be used when angling through the ice"
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from January 1 to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to February 7 and April 1 to June 23 and September 1 to September 30",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-1; must be less than 61 centimetres from February 8 to March 31 and June 24 to August 31",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Big Sound of Parry Sound - waters west of the Killbear Channel in Georgian Bay, in the District of Parry Sound. Eastern boundary from Cyril Point to the southwestern most point of Spruce Island to the lighthouse located immediately north of the Nias Islands to Liddon Point of Parry Island. Western boundary from Oak Point to the lighthouse on Jones Islands to the lighthouse on Gordon Rocks to the most northerly point of Snake Island to the lighthouse on Snug Island due east to the mainland.",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake trout",
+          "season": "open from January 1 to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-0 and C-0; from January 1 to February 7 and April 1 to June 23 and September 1 to September 30",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-1; must be less than 61 centimetres from February 8 to March 31 and June 24 to August 31",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Big Sound of Parry Sound (Killbear Channel) - The waters of the Killbear Channel in Georgian Bay, in the District of Parry Sound. Eastern boundary line from Cadotte Point on Parry Island across the channel to the easternmost point of Killbear Provincial Park. Western boundary line from Cyril Point to the southernmost point of Spruce Island to the lighthouse located immediately north of the Nias Islands to the southernmost point of Rose Island to Liddon Point on Parry Island.",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Lake Trout",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "For additional clarity on regulations in Big Sound of Parry Sound please refert to the map located at Fisheries Management Zone 14 ( FMZ 14)"
+        }
+      ]
+    },
+    {
+      "name": "Iroquois Bay of the North Channel of Lake Huron",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to April 30"
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-1 and C-0; must be less than 51 centimetres and possessing a fin clip with a healed scar",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "St. Marys River - from the gates of the Compensating Works downstream to longitude 83°45′ W , which extends from Eagle Point (Hay Bay) south to the international boundary with the United States",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Two lines may be used when trolling from a boat in open water"
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "any size",
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": "open from January 1 to last day in February and May 15 to December 31",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-4 and C-2; any size",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "St. Marys River (Lake George) - Laird Township, from Pumpkin Point upstream to the Laird Township boundary",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-0 and C-0 from April 1 to June 15, Zone-wide seasons and limits apply for remainder of year",
+          "text": null
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Georgian Bay - waters locally known as the Dawson Rock, Grand Bank Area in the Territorial District of Manitoulin bounded by lines starting at 45°35′ N , 81°10′ W , then northward to 45°45′ N , 81°10′ W , then westward to 45°45′ N , 81°25′ W , then southward to 45°35′ N , 81°25′ W , then eastward to the place of beginning",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Iroquois Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to April 30",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Blackstone River and Harbour - Archipelago Township, Lot 37, Concession 5",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Moon River - Freeman Township, Lots 33, 34, 35, 36 in Concession 8, 9 and 10",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "North River - Matchedash Township, from Laughlin Falls downstream to Coldwater River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Seguin River - Town of Parry Sound",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Shawanaga River - Shawanaga Township, west of C.P.R. right-of-way",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Sucker Creek - Harrison Township, from Highway 69 downstream to a point 250 metres west of the C.P.R.",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Tug Channel and unnamed channel - Tay and Georgian Bay Townships, between Little Lake and Georgian Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before the third Saturday in May",
+      "text": null
+    }
+  ]
+}

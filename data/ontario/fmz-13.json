@@ -1,0 +1,172 @@
+{
+  "zone": 13,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-13",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "All lakes on Manitoulin Island are a part of Zone 10 except South Bay (Zone 13) and Lake Wolsey (Zone 14). There are some regulatory exceptions in place on Manitoulin Island. Please refer to the Manitoulin Island - inland waters under Exceptions to Zone 10 Regulations.",
+    "St. Mary’s River west of the compensating works gate and the canal lock in Sault Ste. Marie is in Zone 14.",
+    "Two lines may be used when trolling from a boat in open water in Lake Huron (Main Basin).",
+    "The following species are not present in this Zone and are closed to fishing all year: brook trout, splake"
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 102 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-4 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [],
+  "waterbodyExceptions": [],
+  "sanctuaries": []
+}

@@ -1,1 +1,83 @@
-# fishing-app
+# Fish helper
+
+A web app that helps you pick the best lure and technique for the fish you're after. Pick your lake (or use your phone's GPS) and it combines:
+
+- **Live weather** — air temperature history (to estimate water temperature), cloud cover, wind, rain and pressure trend
+- **Time of year** — spring, summer, fall and ice-fishing patterns
+- **Time of day** — sunrise and sunset, low light and darkness, and the moon's position
+- **Your water** — clear, stained or muddy, plus anything you know better (like your boat's water temperature)
+
+It recommends a lure, colour, depth, speed and how to fish it, with two backups and an 18-hour bite forecast.
+
+For **Ontario** it also shows whether your species is **in season today**, the **catch limits** (sport and conservation licence), **size limits**, and any **lake-specific exceptions or fish sanctuaries** near you, for your Fisheries Management Zone (FMZ).
+
+> Always check the official regulations before you keep a fish. This app is a guide, not legal advice.
+
+## Species
+
+Walleye, northern pike, largemouth bass, smallmouth bass, muskellunge, crappie, sunfish, yellow perch, channel catfish, lake trout, brook trout, and rainbow/brown trout.
+
+## Running it
+
+It's a static site with no build step and no API keys.
+
+```sh
+npm start          # serves on http://localhost:8000 (needs Python 3)
+npm test           # unit tests (Node 18+)
+```
+
+Opening `index.html` directly from disk won't work, because browsers block loading the data files that way. Use the local server, or host it.
+
+**On your phone at the lake:** GPS needs the page to be served over HTTPS. The easiest option is GitHub Pages (repo **Settings → Pages → Deploy from a branch → `main` / root**). Pages on a private repo needs a paid GitHub plan; otherwise any static host (Netlify, Cloudflare Pages, Vercel) works. Add it to your home screen for an app-like icon.
+
+## Data sources
+
+| What | Source | Notes |
+|---|---|---|
+| Weather | [Open-Meteo](https://open-meteo.com) | Free, no key |
+| Lake search | [OpenStreetMap Nominatim](https://nominatim.org) | Free; please keep usage light (one search at a time) |
+| Which zone you're in | Land Information Ontario, Fisheries Management Zone layer | Queried by your coordinates |
+| Seasons and limits | [Ontario Fishing Regulations Summary](https://www.ontario.ca/document/ontario-fishing-regulations-summary), 2026 | Transcribed into `data/ontario/fmz-N.json` |
+
+Contains information licensed under the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
+
+## How the regulations work
+
+Each `data/ontario/fmz-N.json` keeps the official wording **verbatim**: season text like `"third Saturday in May to December 31"` and limits like `"S-4 and C-2; not more than 1 greater than 46 centimetres"`. The app (`js/regs.js`) works out from that text whether the season is open on today's date, and when it next opens or closes, including rules like "Friday before the fourth Saturday in April", Labour Day and leap years.
+
+Waterbody exceptions, species exceptions and fish sanctuaries are matched to your lake by name, or by distance when the regulations give coordinates. Matching is a best effort: the box only says rules *may* apply, and links to the official zone page and the Fish ON-Line map for exact boundaries.
+
+### Updating for a new year
+
+Regulations change every year (the summary usually comes out in December). To update:
+
+1. Re-transcribe each zone page into the same JSON shape (see any `fmz-N.json`).
+2. Run `npm test`. One test checks that every season string still parses.
+
+## How the lure picks work
+
+`js/lures.js` lists each species' lures with the water temperatures, light, wind, clarity and speed they suit. `js/engine.js` scores them against the current conditions:
+
+- A **falling barometer** favours faster, reaction baits.
+- **After a cold front**, under clear skies with rising pressure, it slows down.
+- **Low light** favours topwater and baits that move a lot of water.
+- **Clarity** drives colour: natural in clear water, bright or contrasting in stained, dark or loud in muddy.
+
+Water temperature is estimated from a weighted average of the last 10 days' air temperatures. If you know the real number, type it in.
+
+These are well-known rules of thumb, not guarantees. Tweak them in `js/lures.js` to match your own experience.
+
+## Project layout
+
+```
+index.html          page
+css/style.css       styles
+js/app.js           UI and state
+js/engine.js        lure scoring, water estimate, bite forecast (pure functions)
+js/lures.js         species and lure knowledge base
+js/regs.js          season parser, limits, exception matching (pure functions)
+js/services.js      weather, place search, GPS, zone lookup
+js/draw.js          lure illustrations (SVG)
+data/ontario/       2026 Ontario regulations, one file per zone
+test/               node:test unit tests
+```

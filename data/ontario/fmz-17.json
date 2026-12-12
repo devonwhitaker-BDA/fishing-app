@@ -1,0 +1,491 @@
+{
+  "zone": 17,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-17",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "There are several Great Lakes tributaries that have aligned regulations for rainbow trout, brown trout, Pacific salmon and Atlantic salmon - refer to species exceptions.",
+    "The following species are not present in this Zone and are closed to fishing all year: splake",
+    "FMZ 17 is part of the Southern Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-0 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to November 15",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to November 15",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "1st Saturday in June to December 15",
+          "limits": "S-1; must be greater than 112 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-300; only 30 may be greater than 18 centimetres, and C-15"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "second Saturday in May to November 15",
+          "limits": "S-4 and C-1; must be between 35-50 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Atlantic salmon, brown trout, Pacific salmon and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Cobourg Brook (Cobourg Creek or Factory Creek) - between the southerly limit of the CNR right-of-way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gages Creek - between the southerly limit of the CNR right-of-way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ganaraska River - between the southerly limit of the CNR right-of-way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Regional Municipality of Durham - all waters lying between the southerly limit of the CNR right-of-way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Atlantic salmon, brown trout, Pacific salmon and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open from fourth Saturday in April to December 31 (extended fall season)",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Northumberland County - all waters downstream of Highway 2, except the Ganaraska River. Details of additional fishing opportunities for the Ganaraska River can be found below.",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Regional Municipality of Durham - all waters between Highway 2 and the southerly limit of the CNR right-of-way",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Atlantic salmon, brown trout, Pacific salmon and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open from fourth Saturday in April to August 31 and from October 15 to December 31 (extended fall season)",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Ganaraska River – from the south side of the Jocelyn Street Bridge (43°58′1.77″ N , 78°17′43.77″ W ) to the southerly limit of the CNR right-of-way (43°56′48.51″ N , 78°17′31.93″ W )",
+          "lat": 43.9672,
+          "lon": -78.2955
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "January 1 to March 1 and second Saturday in May to December 31",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Crowe Lake - Marmora Township, and the waters of the Crowe River (Marmora and Rawdon Townships)",
+          "lat": 44.4833,
+          "lon": -77.7333
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": "Zone-wide seasons apply",
+      "limits": "S-3 and C-1; none between 37-55 centimetres",
+      "text": null,
+      "waters": [
+        {
+          "name": "Balsam Lake - Bexley Township, including the waters of the Gull River upstream to the dam at Coboconk, the waters of the Rosedale River between the Trent dam at Rosedale upstream to Balsam Lake, the waters of the Trent Canal between the upstream lock at Rosedale upstream to its junction with the Rosedale River and the waters of the Trent Canal between Balsam Lake and Mitchell Lake",
+          "lat": 44.5817,
+          "lon": -78.8528
+        },
+        {
+          "name": "Mitchell Lake - Eldon Township, including the waters of the Trent Canal between Mitchell Lake and Balsam Lake, and the waters of the Trent Canal between Mitchell Lake and lock number 36 at Kirkfield",
+          "lat": 44.5794,
+          "lon": -78.9483
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Lake Scugog and Scugog River - All waters of Lake Scugog and Scugog River - including waters south of Highway 7A, Blackstock Creek, Nonquon River, as well as the Scugog River to the Trent Severn Dam in Lindsay, Mariposa Brook and East Cross Creek",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Scugog - Scugog Township, 100 metres on both sides of Highway 7A (causeways)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before second Saturday in May and November 16 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Scugog River - Lindsay in Ops Township, from Trent-Severn Dam to Ops-Fenelon Boundary",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday after second Saturday in May and November 16 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Trent River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - No fishing from January 1 to Friday after second Saturday in May and November 16 to December 31 in the following areas: Healey Falls - Seymour Township, all water flowing from the north-westerly side of the bridge on County Road 50 to Crowe Bay; Village of Hastings, 500 metres upstream of the dam and 1 kilometres downstream of the dam"
+        }
+      ]
+    },
+    {
+      "name": "Trent River - waters from the first dam (Number One) above Lake Ontario upstream to Lock Number 9 (Myers Lock) at the head of Percy Reach",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": "open from January 1 to March 1 and second Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Cobourg Brook - Town of Cobourg, from the downstream side of the lamprey barrier downstream to the south side of the King Street Bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Ganaraska River - Town of Port Hope, from Highway 401 downstream to the south side of the Jocelyn Street Bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Chemong Lake - Smith and Ennismore Townships, 100 metres on both sides of causeway (Bridgenorth Causeway) on County Road 16",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Crowe River - from the Marmora Dam downstream to the north side of the Highway 7 bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Gannon’s Narrows - Harvey and Ennismore Townships, within 100 metres of both sides of the causeway on County Road 16",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Lake Scugog",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and November 16 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Bobcaygeon River - Bobcaygeon, from Trent-Severn Dam to Pigeon Lake and Little Bob Dam to Pigeon Lake (100 metres from Little Bob Dam)",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Burleigh Falls, Perry’s Creek, Stony Lake - Smith and Harvey Townships, Trent-Severn Dam to Stony Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Fenelon River - Fenelon Falls in Fenelon Township, from Trent-Severn Dam to second power line 1 kilometres downstream",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Fishog River - from the mouth of the river at Head Lake (44°45′ N , 78°54′ W ) to the base of the waterfalls approximately 1.5 kilometres upstream",
+      "lat": 44.75,
+      "lon": -78.9,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Gull River - Coboconk in Bexley and Somerville Townships, from Trent-Severn Dam downstream to narrows approaching Balsam Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Katchewanooka Lake - Young’s Point in Smith and Douro Townships, from Trent-Severn Dam to the downstream (west) side of the Highway 28 bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Lovesick Dams - Smith and Harvey Townships, 100 metres downstream from each dam",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Lower Buckhorn Lake (Buckhorn Lake) - Smith and Harvey Townships, from Trent- Severn Dam to a point 400 metres below the dam",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Otonabee River - Peterborough, from Trent-Severn Dam at Lock 19 to Bensfort Bridge at County Road 2 (20 kilometres downstream)",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Pigeon River - Omemee in Emily Township, from Omemee Dam to C.N.R. bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Rosedale River - Rosedale in Fenelon Township, from the Trent-Severn Dam to Cameron Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Scugog River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Talbot River - Kirkfield in Carden Township, fronting Concessions 7, 8 and 9",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Trent River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday after the second Saturday in May and November 16 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Ganaraska River – from the south side of the Jocelyn Street Bridge (43°58′1.77″ N , 78°17′43.77″ W ) to the southerly limit of the C.N.R. right-of-way (43°56′48.51″ N , 78°17′31.93″ W )",
+      "lat": 43.9672,
+      "lon": -78.2955,
+      "dates": "September 1 to October 14",
+      "text": null
+    }
+  ]
+}

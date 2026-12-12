@@ -1,0 +1,1526 @@
+{
+  "zone": 16,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "Hamilton Harbour is in Zone 20",
+    "Detroit River and St. Clair River are in Zone 19",
+    "The mouth of many tributaries to Lake Huron and Georgian Bay are in Zones 13 and 14. Refer to regulations maps for Great Lake tributaries at Fishing",
+    "There are several Great Lakes tributaries that have aligned regulations for Atlantic salmon, brown trout, Pacific salmon and rainbow trout - refer to species exceptions.",
+    "Warmouth is listed as endangered in Ontario and may not be caught or possessed under a recreational fishing licence.",
+    "FMZ 16 is part of the Southern Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-0 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "first Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 31 and second Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 15 and second Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Bells Lake",
+          "lat": 44.3208,
+          "lon": -80.7358
+        }
+      ]
+    },
+    {
+      "species": "Brown trout and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "Big Creek - Walsingham Township, downstream from Regional Road 21 to Long Point Bay of Lake Erie",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "North Thames River (main branch only) - Middlesex County",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Atlantic salmon, brown trout, Pacific salmon and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Black Creek - City of Nanticoke, from Highway 3 to the junction with the Lynn River",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bronte Creek - Town of Oakville, from Highway 2 (Lakeshore Road West) to Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Credit River and tributaries - City of Mississauga, from the south side of Highway 403 bridge downstream to Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Don River and tributaries - City of Toronto, from Lake Ontario upstream to Eglinton Avenue",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Fifteen Mile Creek - City of St. Catharines and Town of Lincoln, between the Queen Elizabeth Way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Forty Mile Creek - Town of Grimsby, between the Queen Elizabeth Way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Grindstone Creek - City of Burlington, from Highway 2 (Plains Road) to Hamilton Harbour of Lake Ontario (City of Hamilton in the Region of Halton)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Highland Creek - City of Toronto from the downstream edge of the Highway 2 (Kingston Road) bridge to Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Humber River - City of Toronto, between Eglinton Avenue and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nottawasaga River - from the Boyne River downstream (north) to Georgian Bay",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rouge River - City of Toronto, between Highway 2 (Kingston Road) and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sixteen Mile Creek (Oakville Creek) - Town of Oakville, from Highway 2 (Lakeshore Road) to Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sixteen Mile Creek - Town of Lincoln, between the Queen Elizabeth Way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Spencer Creek - City of Hamilton, from Highway 102 (Cootes Drive) to Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thames River - Elgin County and Middlesex County and the Municipality of Chatham-Kent, main branch only",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Trout Pond of Waterford Ponds - City of Nanticoke",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Twelve Mile Creek (Zone 20) - City of St. Catharines, between Lakeport Road and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Twenty Mile Creek - Town of Lincoln, between the Queen Elizabeth Way and Lake Ontario",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Young’s Creek (Ryerse Creek) - Woodhouse Township, from the downstream side of the Front Road bridge to Lake Erie at Port Ryerse",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Atlantic salmon, brown trout, Pacific salmon and rainbow trout",
+      "title": "Additional fishing opportunities",
+      "season": "open from fourth Saturday in April to December 31 (extended fall season)",
+      "limits": "Zone-wide limits apply",
+      "text": null,
+      "waters": [
+        {
+          "name": "Bayfield River - Goderich and Stanley Townships, from Highway 4 to the downstream side of the Highway 21 bridge (Huron County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Beaver River - Collingwood Township, from the Thornbury Dam to Georgian Bay (Grey County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Big Creek - Walsingham Township, south of the Quance Dam to Regional Road 21 at Lynedoch",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Big Otter Creek - Bayham Township (Elgin County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bighead River - St. Vincent Township (Grey County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bronte Creek - Town of Oakville from Highway 2 (Lakeshore Road West) upstream to the south side of Highway 407",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Credit River and tributaries - from the south side of Britannia Road in the City of Mississauga upstream to the south side of the Highway 407 Bridge in the City of Brampton",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Don River and tributaries - upstream from Eglinton Avenue in the City of Toronto to the south side of Highway 407 in the Regional Municipality of York",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Grand River - from a line across the Grand River in Paris at 100 metres downstream of the Highway 2 (Dundas Street West) bridge to the edge of Lake Erie (refer to waterbody exceptions for catch and possession limits)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hog Creek - Tay Township from the C.P.R. bridge (Lot 10, Concession 6) downstream (north) to Georgian Bay (Simcoe County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Humber River and tributaries - upstream from Eglinton Avenue in the City of Toronto to the south side of the Highway 407 bridge in the Regional Municipality of York",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Little Otter Creek - Bayham Township, East branch of Big Otter Creek",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Little Sauble River - Bruce Township, from Highway 21 to Lake Huron (Bruce County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Maitland River - Colborne, Goderich, Hullett, East and West Wawanosh and Turnberry Townships, between County Road 4 and the downstream side of the Highway 21 bridge (Huron County)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nine Mile River (Lucknow River) - Ashfield and West Wawanosh Townships, between County Road 86 and Lake Huron",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "North Creek - Middleton Township, downstream of Highway 3",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rouge River - from Highway 2 (Kingston Road) in the City of Toronto upstream to the south side of Highway 407 in the Town of Markham",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sauble River - Amabel Township, from the lowest ledge of Sauble Falls 440 metres downstream to a line drawn perpendicular to the river’s current",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Saugeen River - Arran, Amabel, Brant, Elderslie and Saugeen Townships and in the Town of Walkerton and the Village of Paisley, between the southerly edge of the Municipality of Brockton Concession 2 SDR . bridge and the westerly edge of the concrete abutments downstream of Denny’s Dam",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sixteen Mile Creek (Oakville Creek) and tributaries - Town of Oakville from Highway 2 (Lakeshore Road) upstream to the south side of Highway 407",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sturgeon River and tributaries - Tay and Oro-Medonte Townships (Simcoe County), including the mouth of the Sturgeon River at Georgian Bay",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Young’s Creek - from the dam on Lot 23, Concession 3 to the downstream side of the Front Road bridge",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Walleye",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-6 and C-2; no size limits",
+      "text": null,
+      "waters": [
+        {
+          "name": "Chenail Ecarte - from the mouth of the Chenail Ecarte at Lake St. Clair to the mouth of the Sydenham River",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sydenham River - from the mouth of the Sydenham River at the Chenail Ecarte to the downstream side of the St. George Street Bridge in the Town of Dresden",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thames River - from the mouth of the Thames River at Lake St. Clair to the downstream side of the Keil Street Bridge in the Municipality of Chatham",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Bayfield River - on upstream side of Highway 21 bridge in Huron County",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April"
+        }
+      ]
+    },
+    {
+      "name": "Bayfield River Tributaries - Huron County",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Big Creek - Walsingham Township, south of the Quance Dam to Regional Road 21 at Lynedoch",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April"
+        }
+      ]
+    },
+    {
+      "name": "Big Creek - Walsingham Township, lying southerly of the dam in the Hamlet of Teeterville to the Quance Dam in the Town of Delhi",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Bruce and Grey Counties inland rivers and streams only, excluding those waters identified for this area in Zone 16 Additional fishing opportunities",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "All species (except Largemouth and Smallmouth Bass, Muskellunge and Lake Sturgeon, Northern Pike, Walleye and Sauger)",
+          "season": "open from fourth Saturday in April to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Largemouth and smallmouth bass",
+          "season": "open from fourth Saturday in June to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": "open from first Saturday in June to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": "open from second Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Walleye and sauger",
+          "season": "open from second Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Credit River and its tributaries - Town of Caledon in Regional Municipality of Peel, Upstream of Old Baseline Road",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only 1 single-pointed barbless hook may be used"
+        },
+        {
+          "species": "Brook trout, brown trout and rainbow trout",
+          "season": null,
+          "limits": "S-0 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Credit River and tributaries - from the south side of the Britannia Road bridge in the Village of Streetsville, upstream to the south side of the Old Baseline Road bridge in the Town of Caledon, Regional Municipalities of Peel and Halton, excluding Levi’s Creek (43°37′ N , 79°44′ W ) and Fletchers Creek (43°37′ N , 79°43′ W )",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April"
+        }
+      ]
+    },
+    {
+      "name": "Credit River and tributaries - from the south side of the Highway 403 bridge in the City of Mississauga, upstream to the south side of the Britannia Road bridge in the Village of Streetsville",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and August 15 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Credit River and tributaries - from the south side of the Old Baseline Road bridge in the Town of Caledon, Regional Municipality of Peel, upstream to Highway 9",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Grand River - between the West Garafraxa second Line and Scotland Street in the Town of Fergus; between Tower Street in the Town of Fergus and the Bissell Dam in Nichol Township; between 100 metres downstream of a bridge located at the southern boundary of the Elora Gorge Conservation Area and a point 100 metres upstream of Pilkington 8th Line in Pilkington Township; between 100 metres downstream of Pilkington 8th Line bridge and 100 metres upstream of Pilkington Township and Woolwich Township boundary line; and between 100 metres downstream of Pilkington Township and Woolwich Township boundary line and 100 metres upstream of Highway 86 bridge",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only 1 barbless hook may be used"
+        },
+        {
+          "species": "Brook trout, brown trout and rainbow trout",
+          "season": null,
+          "limits": "S-0 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Grand River - between the former Town of Paris (City of Brant) and Brantford from a line across the Grand River in Paris at 100 metres downstream of the Highway 2 (Dundas Street West) bridge downstream to the pedestrian and service bridge that crosses the Grand River on an angle upstream (west) of the Brant Conservation Area in the City of Brantford",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only 1 barbless hook may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 1 to Friday before fourth Saturday in April"
+        },
+        {
+          "species": "Brown trout, northern pike, rainbow trout, smallmouth bass and walleye",
+          "season": null,
+          "limits": "S-0 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Grand River - from the pedestrian and service bridge that crosses the Grand River on an angle upstream (west) of the Brant Conservation Area in the City of Brantford to the edge of Lake Erie",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Brown trout and rainbow trout (combined)",
+          "season": null,
+          "limits": "S-1 and C-0; from October 1 to December 31",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Grand River - from the Penman Dam downstream to the William Street Bridge in the former town of Paris (City of Brant)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from October 1 to November 30"
+        }
+      ]
+    },
+    {
+      "name": "Grand River - Haldimand County, from the water’s edge of Lake Erie upstream to the dam in the Town of Caledonia",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-4 and C-2; any size",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Grand River and its tributaries - downstream of the Onondaga and Tuscarora Townships line to Lake Erie",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Walleye and northern pike",
+          "season": "open from January 1 to last day in February and second Saturday in May to December 31",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Humber River and its tributaries - upstream from Eglinton Avenue",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Brook trout, brown trout and rainbow trout, combined",
+          "season": null,
+          "limits": "S-2 and C-1",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Humber River and tributaries - Regional Municipalities of York and Peel and Counties of Dufferin and Simcoe, upstream of Highway 407",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Lake Simcoe, Lake Couchiching (44°39'51\" N , 79°22'34\" W ), Green River, Trent Canal System and their tributaries - downstream from Lake Couchiching to Lock 42, the Trent Canal System in Brock and Ramara Townships, and the Severn River and its tributaries (excluding the Black River) downstream from Lake Couchiching to Wasdell Falls, all within the Regional Municipalities of York, Durham and Simcoe County and the District of Muskoka",
+      "lat": 44.6642,
+      "lon": -79.3761,
+      "rules": [
+        {
+          "species": "Lake herring (cisco)",
+          "season": "open from January 1 to March 15 and second Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake herring (cisco)",
+          "season": null,
+          "limits": "S-2 and C-1",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": "open from January 1 to March 15 and second Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake whitefish",
+          "season": "open from January 1 to March 15 and second Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-2 and C-1",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": "closed all year",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Yellow perch",
+          "season": null,
+          "limits": "S-50; in 1 day, possession limit of 100, and C-25; in 1 day, possession limit of 50",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Maitland River - Colborne and Goderich Townships, extending 550 metres downstream from Falls Reserve Waterfall to the first natural waterfall",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed to night fishing from September 15 to October 31 (1 half hour after sunset to 1 half hour before sunrise)"
+        }
+      ]
+    },
+    {
+      "name": "Maitland River - Huron County, from the downstream side of the bridge on Highway 21 to the upstream side of the bridge on County Road 4",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April"
+        }
+      ]
+    },
+    {
+      "name": "Maitland River tributaries - Huron County, from the downstream side of the bridge on Highway 21 to the upstream side of the bridge on County Road 4",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Nine Mile River - Ashfield Township, from the Port Albert Fishway to 100 metres upstream",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from fourth Saturday in April to May 15 and September 1 to November 30"
+        }
+      ]
+    },
+    {
+      "name": "Nine Mile River (Lucknow River) - Ashfield and West Wawanosh Townships, between County Road 86 and Lake Huron",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April"
+        }
+      ]
+    },
+    {
+      "name": "Nine Mile River tributaries - Huron County, Highway 86 downstream to Lake Huron",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Nottawasaga River - Essa Township, waters lying within Lot 1, Concession 5, from Highway 89 above Nicholson Dam downstream to near the confluence of the Boyne River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before second Saturday in May and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Nottawasaga River - from the Boyne River downstream (north) to the Pine River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Rainbow trout",
+          "season": null,
+          "limits": "S-0 and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Pretty River and tributaries - Collingwood and Osprey Townships",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from fourth Saturday in April to May 31"
+        }
+      ]
+    },
+    {
+      "name": "Pretty River and tributaries - Town of Collingwood and Nottawasaga Township",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Saugeen River - Amabel and Saugeen Townships, Denny’s Dam to the concrete abutments downstream",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed to night fishing from October 1 to October 31 (1 half hour after sunset to 1 half hour before sunrise)"
+        }
+      ]
+    },
+    {
+      "name": "Saugeen River - Township of Brant in the County of Bruce, from the dam face of the Maple Hill Dam to a point 300 metres downstream and including the hydro-electric power channel",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Sydenham River - Derby Township, Artificial Spawning Channels Numbers 1 and 2",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Sydenham River - City of Owen Sound, from the Mill Dam to a point 177 metres downstream",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - closed all year"
+        }
+      ]
+    },
+    {
+      "name": "Sydenham River - City of Owen Sound and Derby Township, from Inglis Falls to Mill Dam, excluding Artificial Spawning Channels Numbers 1 and 2",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from fourth Saturday in April to May 31"
+        }
+      ]
+    },
+    {
+      "name": "Sydenham River and tributaries - City of Owen Sound and Derby Township, from the base of Inglis Falls downstream to a line drawn due east from the north end of the bridge known locally as either Chinese or Rainbow Bridge to the permanent steel post marker affixed to the shore of the Sydenham River in Harrison Park",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from September 1 to September 30"
+        }
+      ]
+    },
+    {
+      "name": "Thames River - between the dam at Gordon Pittock Reservoir and the bridge at Highway 59",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 15 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "name": "Thames River - from the mouth of the Thames River at Lake St. Clair to the downstream side of the Keil Street Bridge (Municipality of Chatham)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 112 centimetres, and C-0",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Whitemans Creek (Horner Creek) - Brantford Township, between Robinson Road and Cleaver Sideroad",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only artificial lures may be used"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only 1 barbless hook may be used"
+        },
+        {
+          "species": "Brown trout or rainbow trout",
+          "season": null,
+          "limits": "S-1 and C-1; must be greater than 50 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Whitemans Creek (Horner Creek) and tributaries - from the East Quarter Town Line Road downstream to the edge of the Grand River",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before fourth Saturday in April and October 1 to December 31"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Colpoy’s Creek - Albemarle Township, from the upper bridge on County Road 9 downstream to the mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Gleason Brook - Keppel Township, from the bridge on County Road 26 to the mouth",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Saugeen River",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Sydenham River",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Bayfield River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Big Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Big Otter Creek - Town of Tillsonburg, from Black’s Dam to the north side of the bridge at Oxford Street",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Bradleys Creek - Yarmouth Township, from the Elgin County Road 35 dam to Catfish Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Credit River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Lafontaine Creek and its tributaries - Township of Tiny in the County of Simcoe, at 44º43′15.167″ N , 80º01′48.461″ W",
+      "lat": 44.7209,
+      "lon": -80.0301,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Maitland River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Nine Mile River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "North Creek - Walsingham Township, south of Highway 3",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Stoney Creek - Walsingham Township, south of Highway 3 to Big Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Sturgeon River and tributaries - Tay and Oro-Medonte Townships, upstream (south) from the lamprey barrier",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Young’s Creek (Ryerse Creek) - Woodhouse Township and the City of Nanticoke, between the dam on Lot 23, Concession 3 (former Township of Charlotteville) and the downstream side of the bridge on the Lakeshore Road at Port Ryerse",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April",
+      "text": null
+    },
+    {
+      "name": "Credit River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and August 15 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Bayfield River tributaries",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Big Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Bronte Creek - City of Burlington and Flamborough Township, from the C.P.R. track in the Village of Progreston downstream to the south side of Highway 407, including part of Limestone Creek upstream to Steeles Avenue in the Town of Milton",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Credit River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Fisher’s Creek - Walsingham Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Galt Creek (Mill Creek) - upstream from the boundary of North Dumfries and Puslinch Townships, including Aberfoyle Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Grindstone Creek - Flamborough Township and City of Burlington, from Waterdown Road to Highway 2 (Plains Road)",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Gully Creek and tributaries – Goderich Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Humber River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Maitland River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Naftel’s Creek and tributaries – Huron County",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Nine Mile River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Normandale Creek (Potters Creek) - Walsingham Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Pretty River and tributaries",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Whitemans Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the fourth Saturday in April and October 1 to December 31",
+      "text": "refer to waterbody exceptions for details"
+    },
+    {
+      "name": "Boyne River - Tosorontio Township, from the dam in Earl Rowe Provincial Park downstream (east) to the park boundary",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Nottawasaga River",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before the second Saturday in May and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Silver Creek and tributaries - Town of Collingwood, Collingwood and Nottawasaga Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to May 31 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Grand River",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before the fourth Saturday in April",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Beaver River - Thorah Township, from the CNR railway bridge in the town of Beaverton upstream to Highway 12/48",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Pefferlaw River- Town of Georgina, from Highway 48 upstream to the dam in the village of Pefferlaw",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Severn River - Morrison Township, between Coopers Falls Road bridge, downstream to a line extending southerly across the river from the westerly limit of Lot 17, Concession A",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Talbot River and tributaries excluding the Trent Canal system - Thorah and Mara Townships, the area between the eastern side of Highway 12 upstream to the dam in Lot 6, Concession 11",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Thames River",
+      "lat": null,
+      "lon": null,
+      "dates": "March 15 to Friday before second Saturday in May",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Beatty Saugeen River and tributaries - Normanby and Bentinck Townships and that part of Egremont Township from Highway 6 upstream to the dams at Orchard Park",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Bighead River tributaries - Sydenham, St. Vincent and Holland Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Indian Brook and tributaries - Collingwood Township",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Indian River - Sarawak Township, from Georgian Bay to Indian Falls",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Judges Creek - Eastnor Township, from the first falls above County Road 9 to Georgian Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Keefer’s Creek - Sydenham Township, between the water’s edge of Owen Sound and Slattery Mills Falls",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Little Sauble River and tributaries - Bruce Township, all waters upstream of a line drawn across the river at a point 180 metres upstream from the foot bridge in Inverhuron Provincial Park",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Meux Creek - Neustadt Village in Normanby Township, from dam face to South Saugeen River",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Mill Creek and tributaries – Euphrasia and Collingwood Townships, downstream of Mitchell’s Falls to the Euphrasia and Collingwood Townline",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Orchard Creek (Centreville Creek) and tributaries - St. Vincent Township",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Park Head Creek - Amabel Township, from the confluence of Park Head Creek with the Sauble River upstream to Bruce County Road 10",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Pretty River and tributaries",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Sangs Creek and tributaries – Arran Township",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Sydenham River",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Telfer Creek (Bothwell’s Creek) - Sydenham Township, Grey County",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Willow Creek - St. Edmunds Township",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31",
+      "text": null
+    },
+    {
+      "name": "Nine Mile River",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 15 and September 1 to November 30",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Pottawatomi River and Maxwell Creek - City of Owen Sound and Derby Township, from the fourth Avenue West Bridge upstream to the base of the escarpment",
+      "lat": null,
+      "lon": null,
+      "dates": "fourth Saturday in April to May 31 and September 1 to September 30",
+      "text": null
+    },
+    {
+      "name": "Sydenham River",
+      "lat": null,
+      "lon": null,
+      "dates": "September 1 to September 30",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Maitland River",
+      "lat": null,
+      "lon": null,
+      "dates": "September 15 to October 31 (No night fishing)",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Saugeen River",
+      "lat": null,
+      "lon": null,
+      "dates": "October 1 to October 31 (No night fishing)",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Grand River",
+      "lat": null,
+      "lon": null,
+      "dates": "October 1 to November 30",
+      "text": "refer to waterbody exceptions"
+    }
+  ]
+}

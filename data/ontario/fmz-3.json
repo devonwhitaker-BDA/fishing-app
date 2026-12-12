@@ -1,0 +1,221 @@
+{
+  "zone": 3,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-3",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "That part of the Berens River that is between Zone 2 and Zone 4, is wholly within Zone 4.",
+    "That part of the Missinaibi River and Moose River that is between Zone 3 and Zone 8, is wholly within Zone 8.",
+    "Universal Transverse Mercator ( UTM ) coordinates are in UTM Zone 16.",
+    "The following species are not present in this Zone and are closed to fishing all year: Atlantic salmon, brown trout, channel catfish, crappie, muskellunge, Pacific salmon",
+    "FMZ 3 is part of the Northeast Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 15",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 15 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-6; not more than 2 greater than 61 centimetres, of which not more than one greater than 86 centimetres, and C-2; not more than one greater than 61 centimetres, none greater than 86 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than one greater than 46 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Pelican Lake",
+          "lat": 49.9114,
+          "lon": -84.1358
+        },
+        {
+          "name": "Scaup Lake",
+          "lat": 50.0328,
+          "lon": -84.1503
+        }
+      ]
+    },
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Brave Lake",
+          "lat": 49.8542,
+          "lon": -84.3453
+        }
+      ]
+    },
+    {
+      "species": "Rainbow Trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-5 and C-2",
+      "text": null,
+      "waters": [
+        {
+          "name": "Swallow Lake",
+          "lat": 49.9206,
+          "lon": -84.1364
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [],
+  "sanctuaries": [
+    {
+      "name": "French Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "Hanlan Township, from its outflow at French Lake to the area between Hanlan and Wolverine lakes from Lot 13, Concession 10 to Lot 16, Concession 11 (known locally as Hanlan Narrows) and Ryland Creek from its outflow at French Lake to its intersection with the Concession 7 road"
+    },
+    {
+      "name": "Fushimi Lake, Valentine River and Hanlan Lake",
+      "lat": 49.8289,
+      "lon": -83.8722,
+      "dates": "April 1 to June 15",
+      "text": "The embayment of Fushimi Lake northeast of the narrows (49°49'44\" N , 83°52'20\" W ), the Valentine River, and the northwest embayment of Hanlan Lake at the mouth of the Valentine River (49°50'39\" N , 83°49'49\" W )"
+    },
+    {
+      "name": "Holland Lake and Holland Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "Stoddart Township"
+    },
+    {
+      "name": "Pivabiska River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "lying between its outflow from Pivabiska Lake in Lot 28, Concession 12 (Casgrain Township) downstream to the point where it intersects 49°52′ N (Ritchie Township)"
+    },
+    {
+      "name": "Sainte Therese Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "from its mouth at Lac Sainte Therese upstream to the point where it crosses the south boundary of Lot 26, Concession 7 (Casgrain Township) and the unnamed tributary lying between Sainte Therese Creek and Highway 583 in Lots 25 and 26, Concession 8"
+    },
+    {
+      "name": "Stoddart Creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "Stoddart Township, between Stoddart Lake and the Valentine River"
+    },
+    {
+      "name": "Valentine River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": "from Wolverine Lake to Pivabiska Lake"
+    }
+  ]
+}

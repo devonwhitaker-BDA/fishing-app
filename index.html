@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fish helper</title>
+<meta name="description" content="Pick the best lure and technique for the fish you're after, from live weather, time of year and time of day, with Ontario seasons, catch limits and size limits for your zone.">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="band top">
+  <div class="wrap">
+    <h1>Fish helper</h1>
+    <form id="find" autocomplete="off">
+      <label for="q" class="vh">Lake name or coordinates</label>
+      <input id="q" type="search" placeholder="Lake name, or coordinates like 44.40, -79.42" enterkeyhint="search">
+      <button type="submit">Find</button>
+      <button type="button" id="gps" class="ghost">Use my GPS</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="results"></ul>
+    <div class="row">
+      <label class="field">Target fish
+        <select id="sp"></select>
+      </label>
+      <fieldset class="seg" id="clar">
+        <legend>Water clarity</legend>
+        <label><input type="radio" name="clar" value="clear"><span>Clear</span></label>
+        <label><input type="radio" name="clar" value="stained" checked><span>Stained</span></label>
+        <label><input type="radio" name="clar" value="muddy"><span>Muddy</span></label>
+      </fieldset>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band pick">
+    <div class="wrap">
+      <div id="closed" class="alert" hidden></div>
+      <div class="hero">
+        <div class="art" id="art"></div>
+        <div class="info">
+          <p class="where" id="where">Example conditions for this time of year</p>
+          <h2 id="lure">Loading…</h2>
+          <div class="chips" id="chips"></div>
+          <p class="how" id="how"></p>
+          <ul class="why" id="why"></ul>
+        </div>
+        <div class="bite" id="bite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band regs" id="regs">
+    <div class="wrap" id="regsBody"></div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h3>Also try</h3>
+      <div class="also" id="also"></div>
+    </div>
+  </section>
+
+  <section class="band clock">
+    <div class="wrap">
+      <h3 id="clockTitle">Bite forecast, next 18 hours</h3>
+      <p class="sub" id="windows"></p>
+      <div class="bars" id="bars"></div>
+      <p class="sub small">Based on sunrise and sunset, the moon's position, pressure, wind and cloud. A rule of thumb, not a promise.</p>
+    </div>
+  </section>
+
+  <section class="band cond">
+    <div class="wrap">
+      <h3>Conditions</h3>
+      <p class="sub">Filled in from live weather when you pick a lake. Change any value if you know better, for example from your boat's temperature gauge.</p>
+      <div class="grid" id="cond">
+        <label class="field">Water temperature <span class="src" id="srcWater"></span>
+          <span class="unit"><input id="water" type="number" step="0.5" inputmode="decimal"><b id="wUnit">°C</b></span>
+        </label>
+        <label class="field">Sky <span class="src" id="srcSky"></span>
+          <select id="sky"><option value="sun">Sunny</option><option value="part">Partly cloudy</option><option value="over">Overcast</option></select>
+        </label>
+        <label class="field">Wind <span class="src" id="srcWind"></span>
+          <span class="unit"><input id="wind" type="number" step="1" min="0" inputmode="numeric"><b>km/h</b></span>
+        </label>
+        <label class="field">Pressure <span class="src" id="srcTrend"></span>
+          <select id="trend"><option value="falling">Falling</option><option value="steady">Steady</option><option value="rising">Rising</option><option value="front">After a cold front</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="ice"> Fishing through the ice</label>
+        <label class="check"><input type="checkbox" id="fahr"> Show °F</label>
+      </div>
+      <button type="button" id="reset" class="ghost dark">Reset to live values</button>
+      <dl class="facts" id="facts"></dl>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p>Weather from <a href="https://open-meteo.com">Open-Meteo</a>. Places from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Zone boundaries from Land Information Ontario. Regulations transcribed from the <a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary">Ontario Fishing Regulations Summary</a> (2026). Contains information licensed under the Open Government Licence – Ontario.</p>
+    <p><strong>Always check the official regulations before you keep a fish.</strong> Rules change, and individual lakes, rivers and sanctuaries can have their own exceptions. You need a valid Ontario fishing licence and Outdoors Card.</p>
+  </div>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

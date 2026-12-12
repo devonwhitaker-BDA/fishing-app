@@ -1,0 +1,276 @@
+{
+  "zone": 20,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-20",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "Hamilton Harbour is in Zone 20.",
+    "The Niagara River downstream of the falls is in Zone 20.",
+    "American eel is a specially protected species and may not be caught or possessed under a recreational fishing licence.",
+    "The following species are not present in this Zone and are closed to fishing all year: brook trout, splake",
+    "All waters of FMZ 20: Two lines may be used when angling from a boat in open water, excluding: Hamilton Harbour; Toronto Harbour; Frenchman’s Bay; Murray Canal; Presqu’ile Bay; Weller’s Bay; East Lake; West Lake; St. Lawrence River (waters lying east of a line drawn between Bishops Point and the easternmost tips of Howe and Wolfe islands); all other tributaries to Lake Ontario"
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    },
+    {
+      "name": "Bass",
+      "limits": "Aggregate bass limits apply (S-6 and C-2)"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-1; must be greater than 63 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth bass",
+      "periods": [
+        {
+          "label": "Early season catch and release",
+          "season": "January 1 to May 10",
+          "limits": "S-0 and C-0"
+        },
+        {
+          "label": "Regular season",
+          "season": "third Saturday in June to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Smallmouth bass",
+      "periods": [
+        {
+          "label": "Early season catch and release",
+          "season": "January 1 to May 10",
+          "limits": "S-0 and C-0"
+        },
+        {
+          "label": "Regular season",
+          "season": "first Saturday in July to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-3 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 31 and first Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-100 and C-50"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 1 and first Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 63 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Walleye",
+      "title": null,
+      "season": null,
+      "limits": "S-4 and C-2; no size limit",
+      "text": null,
+      "waters": [
+        {
+          "name": "St. Lawrence River, waters east of a line drawn between Bishops Point and the easternmost tips of Howe and Wolfe Islands, and including Lake St. Francis",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Yellow perch",
+      "title": null,
+      "season": "open from January 1 to March 31 and second Saturday in May to December 31",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Lake St. Francis and the waters of the St. Lawrence River lying east of Robert H. Saunders Generating Station",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "All waters of FMZ 20",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Two lines may be used when angling from a boat in open water, excluding: Hamilton Harbour; Toronto Harbour; Frenchman’s Bay; Murray Canal; Presqu’ile Bay; Weller’s Bay; East Lake; West Lake; St. Lawrence River (waters lying east of a line drawn between Bishops Point and the easternmost tips of Howe and Wolfe islands); all other tributaries to Lake Ontario"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Consecon Creek - Hillier and Ameliasburgh Townships, from the dam in the Village of Consecon to Weller’s Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before first Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Consecon Creek - Hillier Township, from Lot 86 in Concession 5 to the mouth of the creek",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before first Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Moira River and Bay of Quinte - from the Lott Dam downstream, including Belleville Harbour in the Bay of Quinte",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before first Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Napanee River - Town of Napanee, from the waterfalls at Springside Park downstream to the bridge at Centre Street",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before first Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Trent River - City of Quinte West, between the first dam north of Lake Ontario downstream to the south side of the Dundas Street bridge and the Trent Canal from Lock Number 1 downstream to where it joins the Trent River",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before first Saturday in May",
+      "text": null
+    }
+  ]
+}

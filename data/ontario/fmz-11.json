@@ -1,0 +1,1034 @@
+{
+  "zone": 11,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-11",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "Some brook trout additional fishing opportunities in Zone 11 also have bait restrictions.",
+    "As of January 1, 2025 all waters where angling is permitted in Zone 11 are included in the dip netting season (October 1 to December 15) for lake herring (cisco) and lake whitefish."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "February 15 to September 30",
+          "limits": "S-5; not more than 1 greater than 31 centimetres, and C-2; none greater than 31 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "February 15 to third Sunday in March and third Saturday in May to Labour Day",
+          "limits": "S-2; not more than 1 greater than 40 centimetres, and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 122 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-6; not more than two greater than 61 centimetres, of which not more than 1 is greater than 86 centimetres and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; none between 43-60 centimetres, not more than 1 greater than 60 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Brook trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-5 and C-2; no size limit",
+      "text": "View these waterbodies and additional information on Fish ON-Line.",
+      "waters": [
+        {
+          "name": "Barnett Lake",
+          "lat": 47.1514,
+          "lon": -80.0436
+        },
+        {
+          "name": "Bartle Lake",
+          "lat": 47.5,
+          "lon": -79.8333
+        },
+        {
+          "name": "Bastien Lake (Tower Lake)",
+          "lat": 46.3989,
+          "lon": -78.9144
+        },
+        {
+          "name": "Beach Lake",
+          "lat": 46.7364,
+          "lon": -79.7967
+        },
+        {
+          "name": "Best Lake 73",
+          "lat": 47.1583,
+          "lon": -79.7614
+        },
+        {
+          "name": "Brown’s Lake",
+          "lat": 47.1158,
+          "lon": -80.0883
+        },
+        {
+          "name": "Coppersand Lake",
+          "lat": 47.1456,
+          "lon": -80.0631
+        },
+        {
+          "name": "Dokis Pond",
+          "lat": 46.1231,
+          "lon": -80.0461
+        },
+        {
+          "name": "Fork Lake",
+          "lat": 46.1536,
+          "lon": -78.7314
+        },
+        {
+          "name": "Froggy Lake",
+          "lat": 46.2867,
+          "lon": -79.1228
+        },
+        {
+          "name": "Gillies Limit Lake 19",
+          "lat": 47.2678,
+          "lon": -79.7831
+        },
+        {
+          "name": "Gillies Limit Lake 51",
+          "lat": 47.2825,
+          "lon": -79.7122
+        },
+        {
+          "name": "Glassy Lake",
+          "lat": 46.3878,
+          "lon": -79.1139
+        },
+        {
+          "name": "Herbert Lake",
+          "lat": 46.98,
+          "lon": -80.1381
+        },
+        {
+          "name": "High Lake",
+          "lat": 46.8961,
+          "lon": -80.3411
+        },
+        {
+          "name": "Hillcrest Lake",
+          "lat": 47.0144,
+          "lon": -80.0567
+        },
+        {
+          "name": "Hook Lake",
+          "lat": 47.1361,
+          "lon": -79.8464
+        },
+        {
+          "name": "Hush Hush Lake",
+          "lat": 47.1367,
+          "lon": -80.0483
+        },
+        {
+          "name": "Indian Lake",
+          "lat": 46.4681,
+          "lon": -79.1386
+        },
+        {
+          "name": "Lake 697",
+          "lat": 46.4975,
+          "lon": -79.0667
+        },
+        {
+          "name": "Lake 2 (Pothole 2)",
+          "lat": 46.5033,
+          "lon": -79.1622
+        },
+        {
+          "name": "Little McConnell Lake",
+          "lat": 46.7533,
+          "lon": -79.3369
+        },
+        {
+          "name": "Love Lake",
+          "lat": 45.9889,
+          "lon": -79.3297
+        },
+        {
+          "name": "Malloch Lake",
+          "lat": 47.0786,
+          "lon": -80.0511
+        },
+        {
+          "name": "Mirror Lake",
+          "lat": 46.4233,
+          "lon": -79.1181
+        },
+        {
+          "name": "Montreuil Lake",
+          "lat": 46.4317,
+          "lon": -78.9078
+        },
+        {
+          "name": "Mowat Lake",
+          "lat": 47.4808,
+          "lon": -79.9603
+        },
+        {
+          "name": "Mug Lake",
+          "lat": 46.7425,
+          "lon": -79.375
+        },
+        {
+          "name": "Norway Lake",
+          "lat": 46.7522,
+          "lon": -79.2522
+        },
+        {
+          "name": "Pine Lake",
+          "lat": 46.7464,
+          "lon": -79.2775
+        },
+        {
+          "name": "Pole Lake",
+          "lat": 46.7292,
+          "lon": -79.3639
+        },
+        {
+          "name": "Price Lake",
+          "lat": 46.9675,
+          "lon": -80.1256
+        },
+        {
+          "name": "Quarry Lake",
+          "lat": 46.7286,
+          "lon": -79.3533
+        },
+        {
+          "name": "Redbark Lake",
+          "lat": 46.9958,
+          "lon": -80.1653
+        },
+        {
+          "name": "Robert Lake (Head Lake)",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Roko Lake",
+          "lat": 47.12,
+          "lon": -80.0478
+        },
+        {
+          "name": "Round Lake",
+          "lat": 46.7761,
+          "lon": -79.3153
+        },
+        {
+          "name": "Secord Lake",
+          "lat": 46.7569,
+          "lon": -79.415
+        },
+        {
+          "name": "Side Rock Lake",
+          "lat": 47.0767,
+          "lon": -80.0594
+        },
+        {
+          "name": "Strathcona Lake 25",
+          "lat": 47.0231,
+          "lon": -79.7778
+        },
+        {
+          "name": "Teasdale Lake",
+          "lat": 46.3556,
+          "lon": -79.0417
+        },
+        {
+          "name": "Turtle Lake",
+          "lat": 46.1542,
+          "lon": -79.0311
+        },
+        {
+          "name": "Whitefawn Lake",
+          "lat": 46.3897,
+          "lon": -79.4647
+        }
+      ]
+    },
+    {
+      "species": "Lake Trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": "S-2 and C-1; no size limit",
+      "text": null,
+      "waters": [
+        {
+          "name": "Crooked Lake",
+          "lat": 46.0458,
+          "lon": -79.8433
+        },
+        {
+          "name": "Hearst Lake",
+          "lat": 47.2911,
+          "lon": -79.7594
+        },
+        {
+          "name": "Justin Lake (First Justin)",
+          "lat": 47.3433,
+          "lon": -79.8908
+        },
+        {
+          "name": "Kingston Lake",
+          "lat": 47.5881,
+          "lon": -80.0942
+        },
+        {
+          "name": "Kitt Lake",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "McNab Lake",
+          "lat": 47.1633,
+          "lon": -79.6717
+        },
+        {
+          "name": "Roosevelt Lake",
+          "lat": 47.2606,
+          "lon": -79.7125
+        },
+        {
+          "name": "Stormy Lake",
+          "lat": 46.0797,
+          "lon": -79.7747
+        },
+        {
+          "name": "Threetrails Lake",
+          "lat": 46.7353,
+          "lon": -79.2717
+        },
+        {
+          "name": "Tooth Lake",
+          "lat": 47.1814,
+          "lon": -79.5086
+        }
+      ]
+    },
+    {
+      "species": "Lake Trout",
+      "title": null,
+      "season": "closed all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Florence Lake",
+          "lat": 47.2267,
+          "lon": -80.5525
+        }
+      ]
+    },
+    {
+      "species": "Lake Trout",
+      "title": null,
+      "season": null,
+      "limits": "S-2; not more than 1 greater than 50 centimetres, and C-1",
+      "text": null,
+      "waters": [
+        {
+          "name": "Cross Lake",
+          "lat": 46.8719,
+          "lon": -79.9658
+        },
+        {
+          "name": "Diamond Lake",
+          "lat": 47.2033,
+          "lon": -80.2436
+        },
+        {
+          "name": "Kokoko Lake",
+          "lat": 47.0919,
+          "lon": -80.0292
+        },
+        {
+          "name": "Makobe Lake",
+          "lat": 47.4469,
+          "lon": -80.4297
+        }
+      ]
+    },
+    {
+      "species": "Lake Trout",
+      "title": null,
+      "season": null,
+      "limits": "S-1 and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Obabika Lake",
+          "lat": 47.0167,
+          "lon": -80.2739
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [
+    {
+      "name": "Cut Lake - McAuslan Township",
+      "lat": 46.7631,
+      "lon": -79.2672,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "name": "French River - waters lying south of the Five Finger Rapids, and west of the Chaudière Dam downstream to the Highway 69 bridge including Wolseley Bay, the North Channel of the French River, 18 Mile Bay, Ranger Bay and Dry Pine Bay to the Highway 607 Bridge",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": "Largemouth and smallmouth bass combined",
+          "season": null,
+          "limits": "S-4 and C-2; any size",
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1; must be greater than 137 centimetres, and C-0",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4; not more than 1 greater than 61 centimetres, none greater than 86 centimetres, C-2; none greater than 61 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Green Lake - Parkman Township",
+      "lat": 46.8072,
+      "lon": -79.2472,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Brook trout",
+          "season": "open from May 1 to September 30",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "McConnell Lake - McAuslan Township",
+      "lat": 46.7397,
+      "lon": -79.3397,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipissing - Iron Island vicinity, 100 metres around shore",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 16 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipissing - Wasi Falls, waters of Lake Nipissing lying east of the east boundary of Lot 9, Concession 24, and south of a line joining this projection where it meets Lake Nipissing to the northwest tip of Burford Point, and mouth of the Wistiswasing River (North Himsworth Township)",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from March 16 to May 31 and October 1 to November 30"
+        }
+      ]
+    },
+    {
+      "name": "Lake Nipissing - including the waters of the French River from the Chaudière and the Little Chaudière dams to Lake Nipissing; the west bay of Lake Nipissing in Haddo Township; the northwest bay of Lake Nipissing to the falls of MacPherson Creek; the Sturgeon River from Lake Nipissing to the dam at Sturgeon Falls; the Veuve River from Lake Nipissing to the chutes located in Lot 5 in Concession 1 in Caldwell Township; the Lavase River from Lake Nipissing to the Champlain Park Boat Ramp (46°14'31\" N., 79°25'11\" W ) in the city of North Bay, the South River from Lake Nipissing to Highway 654; and the entire West Arm of Lake Nipissing including Cross Lake",
+      "lat": null,
+      "lon": null,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Closed to all species - from March 16 to Friday before third Saturday in May and December 1 to December 31"
+        },
+        {
+          "species": "Muskellunge",
+          "season": "open from third Saturday in June to November 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Muskellunge",
+          "season": null,
+          "limits": "S-1 and C-0; must be greater than 137 centimetres",
+          "text": null
+        },
+        {
+          "species": "Northern pike",
+          "season": null,
+          "limits": "S-4 and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres",
+          "text": null
+        },
+        {
+          "species": "Walleye and yellow perch",
+          "season": "open from January 1 to March 15 and third Saturday in May to October 15",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "S-2 and C-1; must be between 40-45 centimetres",
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Lake Temagami",
+      "lat": 46.9933,
+      "lon": -80.0708,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Only live or dead baitfish less than 13 centimetres in length may be used as bait"
+        },
+        {
+          "species": "Lake trout",
+          "season": "open February 15 to third Sunday in March and third Saturday in May to September 30",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-2; not more than 1 greater than 50 centimetres, and C-1, from February 15 to third Sunday in March and third Saturday in May to Labour Day",
+          "text": null
+        },
+        {
+          "species": "Lake trout",
+          "season": null,
+          "limits": "S-0 and C-0; day after Labour Day to September 30",
+          "text": null
+        },
+        {
+          "species": "Lake whitefish",
+          "season": null,
+          "limits": "S-25 and C-12",
+          "text": null
+        },
+        {
+          "species": "Walleye",
+          "season": null,
+          "limits": "none between 46-60 centimetres, not more than 1 greater than 60 centimetres",
+          "text": null
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from Monday after third Sunday in March to June 15 in the following areas: Gull Creek from dam at outlet of Gull Lake to 200 metres in an arc extending into Lake Temagami; Kokoko Bay north of Island 1063; Spawning Creek from Spawning Lake, including all waters of Spawning Bay and Loon Bay"
+        }
+      ]
+    },
+    {
+      "name": "Shanty Lake - McAuslan Township",
+      "lat": 46.7625,
+      "lon": -79.3281,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from January 1 to April 30 and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "name": "Surecatch Lake - Parkman Township",
+      "lat": 46.8019,
+      "lon": -79.2542,
+      "rules": [
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Live fish may not be used as bait or possessed for use as bait"
+        },
+        {
+          "species": "Brook trout",
+          "season": "open from May 1 to September 30",
+          "limits": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "name": "Trout Lake - City of North Bay and East Ferris Township",
+      "lat": 46.3192,
+      "lon": -79.3364,
+      "rules": [
+        {
+          "species": "Lake trout and Atlantic salmon",
+          "season": "open from third Saturday in June to Friday before fourth Saturday in June",
+          "limits": null,
+          "text": null
+        },
+        {
+          "species": "Lake trout and Atlantic salmon",
+          "season": null,
+          "limits": "S-1 and C-1; must be less than 55 centimetres",
+          "text": null
+        },
+        {
+          "species": null,
+          "season": null,
+          "limits": null,
+          "text": "Fish sanctuary - no fishing from May 15 to July 31 in the following areas: Trout Lake - East Ferris Township, lying between the water’s edge and a line drawn 30 metres in perpendicular distance from Poplar Island along the west side of the island from the northwest tip of the island to the southwest tip of the island; Trout Lake - Widdifield Township, lying within a line drawn from the most westerly tip of Kirkwood Island, commonly known as Camp Island extending 50 metres into the water and paralleling the shore for a distance of 500 metres then back to the south shore"
+        }
+      ]
+    }
+  ],
+  "sanctuaries": [
+    {
+      "name": "Aurora Lake - Gamble Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Four Mile Creek - Widdifield Township, within Lots 8 and 9 in Concession B",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Little Aurora Lake - Gamble Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Little Whitepine Lake - Gamble Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Whirligig Lake - Gamble Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Whitepine Lake - Gamble Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Blue Lake - McAuslan Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to April 30 and October 1 to December 31",
+      "text": null
+    },
+    {
+      "name": "Shanty Lake",
+      "lat": 46.7625,
+      "lon": -79.3281,
+      "dates": "January 1 to April 30 and October 1 to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Wicksteed Lake - Kenny, Gladman, Flett, Gooderham and Milne Townships",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Cut Lake",
+      "lat": 46.7631,
+      "lon": -79.2672,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "McConnell Lake",
+      "lat": 46.7397,
+      "lon": -79.3397,
+      "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Kaibuskong Bay - in front of Bonfield Township",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Kaibuskong River - from Sheedy Lake to Kaibuskong Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Sharpes Creek - from Highway 17 to Kaibuskong Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Talon Lake - in front of Olrig and Calvin Townships, including Kaibuskong Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Restoule Lake and River - Patterson Township, that part in Lots 24 and 25, Concessions 3 and 4",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Duchesney Creek - City of North Bay and Commanda Township, from Lake Nipissing to the C.N.R. bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "March 16 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Lake Nipissing",
+      "lat": null,
+      "lon": null,
+      "dates": "March 16 to Friday before third Saturday in May",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "South River - the waters of the South River lying between the bridge that forms part of Highway 654 and the northerly boundary of Concession 14 (Nipissing Township)",
+      "lat": null,
+      "lon": null,
+      "dates": "March 16 to Friday before third Saturday in May and October 1 to November 30",
+      "text": null
+    },
+    {
+      "name": "Lake Nipissing",
+      "lat": null,
+      "lon": null,
+      "dates": "March 16 to May 31 and October 1 to November 30",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Ferrim Creek - Cynthia Township, from Ferrim Lake to 200 metres in an arc extending out into Kokoko Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "Monday after third Sunday in March to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Lake Temagami",
+      "lat": 46.9933,
+      "lon": -80.0708,
+      "dates": "Monday after third Sunday in March to June 15",
+      "text": "refer to waterbody exceptions"
+    },
+    {
+      "name": "Anima-Nipissing River - Banting Township, from 100 metres in an arc extending out into Red Squirrel Lake to a point upstream 400 metres",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Friday Creek - Cassels Township, including the waters in an arc extending 200 metres out into Obashkong Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Kanichee Creek - Strathy Township, from Kanichee Lake to 200 metres in an arc extending out into Net Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Mattawa River - Papineau and Mattawan Townships, from the face of Hurdman Dam to 200 metres downstream",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Montreal River - Town of Latchford and Gillies Limit Township, Ontario Hydro dam to 30 metres south of the Ontario Northland Transportation Commission bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Montreal River (Ragged Chute Dam) – Gillies Limit Township, the waters from the Ragged Chute Dam (47°16′33.87″ N , 79°40′21.60″ W ) to 150 metres downstream of the concrete abutments at Fountain Falls (47°16′10.64″ N , 79°39′07.25″ W ).",
+      "lat": 47.2761,
+      "lon": -79.6727,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Net Creek - Cassels Township, from dam on Net Lake to 200 metres in an arc extending out into Cassels Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Net Lake - Temagami Township, 100 metres easterly and westerly of the O.N.R. bridge",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Thieving Bear Creek - Best Township, from Thieving Bear Lake to 200 metres in an arc extending out into Net Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Tomiko River - from the bridge in Lot 8, Concession 4, Grant Township to Tomiko Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to June 15",
+      "text": null
+    },
+    {
+      "name": "Memesagamesing Lake and Rainy Creek - Hardy Township, waters that fall within Lots 22, 23, 24, 25, Concession 7",
+      "lat": null,
+      "lon": null,
+      "dates": "April 1 to Friday before third Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Trout Lake",
+      "lat": 46.3192,
+      "lon": -79.3364,
+      "dates": "May 15 to July 31",
+      "text": "refer to waterbody exceptions"
+    }
+  ]
+}

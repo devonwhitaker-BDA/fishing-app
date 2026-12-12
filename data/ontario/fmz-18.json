@@ -1,0 +1,508 @@
+{
+  "zone": 18,
+  "source": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-18",
+  "pageUpdated": "August 04, 2026",
+  "notes": [
+    "FMZ 18 is part of the Southern Bait Management Zone ( BMZ )."
+  ],
+  "aggregate": [
+    {
+      "name": "Trout and salmon (including splake)",
+      "limits": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined"
+    }
+  ],
+  "species": [
+    {
+      "name": "Atlantic salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Brook trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Brown trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Crappie",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        }
+      ]
+    },
+    {
+      "name": "Lake sturgeon",
+      "periods": [
+        {
+          "label": null,
+          "season": "closed all year",
+          "limits": null
+        }
+      ]
+    },
+    {
+      "name": "Lake trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "fourth Saturday in May to September 8",
+          "limits": "S-2 and C-1"
+        }
+      ]
+    },
+    {
+      "name": "Lake whitefish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        }
+      ]
+    },
+    {
+      "name": "Largemouth and smallmouth bass combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Muskellunge",
+      "periods": [
+        {
+          "label": null,
+          "season": "1st Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        }
+      ]
+    },
+    {
+      "name": "Northern pike",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 31 and second Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Pacific salmon",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Splake",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        }
+      ]
+    },
+    {
+      "name": "Sunfish",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-300; only 30 may be greater than 18 centimetres, and C-15"
+        }
+      ]
+    },
+    {
+      "name": "Walleye and sauger combined",
+      "periods": [
+        {
+          "label": null,
+          "season": "January 1 to March 1 and second Saturday in May to December 31",
+          "limits": "S-4 and C-2; must be between 40-50 centimetres"
+        }
+      ]
+    },
+    {
+      "name": "Yellow perch",
+      "periods": [
+        {
+          "label": null,
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        }
+      ]
+    }
+  ],
+  "speciesExceptions": [
+    {
+      "species": "Lake trout",
+      "title": "Additional fishing opportunities",
+      "season": "open all year",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Ashden Lake (Ashby White Lake)",
+          "lat": 45.1497,
+          "lon": -77.3667
+        },
+        {
+          "name": "Big Ohlmann",
+          "lat": 45.055,
+          "lon": -77.0064
+        },
+        {
+          "name": "Camp Lake",
+          "lat": 45.0817,
+          "lon": -76.9608
+        },
+        {
+          "name": "Freen Lake",
+          "lat": 44.7569,
+          "lon": -77.7481
+        },
+        {
+          "name": "Grimsthorpe Lake",
+          "lat": 44.8747,
+          "lon": -77.3914
+        },
+        {
+          "name": "Hungry Lake",
+          "lat": 44.8064,
+          "lon": -76.8883
+        },
+        {
+          "name": "Little Green Lake",
+          "lat": 44.9603,
+          "lon": -76.885
+        },
+        {
+          "name": "Long Mallory Lake",
+          "lat": 44.9997,
+          "lon": -77.1633
+        },
+        {
+          "name": "Long Schooner Lake",
+          "lat": 45.1042,
+          "lon": -76.9781
+        },
+        {
+          "name": "Loughborough Lake",
+          "lat": 44.45,
+          "lon": -76.4167
+        },
+        {
+          "name": "Mackie Lake",
+          "lat": 45.0772,
+          "lon": -76.9883
+        },
+        {
+          "name": "Potspoon Lake",
+          "lat": 44.6036,
+          "lon": -76.5822
+        },
+        {
+          "name": "Redhorse Lake",
+          "lat": 44.5392,
+          "lon": -76.0839
+        },
+        {
+          "name": "Reid Lake",
+          "lat": 45.0708,
+          "lon": -76.9331
+        },
+        {
+          "name": "Round Schooner Lake",
+          "lat": 45.12,
+          "lon": -76.9872
+        },
+        {
+          "name": "Shabomeka Lake",
+          "lat": 44.8925,
+          "lon": -77.1361
+        },
+        {
+          "name": "Silver Lake",
+          "lat": 44.83,
+          "lon": -76.5961
+        },
+        {
+          "name": "Simpson Lake",
+          "lat": 45.1567,
+          "lon": -77.4036
+        },
+        {
+          "name": "Trout Lake",
+          "lat": 45.1494,
+          "lon": -77.4356
+        }
+      ]
+    },
+    {
+      "species": "Muskellunge",
+      "title": null,
+      "season": null,
+      "limits": "S-1; must be greater than 102 centimetres, and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Moira Lake - Huntingdon Township",
+          "lat": 44.4872,
+          "lon": -77.4536
+        },
+        {
+          "name": "Moira River - from the first dam above Lake Ontario (City of Belleville) upstream to Highway 7",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Stoco Lake",
+          "lat": 44.4708,
+          "lon": -77.2914
+        }
+      ]
+    },
+    {
+      "species": "Muskellunge",
+      "title": null,
+      "season": null,
+      "limits": "S-1; must be greater than 112 centimetres, and C-0",
+      "text": null,
+      "waters": [
+        {
+          "name": "Rideau River",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    {
+      "species": "Yellow perch",
+      "title": null,
+      "season": "January 1 to March 31 and second Saturday in May to December 31",
+      "limits": null,
+      "text": null,
+      "waters": [
+        {
+          "name": "Lancaster and Charlottenburgh Townships (South Glengarry Township) and the City of Cornwall - all waters",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    }
+  ],
+  "waterbodyExceptions": [],
+  "sanctuaries": [
+    {
+      "name": "Big Rideau Lake - Bastard and Burgess Townships, The Bog and Long Island",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Newboro Lake - North Crosby and South Crosby Townships, Old Iron Mine Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Newboro Lake - South Crosby Township, The Bog",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Opinicon Lake - Storrington Township, Darlings Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Opinicon Lake - South Crosby Township, Murphy Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Sand Lake - South Crosby Township, Freeman’s Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Westport Pond - North Crosby Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "White Lake - Olden Township",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Whitefish Lake - South Crosby Township, Jones Falls Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "closed all year",
+      "text": null
+    },
+    {
+      "name": "Lingham Lake - Grimsthorpe Township",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in June and December 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Sand Lake - North Crosby Township, that part lying in Lots 15 and 16 in Concession 9 and Lot 15 in Concession 8, and the waters of the river flowing between Wolfe Lake and Sand Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "January 1 to Friday before third Saturday in June and December 16 to December 31",
+      "text": null
+    },
+    {
+      "name": "Christie Lake - in Lot 3, Concession 3 (Bathurst Township) and the Tay River from Christie Lake downstream to the bridge at Lot 7, Concession 2 (Bathurst Township)",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Crotch Lake and Mississippi River - Palmerston Township, from Sidedam Rapids to north shore of Skull Island including McLean’s Bay",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Dalhousie Lake and Mississippi River - Dalhousie Township, within a 300 metres radius of the bridge of the Township road crossing the Mississippi River where it enters Dalhousie Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Hoople Creek - Osnabruck Township",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Indian River and Clayton Lake - within a 300 metres radius of the Command Bridge crossing the Indian River where it enters Clayton Lake (Lanark Township)",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Mississippi River - Drummond Township, from 240.8 metres west of Main Street in Innisville to Mississippi Lake",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Mississippi River - Pakenham Township, between the falls in the Town of Almonte and upstream side of bridge on Lanark County Road 20",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "Raisin River - those portions of the river in the Village of Martintown and Lot 43, Concession 1, north side of Raisin River (Charlottenburgh Township)",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "South Nation River - Cambridge Township, Coupal’s dam in Casselman downstream to the westerly limit of Lot 11, Concession 5",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "South Nation River - Hamlet of Crysler in Finch Township",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "South Nation River - North Plantagenet Township, between north side of Concession 4 and a point 30.5 metres upstream of C.P.R. right-of-way located south of Station Street",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    },
+    {
+      "name": "South Nation River - Village of Chesterville in Winchester Township",
+      "lat": null,
+      "lon": null,
+      "dates": "March 1 to Friday before second Saturday in May",
+      "text": null
+    }
+  ]
+}
