@@ -209,15 +209,15 @@ import { parseDepthFt, ftToM } from './spots.js';
     $('mapSum').textContent = bits.join(' ');
 
     const notes = [];
-    if (lake.contourErr || (lake.outlineErr && !lake.contours.length)) notes.push('Couldn’t reach Ontario’s lake depth service just now, so depth lines and spots are missing. Try again in a minute.');
-    else if (!lake.contours.length && !lake.outline && st.prov !== 'QC') notes.push('No depth-surveyed lake was found at this spot. Search the lake by name (like “Lake Simcoe”), or try GPS from closer to the water.');
-    else if (!lake.contours.length) notes.push((st.prov === 'QC' ? 'Depth maps are built in for Ontario lakes only' : 'Ontario has no depth survey for this water') + ', so only the wind and spots on the shore are shown. Use your sonar to find the depth above.');
-    else if (lake.outline?.surveyYear) notes.push(`Depth lines from an Ontario government survey (${lake.outline.surveyYear}). They are approximate and not for navigation.`);
-    else notes.push('Depth lines from Ontario government surveys. They are approximate and not for navigation.');
-    if (!lake.outline) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
+    const who = (lake.chartProv || st.prov) === 'QC' ? 'Quebec' : 'Ontario';
+    const yr = lake.surveyYear || lake.outline?.surveyYear;
+    if (lake.contourErr || (lake.outlineErr && !lake.contours.length)) notes.push(lake.bundled ? 'The lake depth charts couldn’t be loaded just now. Reload the page to try again.' : 'Couldn’t reach Ontario’s lake depth service just now, so depth lines and spots are missing. Try again in a minute.');
+    else if (!lake.contours.length) notes.push('There’s no government depth chart for the water at this spot (Ontario and Quebec charts are built in). If you’re on a lake, search it by name (like “Lake Simcoe”) or try GPS from closer to the water. Until then only the wind is shown — use your sonar for depth.');
+    else notes.push(`Depth lines from ${lake.chartName ? `the ${who} government chart of ${lake.chartName}` : `an ${who} government survey`}${yr ? ` (${yr})` : ''}. They are approximate and not for navigation.`);
+    if (!lake.outline && lake.contours.length) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
     // Short status so problems can be reported from a screenshot.
     const errs = [lake.outlineErr && `outline: ${lake.outlineErr}`, lake.osmErr && `osm: ${lake.osmErr}`, lake.contourErr && `depth: ${lake.contourErr}`].filter(Boolean);
-    notes.push(`[Map check: ${st.place.lat.toFixed(4)}, ${st.place.lon.toFixed(4)} · ${st.prov || '?'} · outline ${lake.outline ? (lake.source === 'osm' ? 'OSM' : `Ontario “${lake.outline.name}”`) : 'none'} · ${lake.contours.length} depth lines · ${spots.length} spots${errs.length ? ' · errors: ' + errs.join('; ') : ''}]`);
+    notes.push(`[Map check: ${st.place.lat.toFixed(4)}, ${st.place.lon.toFixed(4)} · ${st.prov || '?'} · ${lake.bundled ? 'saved charts' : 'live'} · chart ${lake.chartName ? `“${lake.chartName}”` : 'none'} · outline ${lake.outline ? 'yes' : 'none'} · ${lake.contours.length} depth lines · ${spots.length} spots${errs.length ? ' · errors: ' + errs.join('; ') : ''}]`);
     $('mapNote').textContent = notes.join(' ');
   }
 

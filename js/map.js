@@ -1,6 +1,7 @@
 // "Where to fish" map. Uses Leaflet (loaded as a global from index.html).
 import { windShore, pickSpots } from './spots.js';
 import { lakeOutline, osmOutline, depthContours, bbox } from './services.js';
+import { bundledLake } from './depth.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const COMPASS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
@@ -27,10 +28,30 @@ export function createMap(el) {
 }
 
 // Load outline and contours for a place (once per place).
+// Uses the depth charts bundled with the app first; the live Ontario service is only a fallback
+// for when the bundled charts haven't been built yet.
 export async function loadLake(m, place, signal, fromGps = false) {
   const key = `${place.lat.toFixed(4)},${place.lon.toFixed(4)}`;
   if (m.key === key && m.lake) return m.lake;
   m.key = key; m.lake = null;
+  let lake;
+  const local = await bundledLake(place.lat, place.lon, fromGps ? 1500 : 600).catch(e => ({ found: false, err: String(e?.message || e) }));
+  if (local) {
+    let outline = local.outline, source = local.found ? 'bundled' : null, osmErr = false;
+    if (!outline && place.osm) { try { outline = await osmOutline(place.osm, signal); } catch (e) { osmErr = String(e?.message || e); } }
+    const contours = local.found ? local.contours : [];
+    const b = outline ? bbox(outline.geometry) : contours.length ? bbox({ type: 'MultiLineString', coordinates: contours.map(c => c.coords) })
+      : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
+    if (outline && local.found) outline = { ...outline, surveyYear: local.surveyYear };
+    lake = { place, outline, source, bounds: b, contours, contourErr: local.err || false, outlineErr: false, osmErr, bundled: true, chartName: local.name, chartProv: local.prov, surveyYear: local.surveyYear };
+  } else {
+    lake = await liveLake(place, signal, fromGps);
+  }
+  if (m.key === key && !signal?.aborted) m.lake = lake;
+  return lake;
+}
+
+async function liveLake(place, signal, fromGps) {
   let outline = null, source = null, outlineErr = false;
   // GPS is often taken from shore, so look a little further out for the lake.
   try {
@@ -40,12 +61,10 @@ export async function loadLake(m, place, signal, fromGps = false) {
   } catch (e) { outlineErr = String(e?.message || e); }
   let osmErr = false;
   if (!outline && place.osm) { try { outline = await osmOutline(place.osm, signal); if (outline) source = 'osm'; } catch (e) { osmErr = String(e?.message || e); } }
-  let b = outline ? bbox(outline.geometry) : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
+  const b = outline ? bbox(outline.geometry) : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
   let contours = [], contourErr = false;
   try { contours = await depthContours(b, signal); } catch (e) { contourErr = String(e?.message || e); }
-  const lake = { place, outline, source, bounds: b, contours, contourErr, outlineErr, osmErr };
-  if (m.key === key && !signal?.aborted) m.lake = lake;
-  return lake;
+  return { place, outline, source, bounds: b, contours, contourErr, outlineErr, osmErr };
 }
 
 // Draw everything for the current recommendation.

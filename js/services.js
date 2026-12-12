@@ -100,7 +100,29 @@ export async function depthContours(b, signal) {
 }
 
 // Which Ontario Fisheries Management Zone contains this point? null if none (outside Ontario).
+// Uses the zone boundaries saved with the app (data/ontario/fmz-zones.json); falls back to the live service.
+let zonesP = null;
 export async function lookupZone(lat, lon, signal) {
+  if (!zonesP) zonesP = fetch('data/ontario/fmz-zones.json').then(r => (r.ok ? r.json() : null)).catch(() => null);
+  const fc = await zonesP;
+  if (fc && fc.features?.length) {
+    const f = fc.features.find(f => insidePoly([lon, lat], f.geometry));
+    return f ? f.properties.zone : null;
+  }
+  return lookupZoneLive(lat, lon, signal);
+}
+function insidePoly(pt, g) {
+  const rings = g.type === 'Polygon' ? g.coordinates : g.type === 'MultiPolygon' ? g.coordinates.flat() : [];
+  let c = false;
+  for (const ring of rings) {
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i], [xj, yj] = ring[j];
+      if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi) c = !c;
+    }
+  }
+  return c;
+}
+async function lookupZoneLive(lat, lon, signal) {
   const q = new URLSearchParams({
     geometry: `${lon},${lat}`, geometryType: 'esriGeometryPoint', inSR: '4326',
     spatialRel: 'esriSpatialRelIntersects', outFields: 'FISHERIES_MANAGEMENT_ZONE_ID',
