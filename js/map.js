@@ -43,7 +43,8 @@ export async function loadLake(m, place, signal, fromGps = false) {
     const b = outline ? bbox(outline.geometry) : contours.length ? bbox({ type: 'MultiLineString', coordinates: contours.map(c => c.coords) })
       : [place.lon - 0.03, place.lat - 0.02, place.lon + 0.03, place.lat + 0.02];
     if (outline && local.found) outline = { ...outline, surveyYear: local.surveyYear };
-    lake = { place, outline, source, bounds: b, contours, contourErr: local.err || false, outlineErr: false, osmErr, bundled: true, chartName: local.name, chartProv: local.prov, surveyYear: local.surveyYear };
+    lake = { place, outline, source, bounds: b, contours, contourErr: local.err || false, outlineErr: false, osmErr, bundled: true, chartName: local.name, chartProv: local.prov, surveyYear: local.surveyYear,
+      deepest: local.found ? local.deepest : [], computed: !!local.computed, pdf: local.found ? local.pdf : null, img: local.found ? local.img : null };
   } else {
     lake = await liveLake(place, signal, fromGps);
   }
@@ -102,6 +103,10 @@ export function drawMap(m, opts) {
     }).bindPopup(`<strong>Spot ${i + 1}</strong><ul>${s.reasons.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`).addTo(layers.marks);
   });
 
+  for (const f of lake.deepest || []) {
+    L.circleMarker([f.lat, f.lon], { radius: 6, color: '#fff', weight: 2, fillColor: '#0b1e3f', fillOpacity: 1 })
+      .bindTooltip(`Deepest spot: ${f.depth.toFixed(1)} m · ${Math.round(f.depth / 0.3048)} ft`).addTo(layers.marks);
+  }
   for (const s of opts.sanctuaries || []) {
     L.circleMarker([s.lat, s.lon], { radius: 9, color: '#fff', weight: 2, fillColor: '#c2361c', fillOpacity: 1 })
       .bindPopup(`<strong>Fish sanctuary — no fishing</strong><br>${esc(s.name)}${s.text ? `<br>${esc(s.text)}` : ''}`).addTo(layers.marks);

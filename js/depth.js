@@ -7,6 +7,23 @@ export function depthIndex() {
   return indexP;
 }
 
+// Quebec lakes whose government chart is only a scanned PDF (data/depth/pdfs.json):
+// rows [id, name, west, south, east, north, pdf_url, year]
+let pdfP = null, pdfRows = null;
+export function pdfIndex() {
+  if (!pdfP) pdfP = fetch('data/depth/pdfs.json').then(r => (r.ok ? r.json() : [])).then(j => (pdfRows = j)).catch(() => (pdfRows = []));
+  return pdfP;
+}
+// The PDF chart for the lake at a point (smallest lake box that holds it), once pdfIndex() has loaded.
+export function pdfNear(lat, lon, padM = 300) {
+  if (!pdfRows) return null;
+  const padLat = padM / 110540, padLon = padM / (111320 * Math.cos(lat * Math.PI / 180));
+  const hits = pdfRows.filter(r => lon >= r[2] - padLon && lon <= r[4] + padLon && lat >= r[3] - padLat && lat <= r[5] + padLat);
+  hits.sort((a, b) => (a[4] - a[2]) * (a[5] - a[3]) - (b[4] - b[2]) * (b[5] - b[3]));
+  const r = hits[0];
+  return r ? { id: r[0], name: r[1], url: r[6], year: r[7] } : null;
+}
+
 const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 // Saved charts of other lakes with exactly this name (index must already be loaded). For "wrong Lac Grand" hints.
 export function chartsNamed(name) {
@@ -19,15 +36,24 @@ export async function chartNear(lat, lon, padM = 600) {
   const idx = await depthIndex();
   if (!idx) return null;
   const padLat = padM / 110540, padLon = padM / (111320 * Math.cos(lat * Math.PI / 180));
-  return idx.find(r => lon >= r[3] - padLon && lon <= r[5] + padLon && lat >= r[4] - padLat && lat <= r[6] + padLat) || null;
+  const hits = idx.filter(r => lon >= r[3] - padLon && lon <= r[5] + padLon && lat >= r[4] - padLat && lat <= r[6] + padLat);
+  return hits.find(r => r[8] !== 'img') || hits[0] || null;
 }
 
 // Mark each search result with chart (true/false/null when unknown) and put charted lakes first among water results.
 export async function markCharts(rows) {
-  const out = await Promise.all(rows.map(async r => ({ ...r, chart: r.water ? !!(await chartNear(r.lat, r.lon)) : false })));
+  await pdfIndex();
+  const kind = async r => {
+    if (!r.water) return false;
+    const row = await chartNear(r.lat, r.lon);
+    if (row) return row[8] === 'img' ? 'pdf' : true;
+    return pdfNear(r.lat, r.lon) ? 'pdf' : false;
+  };
+  const out = await Promise.all(rows.map(async r => ({ ...r, chart: await kind(r) })));
   const idx = await depthIndex();
   if (!idx) return rows.map(r => ({ ...r, chart: null }));
-  return out.map((r, i) => [r, i]).sort((a, b) => (b[0].water - a[0].water) || (b[0].chart - a[0].chart) || a[1] - b[1]).map(x => x[0]);
+  const rank = c => (c === true ? 2 : c === 'pdf' ? 1 : 0);
+  return out.map((r, i) => [r, i]).sort((a, b) => (b[0].water - a[0].water) || (rank(b[0].chart) - rank(a[0].chart)) || a[1] - b[1]).map(x => x[0]);
 }
 
 const lakeCache = new Map();
@@ -87,5 +113,9 @@ function toLake(r, f) {
     found: true, id: r[0], name: f.n, prov: f.p, surveyYear: f.y,
     outline: f.o ? { name: f.n, surveyYear: f.y, geometry: f.o } : null,
     contours: f.c.map(([depth, coords]) => ({ depth, coords })),
+    deepest: (f.f || []).map(([lon, lat, depth]) => ({ lon, lat, depth })),
+    computed: f.k === 'pts',
+    pdf: f.pdf || null,
+    img: f.img || null,
   };
 }

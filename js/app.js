@@ -4,7 +4,7 @@ import {
   lightAt, recommend, depthFor, biteAt, tempBase, biteLabel, bestWindows, fmtT, fmtHour,
 } from './engine.js';
 import { seasonStatus, parseLimits, speciesRules, aggregateFor, findExceptions, fmtDate } from './regs.js';
-import { markCharts, chartsNamed } from './depth.js';
+import { markCharts, chartsNamed, pdfIndex, pdfNear } from './depth.js';
 import { getWeather, searchPlaces, reversePlace, lookupZone, gpsPosition, loadZone, parseCoords } from './services.js';
 import { lureSVG } from './draw.js';
 import { QC_ZONES, qcZone, qcRulesFor, qcStatus, qcExceptions, qcExceptionUrl, qcZoneInfoUrl, QC_MAP_URL } from './quebec.js';
@@ -184,14 +184,14 @@ import { parseDepthFt, ftToM } from './spots.js';
     const sec = $('whereSec');
     sec.hidden = false;
     $('map').hidden = !st.place; $('mapKey').hidden = !st.place;
-    if (!st.place) { $('mapSum').textContent = 'Search for your lake or tap GPS above to see a depth map with the best spots for today.'; $('mapNote').textContent = ''; return; }
+    if (!st.place) { $('mapSum').textContent = 'Search for your lake or tap GPS above to see a depth map with the best spots for today.'; $('mapNote').textContent = ''; showPdf(null); return; }
     if (!mapObj) {
       mapObj = createMap($('map'));
       if (!mapObj) { $('map').hidden = true; $('mapKey').hidden = true; $('mapSum').textContent = 'The map could not be loaded. Check your connection and reload.'; return; }
     }
     mapObj.map.invalidateSize();
     const lake = mapObj.lake && mapObj.key === `${st.place.lat.toFixed(4)},${st.place.lon.toFixed(4)}` ? mapObj.lake : null;
-    if (!lake) { $('mapSum').textContent = 'Loading the lake map…'; $('mapNote').textContent = ''; return; }
+    if (!lake) { $('mapSum').textContent = 'Loading the lake map…'; $('mapNote').textContent = ''; showPdf(null); return; }
 
     const sp = SPECIES[st.sp];
     const ft = top ? (parseDepthFt(depthFor(st.sp, d.ctx)) || parseDepthFt(top.lure.depth)) : null;
@@ -217,17 +217,30 @@ import { parseDepthFt, ftToM } from './spots.js';
     const who = (lake.chartProv || st.prov) === 'QC' ? 'Quebec' : 'Ontario';
     const yr = lake.surveyYear || lake.outline?.surveyYear;
     if (lake.contourErr || (lake.outlineErr && !lake.contours.length)) notes.push(lake.bundled ? 'The lake depth charts couldn’t be loaded just now. Reload the page to try again.' : 'Couldn’t reach Ontario’s lake depth service just now, so depth lines and spots are missing. Try again in a minute.');
+    else if (!lake.contours.length && (lake.pdf || lake.img || pdfNear(st.place.lat, st.place.lon))) notes.push(`This lake’s chart is a scanned map (below), so depth lines and spots can’t be drawn on the map${lake.deepest?.length ? ' — the dark dot marks the deepest spot that was measured' : ''}.`);
     else if (!lake.contours.length) notes.push('There’s no government depth chart for the water at this spot (Ontario and Quebec charts are built in). If you’re on a lake, search it by name (like “Lake Simcoe”) or try GPS from closer to the water. Until then only the wind is shown — use your sonar for depth.');
-    if (!lake.contours.length && !lake.contourErr) {
+    else if (lake.computed) notes.push(`Depth lines worked out from the ${who} government’s survey soundings${lake.chartName ? ` of ${lake.chartName}` : ''}${yr ? ` (${yr})` : ''}. They are approximate — between soundings the depth is estimated — and not for navigation.`);
+    else notes.push(`Depth lines from ${lake.chartName ? `the ${who} government chart of ${lake.chartName}` : `an ${who} government survey`}${yr ? ` (${yr})` : ''}. They are approximate and not for navigation.`);
+    if (!lake.contours.length && !lake.contourErr && !pdfNear(st.place.lat, st.place.lon)) {
       const others = chartsNamed(st.place.name);
       if (others.length) notes.push(`Note: ${others.length === 1 ? 'another lake' : `${others.length} other lakes`} called ${st.place.name} ${others.length === 1 ? 'does' : 'do'} have a chart (${others.slice(0, 3).map(r => `near ${((r[4] + r[6]) / 2).toFixed(2)}, ${((r[3] + r[5]) / 2).toFixed(2)}`).join('; ')}). Search the name again and pick the result marked “Depth chart”.`);
     }
-    else notes.push(`Depth lines from ${lake.chartName ? `the ${who} government chart of ${lake.chartName}` : `an ${who} government survey`}${yr ? ` (${yr})` : ''}. They are approximate and not for navigation.`);
+    if (lake.deepest?.length && lake.contours.length) notes.push('The dark dot marks the deepest spot measured.');
     if (!lake.outline && lake.contours.length) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
     // Short status so problems can be reported from a screenshot.
     const errs = [lake.outlineErr && `outline: ${lake.outlineErr}`, lake.osmErr && `osm: ${lake.osmErr}`, lake.contourErr && `depth: ${lake.contourErr}`].filter(Boolean);
     notes.push(`[Map check: ${st.place.lat.toFixed(4)}, ${st.place.lon.toFixed(4)} · ${st.prov || '?'} · ${lake.bundled ? 'saved charts' : 'live'} · chart ${lake.chartName ? `“${lake.chartName}”` : 'none'} · outline ${lake.outline ? 'yes' : 'none'} · ${lake.contours.length} depth lines · ${spots.length} spots${errs.length ? ' · errors: ' + errs.join('; ') : ''}]`);
     $('mapNote').textContent = notes.join(' ');
+    showPdf(lake.contours.length ? null : lake.pdf || lake.img ? { name: lake.chartName, url: lake.pdf, img: lake.img, year: lake.surveyYear } : pdfNear(st.place.lat, st.place.lon));
+  }
+
+  function showPdf(pdf) {
+    const el = $('mapPdf');
+    if (!pdf) { el.hidden = true; el.innerHTML = ''; return; }
+    el.hidden = false;
+    const links = [pdf.img && `<a href="${esc(pdf.img)}" target="_blank" rel="noopener">Open full size</a>`, pdf.url && `<a href="${esc(pdf.url)}" target="_blank" rel="noopener">Original PDF</a>`].filter(Boolean).join(' · ');
+    el.innerHTML = `<strong>Depth chart of ${esc(pdf.name || 'this lake')}</strong> — a scanned Quebec government map${pdf.year ? ` (${pdf.year})` : ''}. Its depth lines can't be placed on the map above, so look at it here. ${links}`
+      + (pdf.img ? `<a class="chartimg" href="${esc(pdf.img)}" target="_blank" rel="noopener"><img src="${esc(pdf.img)}" alt="Depth chart of ${esc(pdf.name || 'the lake')}" loading="lazy"></a>` : '');
   }
 
   const fmtClock = h => { const x = ((h % 24) + 24) % 24; const hh = Math.floor(x), mm = Math.round((x - hh) * 60); return `${hh % 12 || 12}:${String(mm).padStart(2, '0')} ${hh < 12 ? 'am' : 'pm'}`; };
@@ -414,7 +427,7 @@ import { parseDepthFt, ftToM } from './spots.js';
       if (!rows.length) return setStatus('No places found. Try adding the town or province, e.g. "Rice Lake, Ontario".', true);
       if (rows.length === 1) return choosePlace(rows[0]);
       setStatus('Which one?');
-      $('results').innerHTML = rows.map((r, i) => `<li><button type="button" data-i="${i}">${esc(r.name)}${r.chart ? ' <span class="tag">Depth chart</span>' : r.chart === false && r.water ? ' <span class="tag no">No depth chart</span>' : ''}<small>${esc(r.detail)}</small></button></li>`).join('');
+      $('results').innerHTML = rows.map((r, i) => `<li><button type="button" data-i="${i}">${esc(r.name)}${r.chart === true ? ' <span class="tag">Depth chart</span>' : r.chart === 'pdf' ? ' <span class="tag pdf">PDF depth chart</span>' : r.chart === false && r.water ? ' <span class="tag no">No depth chart</span>' : ''}<small>${esc(r.detail)}</small></button></li>`).join('');
       $('results').onclick = ev => { const b = ev.target.closest('button'); if (b) choosePlace(rows[+b.dataset.i]); };
     } catch {
       setStatus('Place search is unavailable right now. You can type coordinates instead, like 44.40, -79.42.', true);

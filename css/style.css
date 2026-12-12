@@ -130,3 +130,9 @@ input,select{min-height:44px;border-radius:10px;border:1px solid var(--line);bac
 .leaflet-popup-content{font:15px/1.4 Barlow,sans-serif}.leaflet-popup-content ul{margin:6px 0 0;padding-left:18px}
 #results .tag{font-size:12px;font-weight:600;background:#2f8f6b;color:#fff;border-radius:10px;padding:1px 8px;margin-left:6px}
 #results .tag.no{background:#5a4a2a;color:#f3e2bd}
+#results .tag.pdf{background:#2b6a8f}
+.pdfnote{background:#e6f1f6;border-left:4px solid #2b6a8f;padding:10px 14px;border-radius:6px;margin:10px 0;line-height:1.45}
+.pdfnote a{font-weight:600}
+.chartimg{display:block;margin-top:10px}
+.chartimg img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #c9dbe3;background:#fff}
+.k.kd{width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:#0b1e3f;box-shadow:0 0 0 1px #0004}
