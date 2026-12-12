@@ -1,0 +1,171 @@
+{
+  "province": "QC",
+  "zone": "16",
+  "name": "Zone 16",
+  "idZone": 17,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=17",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Pike",
+      "limit": "8 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively with at most 1 measuring 53 cm or more\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 24th, 2026 to September 7th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-07",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "15 in all"
+    },
+    {
+      "period": "From April 24th, 2026 to September 7th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-07",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 24th, 2026 to September 7th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "55 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From May 22nd, 2026 to September 7th, 2026",
+      "from": "2026-05-22",
+      "to": "2026-09-07",
+      "species": "Whitefish",
+      "limit": "no limit"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "8 in all"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively with at most 1 measuring 53 cm or more\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to March 31st, 2027",
+      "from": "2026-06-15",
+      "to": "2027-03-31",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Other species",
+      "limit": "no limit"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake aux Loutres ( 48°55'09\" N., 75°47'36\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bissonnette (Baie-James municipality, 49º00'59\" N., 79º05'51\" W.)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nelson (48º59'19\" N., 74º27'16\" W.)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Oloron ( 49°06'11\" N., 79°23'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Turgeon ( 49°01'27\" N., 79°01'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Allard that part of its tributary comprised between a point 100 m upstream of the sector known as Les petites chutes ( 49°48'46\" N., 77°47'32\" W. ) and its junction with the rivière Allard ( 49°49'29\" N., 77°46'37\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Gouault between its mouth in lac MacIvor ( 49°48'38\" N., 77°55'06\" W. ) and a point ( 49°52'37\" N., 77°48'22\" W. ) corresponding to the southern limit of Zone 17.",
+      "idEndro": null
+    },
+    {
+      "name": "River Wilson between a point 200 m downstream of its mouth in lac Quévillon ( 49°05'04\" N., 76°51'53\" W. ) and a point 11 upstream, up to the bridge on road R-1050 (also known as Domtar forestry road 101).",
+      "idEndro": null
+    }
+  ]
+}

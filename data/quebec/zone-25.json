@@ -1,0 +1,181 @@
+{
+  "province": "QC",
+  "zone": "25",
+  "name": "Zone 25",
+  "idZone": 29,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=29",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "American eel",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Lake whitefish",
+      "limit": "12"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Sturgeon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 24th, 2026 to September 30th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-30",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 24th, 2026 to September 30th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-30",
+      "species": "Lake trout and splake trout",
+      "limit": "2 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 24th, 2026 to September 30th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-30",
+      "species": "Landlocked salmon",
+      "limit": "1",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 24th, 2026 to September 30th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-30",
+      "species": "Trout (brown trout, cutthroat trout and rainbow trout)",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to June 15th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-06-15",
+      "species": "Walleye and sauger",
+      "limit": "5 in all",
+      "length": "40 cm and less"
+    },
+    {
+      "period": "From May 15th, 2026 to March 31st, 2027",
+      "from": "2026-05-15",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 16th, 2026 to February 28th, 2027",
+      "from": "2026-06-16",
+      "to": "2027-02-28",
+      "species": "Walleye and sauger",
+      "limit": "5 in all",
+      "length": "no length limit"
+    },
+    {
+      "period": "From June 19th, 2026 to December 15th, 2026",
+      "from": "2026-06-19",
+      "to": "2026-12-15",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "1 in all",
+      "length": "137 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 26th, 2026 to November 30th, 2026",
+      "from": "2026-06-26",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From March 1st, 2027 to March 31st, 2027",
+      "from": "2027-03-01",
+      "to": "2027-03-31",
+      "species": "Walleye and sauger",
+      "limit": "5 in all",
+      "length": "40 cm and less"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake Old Mill - ( 45°54'34\" N., 76°54'53\" W. ) (Waltham Municipality)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom (Petit lac Bell) ( 46°11'43\" N., 77°42'02\" W. , Municipality of Rapides-des-Joachims)",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Plaisance à l'exception de la partie de la baie Noire située dans un rayon de 30 m à partir du pont Legault ( 45°35'26\" N., 75°10'18\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Plaisance la partie de la baie Noire située dans un rayon de 30 m à partir du pont Legault ( 45°35'26\" N., 75°10'18\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River des Outaouais between Lac-Témiscamingue dam and a straight line drawn from east to west 6 km downstream from this dam. (Municipality of Témiscaming)",
+      "idEndro": null
+    },
+    {
+      "name": "River des Outaouais That part of McConnell Lake between a straight line connecting 46°12'30'' N., 77°42'21.58'' W. and the point 46°12'33.78'' N., 77°42'17.02'' W. upstream form the dike (old winter road) and the narrowing of the river (1.3 km downstream of the bridge) generated by the western tip of Colton Bay and a point on Île des Rapides-des-Joachims, corresponding to a straight line joining points 46°12'14'' N., 77°41'11'' W. and 46°12'07'' N., 77°41'14'' W. (Municipality of Rapides-des-Joachims)",
+      "idEndro": null
+    },
+    {
+      "name": "River du Lièvre between the downstream side of the Route 148 Major bridge ( 45°32'35\" N., 75°25'31\" O. ) and the high-voltage line located immediately upstream of Île à Cruchet, corresponding to a straight line joining points 45°32'00\" N., 75°25'53\" O. and 45°31'58\" N., 75°25'46\" O. (City of Gatineau )",
+      "idEndro": null
+    }
+  ]
+}

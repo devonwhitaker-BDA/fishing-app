@@ -1,0 +1,541 @@
+{
+  "province": "QC",
+  "zone": "19sb",
+  "name": "Zone 19 south - part B",
+  "idZone": 2653,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=2653",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-15",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to September 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "20 in all with at most 5 arctic char"
+    },
+    {
+      "period": "From April 1st, 2026 to September 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "6",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm with at most 1 measuring 60 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to March 31st, 2027",
+      "from": "2026-06-01",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to September 15th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-09-15",
+      "species": "Striped bass",
+      "limit": "3",
+      "length": "50 cm to 65 cm inclusively",
+      "gear": "Angling only with a single hook, without natural bait, for a maximum of 3 hooks on the line"
+    },
+    {
+      "period": "From December 1st, 2026 to March 31st, 2027",
+      "from": "2026-12-01",
+      "to": "2027-03-31",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "20 in all with at most 5 arctic char"
+    },
+    {
+      "period": "From December 1st, 2026 to March 31st, 2027",
+      "from": "2026-12-01",
+      "to": "2027-03-31",
+      "species": "Landlocked salmon",
+      "limit": "6",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook des Belles-Amours (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°28'29\" N., 57°26'57\" W. to 51°28'47\" N., 57°26'01\" W. to point 51°28'36\" N., 57°26'29\" W. and the downstream side of bridge on Route 138.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook des Belles-Amours (as well as the tributaries of this sector frequented by salmon) between the downstream side of bridge on Route 138 and the limit of the salmon run ( 51°29'14\" N., 57°28'36\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook du Nord-Est (as well as the tributaries of this sector frequented by salmon) between its confluence with lac Fournel and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Head Stone (as well as the tributaries of this sector frequented by salmon) That part between a straight line joining point 51° 11'06\" N., 58°35'51\" W. to the point 51°13'56\" N, 58°37'30\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à l'Île",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Andilly (Ardilly)( 50°27'52\" N., 60°44'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Caumont ( 50°33'08\" N., 60°47'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Couillard ( 50°16'33\" N., 60°48'32\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Courtemanche ( 50°18'50\" N., 60°43'12\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake d'Aune ( 50°26'17\" N., 60°38'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Outardes ( 50°19'43\" N., 61°07'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Feu ( 50°31'22\" N., 60°03'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Gros Mécatina ( 50°51'49\" N., 59°04'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Vieux Fort ( 51°27'51\" N., 57°50'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Foucher ( 50°24'55\" N., 59°59'05\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Fournel ( 51°33'00\" N., 57°57'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gagnon ( 50°20'21\" N., 59°59'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kegaska ( 50°20'16\" N., 61°26'14\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Manet ( 50°35'12\" N., 60°02'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Marie-Claire ( 50°19'25\" N., 61°04'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Maurice - ( 50°57'41\" N., 63°23'27\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Missu ( 50°17'41\" N., 61°05'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Musquanousse ( 51°23'17\" N., 61°05'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pachot ( 50°17'02\" N., 60°45'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Riverin ( 50°35'43\" N., 59°49'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom - ( 50°23'57\" N., 63°15'32\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom - ( 50°57'59\" N., 63°24'36\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom - ( 51°19'43\" N., 63°34'10\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom - ( 51°44'16\" N., 63°43'59\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tanguay ( 50°19'59\" N., 62°55'42\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Triquet ( 50°40'54\" N., 59°50'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Washicoutai ( 50°23'12\" N., 60°48'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Romaine I - That part upstream of the Romaine dam ( 50°23'16\" N., 63°15'10\" W. ) to the upstream limit of the Romaine reservoir I.",
+      "idEndro": null
+    },
+    {
+      "name": "River Aguanish (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°13'35\" N., 62°06'27\" W. to point 50°13'40\" N., 62°06'25\" W. and the first of four falls at point 50°28'00\" N., 61°56'18\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Aisley between its mouth and the first falls upstream ( 50°17'40\" N., 63°47'27\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River au Bouleau (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°16'54\" N., 65°30'56\" W. on the western bank to point 50°16'56\" N., 65°30'52\" W. on the eastern bank to the power line situated 1 km upstream.",
+      "idEndro": null
+    },
+    {
+      "name": "River au Bouleau between the line of power transmission and a straight line joining points 50°21'00'' N., 65°31'48'' W. on west shore and 50°21'00'' N., 65°31'46'' W. on east shore",
+      "idEndro": null
+    },
+    {
+      "name": "River Brador Est (as well as the tributaries of this sector frequented by salmon) between a straight line joining the southern tip of La Falaise point and the opposite bank at 51°29'19\" N., 57°14'24\" W. and the downstream side of the Highway 138 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Brador Est (as well as the tributaries of this sector frequented by salmon) between the downstream side of bridge on Route 138 and the limit of the salmon run ( 51°32'30\" N., 57°08'08\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Chécatica (as well as the tributaries of this sector frequented by salmon) between a line perpendicular to the current passing through point 51°23'14\" N., 58°16'42'' W. and the limit of the salmon run on this river represented by a line perpendicular to the current passing through point 51°23'22\" N., 58°16'51'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Chécatica (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°22'26\" N., 58°18'27\" W. to point 51°22'14\" N., 58°18'22\" W. and a line perpendicular to the current passing through the point 51°23'14\" N., 58°16'42\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Coacoachou (as well as the tributaries of this sector frequented by salmon) between a straight line joining 50°16'05\" N., 60°18'19\" W. and 50°16'11\" N., 60°17'32\" W. and the tributary of lac Salé ( 50°20'16\" N., 60°15'48\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Coacoachou (as well as the tributaries of this sector frequented by salmon) between the tributary of lac Salé ( 50°20'16\" N., 60°15'48\" W. ) and lac Coacoachou.",
+      "idEndro": null
+    },
+    {
+      "name": "River Coxipi (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°18'21\" N., 58°29'00\" W. and 51°18'19\" N., 58°28'38\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River de la Corneille (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°17'01\" N., 62°54'00\" W. to 50°16'57\" N., 62°53'45\" W. and a line joining the point 50°16'57\" N., 62°53'45\" W. to point 50°17'00\" N., 62°53'38\" W. to lac Tanguay.",
+      "idEndro": null
+    },
+    {
+      "name": "River de Salmon Bay (ruisseau au Saumon) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°27'26\" N., 57°35'44\" W. to point 51°27'09\" N., 57°35'10\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River d'Épinettes (as well as the tributaries of this sector frequented by salmon) between its confluence with rivière Sheldrake and the limit of the salmon run on this river ( 50°19'13\" N., 64°53'46\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Gros Mécatina (as well as the tributaries of this sector frequented by salmon) \\* between the first rapids at the point 50°49'06\" N., 58°16'51'' W. and lac du Gros Mécatina \\* between lac du Gros Mécatina and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Gros Mécatina between a straight line joining point 50°46'11\" N., 59°08'32\" W. to point 50°46'14\" N., 59°08'24\" W. and a straight line joining point 50°46'05\" N., 59°05'50\" W. to point 50°46'07\" N., 59°05'26\" W. and the first rapids situated at point 50°49'06\" N., 59°06'00'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Petit Mécatina a)(as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°35'00\" N., 59°24'50\" W. to point 50°35'23\" N., 59°22'33\" W. and a point 100 m downstream from the first rapids ( 50°39'31\" N., 59°25'46\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Petit Mécatina b)(as well as the tributaries of this sector frequented by salmon) between a point 100 m downstream from the first rapids ( 50°39'31\" N., 59°25'46\" W. ) and the point 50°41'00\" N., 59°36'03'' W. on rivière du Petit Mécatina.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Porc-Épic (as well as the tributaries of this sector frequented by salmon) between its confluence with rivière du Petit Mécatina and point 50°44'00 \"N., 59°25'56 '' W. located upstream",
+      "idEndro": null
+    },
+    {
+      "name": "River du Vieux Fort (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°18'36\" N., 58°02'31\" W. to point 51°18'33\" N., 58°02'15\" W. and lac Du Vieux Fort. Also, between the head of lac Du Vieux Fort ( 51°29'42\" N., 57°51'31\" W. ) and lac Fournel.",
+      "idEndro": null
+    },
+    {
+      "name": "River Étamamiou (as well as the tributaries of this sector frequented by salmon) \\* South fork : between a straight line joining point 50°15'55\" N., 59°58'30\" W. to point 50°15'59\" N., 59°58'11\" W. and lac Gagnon. \\* East fork : between a straight line joining point 50°20'36\" N., 59°51'11\" W. to point 50°20'45\" N., 59°50'31\" W. and lac Gagnon. \\* Between the lakes : Gagnon and Foucher, Foucher and Riverin, Riverin and Triquet, Foucher and du Feu, du Feu and Manet, and between lac Manet et its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Jupitagon (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°17'07\" N., 64°35'27\" W. on the western bank to point 50°17'07\" N., 64°34'56\" W. on the eastern bank and the first rapids ( 50°17'17\" N., 64°35'02\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Jupitagon (as well as the tributaries of this sector frequented by salmon) between the first rapids at point 50°17'17\" N., 64°35'02\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Kécarpoui (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°04'46\" N., 58°50'20\" W. to point 51°04'50\" N., 58°49'58\" W. and the first rapids ( 51°05'31\" N., 58°51'26\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Kécarpoui (as well as the tributaries of this sector frequented by salmon) between the first rapids ( 51°05'31\" N., 58°51'26\" W. ) and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Kegaska (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°10'53\" N., 61°21'00\" W. to point 50°10'41\" N., 61°20'59\" W. and its source, except for lac Kegaska.",
+      "idEndro": null
+    },
+    {
+      "name": "River Magpie a) (as well as the tributaries of this sector frequented by salmon) between a straight line running perpendicular to the current joining the two banks 400 m downstream of the Highway 138 bridge and downstream side of this bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Magpie b) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the Highway 138 bridge and a point 200 m downstream from the hydro-electric dam.",
+      "idEndro": null
+    },
+    {
+      "name": "River Magpie c) between a point 200 m downstream from the hydro-electric dam and the dam itself.",
+      "idEndro": null
+    },
+    {
+      "name": "River Matamec (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°16'58\" N., 65°58'05\" W. to point 50°17'00\" N., 65°57'57\" W. and the fifth falls ( 50°20'05\" N., 65°57'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Mingan a) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°17'32\" N., 64°00'25\" W. to point 50°16'57\" N., 63°59'46\" W. via point 50°18'00\" N., 63°58'00\" W. and the downstream side of the Highway 138 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Mingan b) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the Highway 138 bridge and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie a) (Zec Moisie) (as well as the tributaries of this sector frequented by salmon) between a straight line joining Aux Américains point to Moisie point and a straight line perpendicular to the current joining the point 50°11'40\" N., 66°04'56\" W. to the opposite shore at the point 50°12'39\" N., 66°03'42\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie b) (Zec Moisie) (as well as the tributaries of this sector frequented by salmon) between a straight line perpendicular to the current joining the point the old Moisie wharf( 50°11'40\" N., 66°04'56\" W. ) to the opposite shore at the point 50°12'45\" N., 66°03'42\" W. and the downstream side of Highway 138 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie c) (Zec Moisie) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the Highway 138 bridge to the upstream limit of zec Moisie at point 50°15'35\" N., 66°07'45\" W. on the western bank and point 50°15'38\" N., 66°07'26\" W. on the eastern bank.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie d) (Club Adam) (as well as the tributaries of this sector frequented by salmon) between the upstream limit of zec Moisie at point 50°15'35\" N., 66°07'45\" W. on the western bank and point 50°15'38\" N., 66°07'26\" W. on the eastern bank, and to the downstream side of the bridge of the railway connecting Schefferville to Sept-Îles located at the point 50°18'28\" N., 66°12'10\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Musquanousse a) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°11'49\" N., 60°58'26\" W. to point 50°11'30\" N., 60°57'20\" W. and the first rapids ( 50°15'53\" N., 61°02'08\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Musquanousse b) (as well as the tributaries of this sector frequented by salmon) between the first rapids ( 50°15'53\" N., 61°02'08\" W. ) and lac à l'Île.",
+      "idEndro": null
+    },
+    {
+      "name": "River Musquanousse c) (as well as the tributaries of this sector frequented by salmon) between the lakes : à l'Île and Missu, Missu and des Outardes, des Outardes and Marie-Claire, Marie-Claire and Musquanousse.",
+      "idEndro": null
+    },
+    {
+      "name": "River Musquaro (as well as the tributaries of this sector frequented by salmon) between a line joining point 50°11'32\" N., 61°03'32\" W. on the western bank to point 50°11'57\" N., 61°02'41\" W. at the southwest tip of Menahkunakat island then from the northeastern tip of Menahkunakat island ( 50°12'22\" N., 61°02'52\" W. ) to a point on the eastern bank ( 50°12'40\" N., 61°03'15\" W. ) up to the second falls ( 50°16'44\" N., 61°11'23\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Nabisipi a) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°13'58\" N., 62°13'21\" W. to point 50°13'53\" N., 62°13'05\" W. and the downstream side of the Highway 138 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Nabisipi b) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the Highway 138 bridge and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Napetipi (as well as the tributaries of this sector frequented by salmon) between a straight line from 51°18'11\" N., 58°09'00\" W. to point 51°18'10\" N., 58°08'26\" W. and the first rapids ( 51°22'52\" N., 58°05'09\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Napetipi (as well as the tributaries of this sector frequented by salmon) between the first rapids and its source, with the exception of lac Napetipi.",
+      "idEndro": null
+    },
+    {
+      "name": "River Natashquan (as well as the tributaries of this sector frequented by salmon) between a straight line joining the southwestern extremity of Parent point to the northern extremity of Vieux Poste point via the northern extremity of l'île Sainte-Hélène, and its source and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Nétagamiou (as well as the tributaries of this sector frequented by salmon) between a point 100 m downstream from the first falls and rivière du Petit Mécatina.",
+      "idEndro": null
+    },
+    {
+      "name": "River Nétagamiou (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°28'11\" N., 59°36'39\" W. to point 50°28'03\" N., 59°36'24\" W. and a point 100 m downstream from the first falls.",
+      "idEndro": null
+    },
+    {
+      "name": "River Nipisso (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Nipissis and a point 2 km upstream ( 50°39'42\" N., 65°57'46\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Olomane (as well as the tributaries of this sector frequented by salmon) between a point 100 m downstream from the first rapids and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Olomane (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°12'31\" N., 60°40'11\" W. to point 50°11'51\" N., 60°39'14\" W. to point 50°11'43\" N., 60°38'10\" W. to point 50°12'06\" N., 60°36'45\" W. and a point 100 m downstream from the first rapid.",
+      "idEndro": null
+    },
+    {
+      "name": "River Petite rivière Watshishou (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°16'07\" N., 62°39'06\" W. to point 50°15'34\" N., 62°37'27\" W. to point 50°15'59\" N., 62°36'56\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Piashti d)(as well as the tributaries of this sector frequented by salmon) between a straight line perpendicular to the current 300 m upstream from the Highway 138 bridge and Piashti falls, including lake Salé. (see also zone 21)",
+      "idEndro": null
+    },
+    {
+      "name": "River Pigou (as well as the tributaries of this sector frequented by salmon) between a line joining point 50°15'58\" N., 65°37'25\" W. on the western bank to point 50°16'06\" N., 65°37'01\" W. on the eastern bank and the falls 800 m downstream from the Highway 138 bridge ( 50°16'38\" N., 65°38'32\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Puyjalon (as well as the tributaries of this sector frequented by salmon) from a straight line at the mouth of the river joining point 50°18'27\" N., 63°40'00\" W. to point 50°18'23\" N., 63°39'51\" W. and the first rapids of the lac Puyjalon outlet channel.",
+      "idEndro": null
+    },
+    {
+      "name": "River Romaine (as well as the tributaries of this sector frequented by salmon) between a straight line joining Paradis point 50°17'23\" N., 63°51'10\" W. to île Moutange at point 50°16'18\" N., 63°50'08\" W. and from île Moutange at point 50°16'48\" N., 63°49'02\" W. to Aisley point 50°17'18\" N., 63°47'46\" W. , and from this line to the great falls ( 50°23'14\" N., 63°15'13\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Augustin Nord-Ouest (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°11'06\" N., 58°35'51\" W. to point 51°13'56\" N., 58°37'30\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Augustin (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 51°13'58\" N., 58°37'03\" W. to point 51°11'44\" N., 58°35'54\" W. to point 51°11'07\" N., 58°35'49\" W. and a line joining point 51°12'54\" N., 58°39'04\" W. to point 51°13'22\" N., 58°38'46\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Augustin (as well as the tributaries of this sector frequented by salmon) between and a line joining point 51°12'54\" N., 58°39'04\" W. to point 51°13'22\" N., 58°38'46\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean a) (as well as the tributaries of this sector frequented by salmon) between a straight line joining the tip of Robin point ( 50°17'00\" N., 64°20'15\" W. ) to the tip of Bout du Banc ( 50°16'58\" N., 64°19'49\" W. ) and the downstream side of the Highway 138 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean b) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the Highway 138 bridge and a straight line joining point 50°41'11\" N., 64°03'14'' W. and point 50°41'20\" N., 64°03'14'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean c) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°41'11\" N., 64°03'04\" W. and point 50°41'20\" N., 64°03'14\" W. and a straight line joining point 50°45'17\" N., 64°09'22\" W. and point 50°45'17\" N., 64°09'11\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean d) (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°45'17\" N., 64°09'22\" W. and point 50°45'17\" N., 64°09'11\" O. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Paul (as well as the tributaries of this sector frequented by salmon) between a straight line joining the points 51°33'00\" N., 57°43'10\" W. , and 51°33'00\" N., 57°44'07\" W. and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Paul (as well as the tributaries of this sector frequented by salmon) between a straight line perpendicular to the current joining the two banks 500 m downstream from the Highway 138 bridge and a straight line joining the points 51°33'00\" N., 57°43'10\" W. , and 51°33'00\" N., 57°44'07\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sheldrake Est - That part from its confluence with Sheldrake River to the falls at point 50°40'23'' N., 64°49'12'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sheldrake (as well as the tributaries of this sector frequented by salmon) between a straight line joining the west bank ( 50°16'33\" N., 64°55'13\" W. ) to the east bank ( 50°16'28\" N., 64°54'55\" W. via the northern tip of the island farthest downstream to the falls located 5.5 km upstream ( 50°18'54\" N.,64°54'49\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Sheldrake (as well as the tributaries of this sector frequented by salmon) between a straight line perpendicular to the current joining the two banks at a point 100 m downstream from the Highway 138 bridge and a straight line joining the west bank ( 50°16'33\" N., 64°55'13\" W. ) to the east bank ( 50°16'28\" N., 64°54'55\" W. ) via the northern tip of the island farthest downstream.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sheldrake The upstream part of the hydroelectric dam to the falls located at point ( 50°36'10 \"N, 64°58'59\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Véco (as well as the tributaries of this sector frequented by salmon) between a straight line joining points 51°00'00\" N., 58°59'05\" W. and 51°00'00\" N., 58°58'13\" W. and the hydro-electric powerdam.",
+      "idEndro": null
+    },
+    {
+      "name": "River Washicoutai (as well as the tributaries of this sector frequented by salmon) between a point 100 m downstream from the first falls situated at point 50°15'35\" N., 60°47'52\" W. on the western bank and point 50°15'38\" N., 60°47'41\" W. on the eastern bank and these falls.",
+      "idEndro": null
+    },
+    {
+      "name": "River Washicoutai (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°14'42\" N., 60°50'10\" W. to point 50°14'29\" N., 60°50'10\" W. and a point 100 m downstream from the first falls situated at point 50°15'35\" N., 60°47'52\" W. on the western bank and point 50°15'38\" N., 60°47'41\" W. on the eastern bank.",
+      "idEndro": null
+    },
+    {
+      "name": "River Washicoutai (as well as the tributaries of this sector frequented by salmon) between lac Andilly (Ardilly) and lac Caumont.",
+      "idEndro": null
+    },
+    {
+      "name": "River Washicoutai (as well as the tributaries of this sector frequented by salmon) between lac Caumont and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Washicoutai (as well as the tributaries of this sector frequented by salmon) between lac Washicoutai and lac d'Aune.",
+      "idEndro": null
+    },
+    {
+      "name": "River Watshishou (as well as the tributaries of this sector frequented by salmon) between a straight line joining point 50°16'09\" N., 62°41'29\" W. to point 50°16'10\" N., 62°41'26\" W. and lake Holt.",
+      "idEndro": null
+    }
+  ]
+}

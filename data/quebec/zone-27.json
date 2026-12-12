@@ -1,0 +1,414 @@
+{
+  "province": "QC",
+  "zone": "27",
+  "name": "Zone 27",
+  "idZone": 31,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=31",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic tomcod",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "no limit"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From July 1st, 2026 to September 15th, 2026",
+      "from": "2026-07-01",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Gagouette - That part between its mouth at lac Nairne and the bridge in concession 2 (Miscoutine) of the municipality of Saint-Aimé-des-Lacs.",
+      "idEndro": null
+    },
+    {
+      "name": "Forest Station de Duchesnay excluding the waters of Lac au Chien ( 46°56'29\" N., 71°43'14\" W. ) and the Ontaritzi River",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Hache (Saint-Ubalde) ( 46°50'03\" N., 72°13'30\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à l'Anguille (MRC Portneuf) ( 46°46'49\" N., 72°11'25\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Blanc (Saint-Ubalde) ( 46°49'09\" N., 72°16'18\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Baie des Rochers (MRC Charlevoix-Est) ( 47°56'31\" N., 69°53'14\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Mine (Notre-Dame-de-Montauban) ( 46°49'49\" N., 72°20'00\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Port aux Quilles (MRC Charlevoix-Est) ( 47°56'36\" N., 69°57'16\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake en Coeur (Saint-Alban) ( 46°47'13\" N., 72°10'39\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Long ( 46°50'21\" N., 72°08'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Montauban ( 46°52'58\" N., 72°10'04\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nairne (MRC Charlevoix-Est) ( 47°41'09\" N., 70°20'57\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Noir (Saint-Siméon) ( 47°51'07\" N., 69°54'59\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake of the Morelle (Saint-Ubalde) ( 46°48'45\" N., 72°10'44\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Augustin ( 46°44'54\" N., 71°23'38\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sainte-Marie (Saint-Aimé-des-Lacs)( 47°40'54\" N., 70°17'32\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Joseph ( 46°54'50\" N., 71°38'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Joseph (Duchesnay bay) the part of the lake located south of a straight line linking a point located at 46°52'45\" N., 71°38'37\" W. to a point on the east shore of the lake located at 46°52'35\" N., 71°37'55\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sept-Îles (Saint-Raymond, Gosford township) ( 46°56'02\" N., 71°44'48\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sergent ( 46°52'33\" N., 71°42'56\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Simon (MRC Portneuf) ( 46°53'42\" N., 72°01'25\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de la Jacques-Cartier, with the exception of the Jacques-Cartier river between the southern limit of the Jacques-Cartier national park and kilometer 33 of the Chemin de la Vallée road, between kilometers 7.5 and 9.5 of the road 14 and several lakes",
+      "idEndro": null
+    },
+    {
+      "name": "National Park des Grands-Jardins",
+      "idEndro": null
+    },
+    {
+      "name": "National Park des Hautes-Gorges-de-la-Rivière-Malbaie with the exception of the Malbaie River between the southern boundary of the National Park of Hautes-Gorges-de-la-Rivière-Malbaie and the Érables Dam located at 47°53'31\" N., 70°28'37\" O. (See also Malbaie river)",
+      "idEndro": null
+    },
+    {
+      "name": "River du Cabanage - That part between its mouth at the Petit Saguenay River ( 48°13'04'' N., 70°04'44'' W. ) and a point downstream from a waterfall ( 48°12'53'' N., 70°04'41'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River du Portage a) That part between its mouth and the eastern boundary of the Raoul Lavoie outfitting ( 48°09'33\" N., 70°03'56\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Portage b) That part between the eastern limits ( 48°09'33\" N., 70°03'56\" W. ) and western limits ( 48°07'09\" N., 70°10'33\" W. ) of Raoul Lavoie outfitting.",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie a) between the downstream side of the Highway 138 bridge and a straight line perpendicular to the river facing the outlet of the ponds located on the Berges Alexis le Trotteur course in Clermont ( 47°41'30'' N., 70°12'34'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie b) between a straight line perpendicular to the river facing the outlet of the ponds located on the course of the Berges Alexis le Trotteur in Clermont ( 47°41'30'' N., 70°12'34'' W. ) and a straight line perpendicular located downstream from the outlet of the Jacob River at Clermont ( 47°41'49.2'' N., 70°13' 24.6'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie c) between a straight line perpendicular located downstream from the outlet of the Jacob River at Clermont ( 47°41'49.2'' N., 70°13' 24.6'' W. ) and a point 25 m downstream from the paper mill dam ( 47°42'16\" N., 70°13'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie d) between a point 25 m downstream of the paper mill dam ( 47°42'16\" N., 70°13'50\" W. ) and the steel cable upstream of the paper mill dam paper ( 47°42'17\" N., 70°13'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie e) between the steel cable above the dam of the paper mill ( 47°42'16\" N., 70°13'50\" W. ) and the downstream of the Cran Martel bridge ( 47°44'54\" N., 70°21'58\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie f) between the southern limit of zec des Martres ( 47°44'54\" N., 70°21'58\" W. ) and the southern limit of Hautes-Gorges-de-la-Rivière-Malbaie national park.",
+      "idEndro": null
+    },
+    {
+      "name": "River Malbaie g) between the southern limit of Parc national des Hautes-Gorges-de-la-Rivière-Malbaie and a the Érables Dam ( 47°53'33\" N., 70°28'39\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Montmorency from the foot of the Montmorency falls to the north easement of Highway 138.",
+      "idEndro": null
+    },
+    {
+      "name": "River Petit Saguenay a) That part between its mouth ( 48°14'11,4\" N., 70°05'58,3\" W. ) and the downstream side of the bridge of the Falls Road ( 48°08'49\" N., 70°01'59\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Petit Saguenay b) That partbetween the downstream side Road Bridge Falls ( 48°08'49\" N., 70°01'59\" W. ) and the eastern limit of Domaine Laforest property ( 48°01'31\" N., 70°08'10\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Petit Saguenay c) That part between the eastern boundary of Domaine Laforest property and the eastern boundary of zec du Lac-au-Sable ( 47°59'37\" N., 70°14'43\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Anne (Portneuf) between the upstream side of the Highway 138 bridge and the upstream side of the Highway 40 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Anne (Portneuf) between the upstream side of the Highway 40 bridge and the Saint-Alban dam.",
+      "idEndro": null
+    },
+    {
+      "name": "River Snigole between its mouth and the falls at point 47°42'43\" N., 70°14'58\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River Bras du Nord-Ouest between its mouth and the dam at point 47°26'23\" N., 70°32'08\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River de la Mare between its mouth and the downstream side of the Highway 138 bridge situated at point 47°28'24''N., 70°31'48'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River du Gouffre a) between the downstream side of the CN bridge at point 47°26'31'' N., 70°29'43'' W. and the downstream side of the bridge rang Saint-Jean-Baptiste.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River du Gouffre b) between the downstream side of the bridge rang Saint-Jean-Baptiste and Antonian pit located at 47°35'07\" N., 70°31'46\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River du Gouffre c) between the Antonien pool located at ( 47°35'07\" N., 70°31'46\" W. ) and the markers located at 1,5 km downstream side of the bridge located at the North edge of Rang from West Chicago.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River du Gouffre d) between the markers 1.5 km downstream of the bridge at the northern end of Rang from West Chicago township and the bridge itself.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River du Gouffre e) between the bridge at the northern end of Rang from West Chicago , and the falls situated at 47°46'11\" N., 70°33'07\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River Le Gros Bras between its confluence with rivière du Gouffre and the fall at point 47°35'01\" N., 70°33'36\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière du Gouffre River le Petit Bras between its mouth and the falls at point 47°34'50\" N., 70°34'40\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier Jacques-Cartier River, that part located at the northern end of Jacques-Cartier National Park between access points 7.5 and 9.5 of Route 14 located inside the park.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier, between the south limit of National Park Jacques-Cartier and the 33rd km on chemin de la Vallée located in the park.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Cassian between its mouth and a point situated at 47°02'25\" N., 71°29'50\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier a) between the downstream side of the CN railway bridge located at point 46°40'18'' N., 71°44'47'' W. and the Fort-Jacques-Cartier bridge located at point 46°40'43\" N., 71°45'05\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier b) between the Fort-Jacques-Cartier bridge located at point 46°40'43\" N., 71°45'05\" W. and the dam at Donnacona located at point 46°40'39'' N., 71°44'46'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier c) between the Donnacona dam ( 46°40'39\" N., 71°44'46\" W. ) and the western limit of the Valcartier military base ( 46°53'52\" N., 71°31'01\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier d) the part comprised within the Valcartier military base.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Jacques-Cartier e) between the eastern limit of the Valcartier military base and the southern boundary of the Jacques-Cartier park.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters de la rivière Jacques-Cartier River Ontaritzi between its mouth and its confluence with lake Saint-Joseph (the part of this river located between the southern limit of the Duchesnay tourist resort and Lake Saint-Joseph does not have salmon river status).",
+      "idEndro": null
+    },
+    {
+      "name": "Waters of Louise basin ( 46°49'09'' N., 71°12'21'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve de Portneuf",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve des Laurentides",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Batiscan-Neilson",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Buteux-Bas-Saguenay",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de la Rivière Blanche",
+      "idEndro": null
+    },
+    {
+      "name": "Zec des Martres with the exception of the Malbaie and Gouffre rivers",
+      "idEndro": null
+    },
+    {
+      "name": "Zec du Lac-au-Sable",
+      "idEndro": null
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "province": "QC",
+  "zone": "10",
+  "name": "Zone 10",
+  "idZone": 10,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=10",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Lake whitefish",
+      "limit": "5"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From May 15th, 2026 to March 31st, 2027",
+      "from": "2026-05-15",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to March 31st, 2027",
+      "from": "2026-05-15",
+      "to": "2027-03-31",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to March 31st, 2027",
+      "from": "2026-06-15",
+      "to": "2027-03-31",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook des Cèdres between its mouth on Rivière du Lièvre and high-voltage the electricity energy transmission line situated roughly 300 metres from its mouth ( 46°05'49\" N., 75°37'57\" O. , Municipality of Notre-Dame-du-Laus).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Flood between Grand lac Du Cerf and Petit lac Flood (Municipalities of Lac-du-Cerf and Kiamika).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Jourdain between the Highway 117 bridge and Grand lac Nominingue (Municipalities of Nominingue and Rivière-Rouge).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Lefebvre (Municipality of Lac-du-Cerf) between lakes Lefebvre and Grand lac du Cerf ( 46°18'40\" N., 75°28'30\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook nameless (Petit ruisseau des Cèdres) between its source in the Grand lac des Cèdres, corresponding to a straight line joining points 46°17'16\" N., 76°05'22\" W. and 46°17'14\" N., 76°05'21\" W. , and its mouth in the Petit lac des Cèdres, corresponding to a straight line joining points 46°17'16\" N., 76°05'03\" W. et 46°17'16\" N., 76°05'02\" W. (Messines Municipality).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Penniseault between its confluence with rivière Des Outaouais ( 46°12'21\" N., 77°41'59\" O. ) and the first fall located about 700 m upstream ( 46°12'39\" N., 77°41'55\" O. ). (Municipality of Rapides-des-Joachims).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Petit ruisseau de l'Argile between its mouth ( 45°50'29.4\" N., 75°32'37.5\" O. ) and Thomas Road South ( 45°49'37.4\" N., 75°31'55.7\" O. ) (Municipality of Notre-Dame-de-la-Salette).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Serpent (Bigelow and Wells townships) from its mouth on rivière du Lièvre to the pillars of the old bridge located approximately 300 meters from that mouth ( 46°05'09\" N., 75°37'02\" W. , Municipality of Notre-Dame-du-Laus).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook unnamed (Post Creek) That part between its mouth with Gatineau River corresponding to a straight line joining the points 46°15'12\" N., 75°55'35\" W. and 46°15'12\" N., 75°55'37\" W. and its mouth with Grand lac Rond corresponding to a straight line joining the points 46°15'03\" N., 75°55'14\" W. and 46°15'00\" N., 75°55'14\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook unnamed between lac à la Truite ( 46°00'09\" N., 77°11'54\" W. )and its mouth into the rivière Des Outaouais ( 46°00'24\" N., 77°15'33\" W. ), including lakes Manny ( 45°59'46\" N., 77°13'19\"W. ) and Downey ( 46°00'26\" N., 77°14'16\" W. ) as well as their tributaries (Municipality of Sheenboro).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook unnamed between lakes des Trois Montagnes (Simon) and Boisseau (municipalité de la Conception).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Barbue ( 46°03'38\" N., 75°54'09\" W. , Municipality of Gracefield)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Croix ( 45°51'20\" N., 74°48'34\" W. ,Municipalities of Boileau and Notre-Dame-de-Bonsecours)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Garlette ( 45°56'56\" N., 75°50'49\" O. , Municipality of Lac-Sainte-Marie)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Loutre ( 45°59'43\" N., 74°39'15\" O. , Municipalité d'Huberdeau).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Truite (TNO de Lac-Nilgaut)( 46°14'33\" N., 76°55'28\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Truite (Municipalities of Gracefield and Notre-Dame-du-Laus)( 46°05'20\" N., 75°45'37\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ambroise ( 46°19'12\" N., 75°46'23\" O. , Municipalité de Déléage)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake au Foin (Municipalités de Notre-Dame-du-Laus et Notre-Dame-de-Pontmain) ( 46°10'51\" N., 75°43'55\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Castors - (Municipalité de La Minerve)( 46°11'54\" N., 75°02'51\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Vers ( 46°09'05\" N., 77°08'38\" O. , TNO de Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Babiche (Notre-Dame-de-Pontmain) ( 46°15'28\" N., 75°42'46\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Barnes ( 45°44'55\" N., 76°20'37\" O. , Municipalité de Thorne)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bell ( 46°03'38\" N., 76°37'50\" W. , Municipalities of Mansfield-et-Pontefract and Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bellemare ( 45°51'01\" N., 76°28'37\" W. , Municipalité d'Otter Lake)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bigelow (Municipality of Notre-Dame-du-Laus) ( 46°03'45\" N.,75°38'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bisson (municipality Kiamika) the lake as well as the part between its spillway and a point 500 m downstream towards lac Francois.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bitobi ( 46°06'13\" N., 75°56'48\" W. , Municipality of Gracefield)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Blais ( 45°56'03\" N., 75°10'05\" W. ,Municipalities of Montpellier and Lac-Simon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Blue Sea ( 46°13'26\" N., 76°03'18\" W. ,Municipalités de Blue Sea et Messines)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boisseau - (Municipalité de La Conception)( 46°10'52\" N., 74°49'05\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bonin ( 45°40'11\" N., 75°41'47\" W. , Municipalité de Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boutin ( 46°16'42\" N., 76°05'26\" W. , Municipality of Messines)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Britannique ( 45°45'08\" N., 75°15'37\" W. , Municipalité de Mulgrave-et-Derry)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Butler ( 46°15'01\" N., 75°37'02\" O. )(Municipalités de Notre-Dame-de-Pontmain)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cameron - (Municipalité de Amherst)( 46°06'44\" N., 74°49'41\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cameron (Municipalité de Low)( 45°46'15\" N., 76°06'50\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Campion (Municipalité de Notre-Dame-du-Laus) ( 46°07'32\" N., 75°38'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cayamant ( 46°06'23\" N., 76°16'38\" W. ,Municipality of Cayamant)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chapleau (Municipality of La Minerve)( 46°13'37\" N., 74°56'56\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clair ( 45°44'12\" N., 75°48'04\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cole Only its tributaries (Municipality of Mulgrave-et-Derry)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Creux ( 46°03'29\" N., 76°22'13\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Croche ( 45°55'48\" N., 75°10'33\" W. , Municipality of Montpellier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Carpe ( 46°03'12\" N., 74°52'25\" W. , Municipality of Lac-des-Plages)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Décharge - (Municipalité de Amherst)( 46°07'06\" N., 74°48'12\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Ferme ( 46°01'04\" N., 75°05'55\" W. , Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Sucrerie ( 46°06'46\" N., 74°53'58\" O. , Municipalité d'Amherst).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Achigan ( 46°23'19\" N., 75°46'25\" W. , Municipality of Déléage)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Aigle - (Municipalité de Notre-Dame-du-Laus)( 46°06'44\" N., 75°27'48\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Argile (Municipalities of Val-des-Bois and Notre-Dame-de-la-Salette)( 45°51'37\" N., 75°33'42\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Argile Only its tributaries (Municipalities of Val-des-Bois and Notre-Dame-de-la-Salette)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Écluse ( 45°43'49\" N., 75°46'45\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dénommé ( 46°12'55\" N., 76°04'31\" W. , Municipality of Blue Sea)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Bagnoles ( 45°59'49\" N., 75°49'34\" W. , Municipality of Lac-Sainte-Marie)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Écorces ( 46°31'28\" N., 75°25'02\" W. ) as well as its tributaries",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Grandes Baies ( 46°22'23\" N., 75°06'54\" W. , Municipality of Nominingue)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Îles (Mont-Laurier et Saint-Aimé-du-lac-des-Îles) ( 46°27'47\" N., 75°32'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Pères - ( 46°14'15\" N., 75°51'02\" W. , Municipalities of Bouchette and de Sainte-Thérèse-de-la-Gatineau)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Plages ( 45°59'35\" N., 74°53'57\" W. , Municipality of Lac-des-Plages)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Sources (anciennement lac Brochet) ( 46°33'23\" N., 75°34'44\" W. , Municipalité de Mont-Laurier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Trente and Un Milles - ( 46°12'22\" N., 75°48'36\" W. , Municipality of Gracefield, Bouchette, Sainte-Thérèse-de-la-Gatineau, Déléage, Notre-Dame-de-Pontmain)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Trois Montagnes - (Municipalité de La Conception)( 46°09'37\" N., 74°46'20\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Désert - (Municipalité de La Minerve)( 46°16'47\" N., 74°54'29\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dodds ( 45°43'06\" N., 75°36'26\" O. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Cardinal ( 45°50'52\" N., 75°47'45\" W. , Municipality of Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Castor Blanc ( 46°32'30\" N., 75°47'26\" W. , Municipality of Aumond)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Corbeau (Municipality of Notre-Dame-du-Laus)( 46°11'48\" N., 75°28'30\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Dépôt ( 45°58'31\" N., 76°40'52\" W. , Municipality of Mansfield-et-Pontefract)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Rang ( 45°51'33\" N., 76°17'04\" W. , Municipality of Alleyn-and-Cawood)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dudley ( 46°16'13\" N., 75°35'26\" O. )(Municipalités de Notre-Dame-de-Pontmain)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dumont ( 46°03'58\" N., 76°26'51\" W. , Including the Dumont River, from the outlet of the lake until the end of the first rapid, located about 1.6 km downstream, between 46°00'37\" N., 76°28'08\" W. and 46°00'36\" N., 76°28'09\" W. , TNO of Lac-Nilgaut and municipality of Otter Lake)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Earhart - (Municipalité de Notre-Dame-du-Laus)( 46°05'13\" N., 75°26'03\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake en Coeur ( 45°46'11\" N., 75°14'03\" W. , Municipalities of Mulgrave-and-Derry and Ripon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Findlay ( 45°58'10\" N., 76°53'34\" W. , Municipality de Waltham)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Fiset (Notre-Dame-de-Pontmain) ( 46°15'01\" N., 75°43'40\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake François between a point 100 m upstream and another located 100 m downstream of the bridge between Francois Lake and Petit lac François ( 46°29'27'' N., 75°19'02'' W. )(municipality Kiamika).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gagnon ( 46°06'33\" N., 75°07'37\" W. , Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Galarneau ( 46°08'47\" N., 76°08'34\" W. , Municipalities of Mansfield-et-Pontefract and Lac Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gatineau - (Municipalité de Mont-Laurier)( 46°32'58\" N., 75°39'19\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gaucher ( 46°23'34'' N., 75°36'12'' O. ) (Saint-Aimé-du-Lac-des-Îles)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gaudry ( 46°01'20\" N., 76°39'54\" W. , Municipality de Mansfield-and-Pontefract)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac à Roy ( 45°49'04\" N., 75°12'05\" W. , Municipality of Ripon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac des Cèdres (Municipalities of Messines and Kitigan Zibi)( 46°18'04\" N., 76°06'54\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac du Cerf - (Municipalité de Lac-du-Cerf)( 46°16'17\" N., 75°29'54\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac du Pin Rouge ( 45°48'33\" N., 75°12'33\" W. , Municipality de Ripon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Nominingue - (Municipality of Nominingue) ( 46°25'55\" N., 74°58'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Rond ( 46°14'41\" N., 75°53'14\" W. , Municipalities of Bouchette and Sainte-Thérèse-de-la-Gatineau)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand ( 45°41'07\" N., 75°39'00\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hawk ( 45°48'21\" N., 75°20'24\" W. , Municipality of Mulgrave-et-Derry)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Heafey ( 46°15'45\" N., 76°08'33\" W. , Municipality of Messines)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hickey - ( 45°45'48\" N., 76°05'28\" W. , Municipalites of Mansfield-and-Pontefract and of Otter Lake)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hilaire ( 46°03'12\" N., 76°22'49\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Iroquois ( 46°02'59\" N., 75°10'07\" W. , Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Johnson ( 45°46'41\" N., 76°23'33\" W. , Municipality of Thorne)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kensington ( 46°23'50\" N., 75°43'04\" W. , Municipalities Déléage and Notre-Dame-de-Pontmain)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Minerve - (Municipalité de La Minerve)( 46°13'18\" N., 75°01'46\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake la Rouge ( 46°04'04\" N., 74°59'02\" W. , Municipality of Lac-des-Plages)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Labelle - (Municipalité de Labelle)( 46°13'44\" N., 74°51'13\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lady ( 45°50'15\" N., 75°20'05\" W. , Municipality of Mulgrave-et-Derry)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lafontaine ( 46°04'27\" N., 75°10'23\" W. , Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Laforest ( 46°05'55\" N., 76°31'27\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lesage - (Municipality of Nominingue, Lac-Ernest and La Minerve)( 46°18'38\" N., 75°02'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Logue ( 46°38'24\" N., 76°05'07\" W. , Municipality of Montcerf-Lytton)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Long ( 45°42'07\" N., 75°19'30\" W. , Municipality of Mayo)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Marie-Louise - (Municipalité de La Minerve)( 46°14'01\" N., 74°58'18\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McArthur ( 45°42'29\" N., 75°40'13\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McArthur ( 45°50'41\" N., 75°51'31\" W. , Municipality of Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McFee ( 45°42'53\" N., 75°37'20\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McGregor ( 45°39'26\" N., 75°38'47\" W. , Municipality of Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McGuire Only its tributaries (Municipalities of Mulgrave-et-Derry and L'Ange-Gardien).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McKay ( 45°59'56\" N., 76°38'22\" W. , Municipalites and Mansfield-and-Pontefract and of Otter Lake)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McPhee (Municipalité of Lac-du-Cerf)( 46°15'58'' N., 75°28'14'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mecham ( 45°45'15\" N., 76°22'18\" W. , Municipality of Thorne)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Meech Only its tributaries (Municipalities of Chelsea and Pontiac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Michel - ( 46°16'46\" N., 75°49'38\" W. , Municipality of Sainte-Thérèse-de-la-Gatineau)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moiseau ( 46°05'18\" N., 76°53'05\" W. , Municipality of Waltham)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moorhead ( 46°10'04\" N., 76°31'37\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moreno ( 46°25'27\" N., 75°09'03\" O. , Municipalité de Nominingue).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mulet ( 45°57'16\" N., 75°13'04\" W. , Municipality of Montpellier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Normandeau ( 45°50'37\" N., 75°49'29\" W. , Municipality of Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake of the Isles (Municipality of Lac-Ernest) ( 46°17'18\" N., 75°03'16\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Papineau ( 45°48'34\" N., 74°45'46\" W. , Municipalities of Boileau, Notre-Dame-de-Bonsecours, Harrington and Grenville-sur-la-Rouge)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Paquin ( 46°08'01\" N., 76°02'58\" W. , Municipality of Gracefield)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Patterson ( 46°08'29\" N., 76°12'11\" W. , Municipality Cayamant)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pemichangan (Municipalities of Gracefield and Lac-Sainte-Marie)( 46°03'31\" N., 75°51'02\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac à la Truite ( 45°57'08\" N., 75°50'19\" W. , Municipality of Lac-Sainte-Marie)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Cayamant ( 45°58'59\" N., 76°20'02\" W. , Municipalities of Otter Lake, Alleyn-et-Cawood, Cayamant)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac des Cèdres (Municipalities of Messines and Kitigan Zibi)( 46°17'30\" N., 76°04'49\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac du Cerf - (Municipalité de Lac-du-Cerf)( 46°17'13\" N., 75°31'59\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Francis (Municipality of Notre-Dame-de-Pontmain) ( 46°17'41\" N., 75°38'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Preston ( 46°01'56\" N., 75°02'48\" W. , Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pigeon ( 46°11'34\" N., 76°52'24\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pimodan (Municipality Kiamika)( 46°23'20\" N., 75°17'35\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Proulx ( 45°49'44\" N., 75°51'52\" W. , Municipality of Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Quinn (Municipalities of Mont-Laurier and Aumond)( 46°28'38\" N., 75°44'14\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rognon (Amherst Municipality)( 46°04'22'' N., 74°47'58'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rond ( 45°41'14\" N., 75°50'09\" W. , Municipalité de La Pêche)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rond ( 45°52'26\" N., 75°46'27\" W. , Municipality of Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Antoine (Municipality of Nominingue) ( 46°23'58\" N., 75°09'37\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Charles ( 45°46'26\" N., 75°52'24\" W. , Municipalites of the Pêche and Denholm)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Germain (Municipalities of Notre-Dame-du-Laus and Lac-du-Cerf)( 46°13'41\" N., 75°30'18\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Sixte ( 45°49'01\" N., 75°15'13\" W. , Municipalities of Mulgrave-et-Derry and Montpellier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Serpent (Municipality of Notre-Dame-du-Laus)( 46°09'14\" N., 75°28'53\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Simon ( 45°57'23\" N., 75°04'29\" W. , Municipalities Duhamel and Lac-Simon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Smallian ( 45°49'08\" N., 75°21'25\" W. , Municipality of Mulgrave-and-Derry)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Stubbs ( 46°06'16\" N., 76°38'46\" W. , Municipality of Mansfield-et-Pontefract)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Terreur ( 45°43'55\" N., 75°38'33\" W. , Municipality Val-des-Monts)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Thorne ( 45°41'13\" N., 76°21'43\" W. , Municipality Thorne and Clarendon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Usborne ( 46°13'27\" N., 76°40'18\" W. , Municipality Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 45°54'08\" N., 75°36'23\" W. , Municipality of Val-des-Bois)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 45°59'55\" N., 75°47'58\" W. , Municipality of Lac-Sainte-Marie)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 46°10'30\" N., 75°29'01\" W. , Municipality of Notre-Dame-du-Laus)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Veuillot ( 46°25'32\" N., 75°09'57\" O. , Municipalité de Nominingue).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Viceroy ( 45°50'52\" N., 75°06'19\" W. , Municipalities of Ripon and Lac-Simon)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Wright ( 46°20'27\" N., 76°47'42\" W. , TNO of Lac-Nilgaut)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Xavier - (Municipalité de La Conception)( 46°08'52\" N., 74°44'18\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir aux Sables ( 46°09'30\" N., 75°41'05\" O. )(Municipalité de Notre-Dame-du-Laus)",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Poisson Blanc Lac Cuillèrier ( 46°06'34\" N., 75°41'38\" O. , Municipalité de Notre-Dame-du-Laus)",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Poisson Blanc Lac Doré ( 46°03'27\" N., 75°42'51\" O. , Municipalité de Notre-Dame-du-Laus)",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Poisson Blanc Lac du Brochet ( 46°02'21\" N., 75°42'34\" O. , Municipalité de Notre-Dame-du-Laus)",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Poisson Blanc Lac du Poisson Blanc ( 46°00'50\" N., 75°42'32\" O. , Municipalités de Notre-Dame-du-Laus, Bowman et Lac-Sainte-Marie)",
+      "idEndro": null
+    },
+    {
+      "name": "River Coulonge that part between the downstream side of the hydroelectric dam ( 45°52'25\" N., 76°41'06\" W. ) and the first residence located downstream, corresponding to a straight line joining points 45°52'43\" N., 76°42'22\" W. et 45°52'45\" N., 76°42'22\" W. Municipalité of Manfield-et-Pontefract).",
+      "idEndro": null
+    },
+    {
+      "name": "River de la Petite Nation That part between its mouth in Lake Simon, corresponding to a straight line joining points 46°00'06\" N., 75°04'57\" W. and 46°00'06\" N., 75°04'59\" W. , and the mouth of the Preston River, corresponding to a straight line joining points 46°00'23\" N., 75°04'50\" W. and 46°00'23\" N., 75°04'51\" W. (Municipality of Duhamel)",
+      "idEndro": null
+    },
+    {
+      "name": "River de la Petite Nation That part between the bridge on Route 321 in Duhamel ( 46°01'21\" N., 75°04'28\" W. ) and the mouth of the Preston River, corresponding to a straight line joining points 46°00'23\" N., 75°04'50\" W. and 46°00'23\" N., 75°04'51\" W. (Municipality of Duhamel).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Lièvre between Paquette ( 46°33'00\" N., 75°30'55\" W. ), bridge in Mont-Laurier (Highway 117) and 100m downstream point of the Iroquois rapid at Notre-Dame-du-Laus.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Lièvre That part between the downstream side of the High Falls-1 ( 45°50'34\" N., 75°38'49\" W. ) and High Falls-2 ( 45°50'24\" N., 75°38'47\" W. ) dams and the southern tip of the island approximately 2 km downstream of the dam, corresponding to a straight line joining the points 45°49'30\" N., 75°38'15\" W. and 45°49'29\" N., 75°38'08\" W. (Municipalities of Val-des-Monts, Val-des-Bois of Notre-Dame-de-la-Salette and Bowman).",
+      "idEndro": null
+    },
+    {
+      "name": "River Gatineau - That part between the Calumet Bridge ( 46°07'07\" N., 75°57'30\" W. ), on Point Comfort Road, and the power line crossing the river approximately 2.9 km downstream, corresponding to a straight line joining points 46°06'52\" N., 75°59'38\" W. and 46°06'47\" N., 75°59'39\" W. (Municipality of Gracefield).",
+      "idEndro": null
+    },
+    {
+      "name": "River Gatineau - That part between the Rapides-Farmer hydroelectric dam and the first island downstream of the Alonzo-Wright bridge, corresponding to a straight line joining the points 45°28'56\" N, 75°44'29\" W and 45°28'50\" N, 75°44'44\" W) (Municipalities of Chelsea and Gatineau)",
+      "idEndro": null
+    },
+    {
+      "name": "River Kiamika between the Highway 117 bridge and its mouth in lac Aux Barges (Municipality of Lac-des-Écorces).",
+      "idEndro": null
+    },
+    {
+      "name": "River Noire (Waltham township), That part between the downstream side of the hydroelectric dam ( 45°55'08\" N., 76°55'13\" W. ) and the limit of the fishing zone, corresponding to a straight line joining points 45°54'59.6\" N., 76°55'17.2\" W. and 45°54'59.6\" N., 76°55'19.2\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Picanoc between Picanoc bridge ( 46°04'29\" N., 76°04'40\" W. ), about 1.5 km upstream of Highway 105, and a north-south ( 46°04'27\" N., 76°03'15\" O. à 46°04'18\" N., 76°03'15\" O. ) line joining from both banks downstream of the island in its mouth located in the Gatineau River (Municipality of Gracefield).",
+      "idEndro": null
+    },
+    {
+      "name": "River Preston between the mouth of the Petite Nation River ( 46°00'22\" N., 75°04'50\" O. à 46°00'23\" N., 75°04'50\" O. ) and the bridge of Highway 321 ( 46°00'47\" N., 75°03'36\" W. , Municipality of Duhamel).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saguay between Bridge Road and Chapleau Lake Bourget (municipality Nominingue).",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve de Papineau-Labelle",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Bras-Coupé-Désert",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Pontiac",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Rapides-des-Joachims",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Saint-Patrice",
+      "idEndro": null
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "province": "QC",
+  "zone": "13e",
+  "name": "Zone 13 east",
+  "idZone": 13,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=13",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to March 31st, 2027",
+      "from": "2026-05-15",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to March 31st, 2027",
+      "from": "2026-05-15",
+      "to": "2027-03-31",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 32 cm to 47 cm inclusively\nSauger: No length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to March 31st, 2027",
+      "from": "2026-06-15",
+      "to": "2027-03-31",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake Amyot - ( 47°57'57\" N., 76°51'28\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Augier - ( 48°39'05\" N., 76°45'51\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Barthou - ( 47°52'29\" N., 76°56'49\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cavendish - ( 47°59'36\" N., 76°17'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clair - ( 48°18'05\" N., 77°10'18\" W. )(Canton Senneterre)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clais - ( 48°06'12\" N., 76°42'28\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cuillère - ( 48°40'19\" N., 76°42'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Denain - ( 47°53'38\" N., 76°59'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Terrasses - ( 48°38'25\" N., 75°55'31\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Desforges - ( 48°44'32\" N., 76°44'27\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Draper - ( 47°59'26\" N., 76°52'31\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hoswart ( 48°39'00\" N., 76°42'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Matchi-Manitou - ( 48°00'58\" N., 77°02'58\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rioux - ( 48°00'05\" N., 76°19'11\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°32'49\" N., 76°36'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°33'32\" N., 76°39'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°38'16\" N., 75°58'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°39'11\" N., 76°47'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°40'47\" N., 76°02'22\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 48°53'21\" N., 76°26'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Wyeth - ( 48°05'48\" N., 77°23'36\" W. )(Canton Louvicourt)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ypres - ( 47°56'52\" N., 76°55'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Yser - ( 47°54'35\" N., 76°52'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Delestres the part between its mouth in lac Parent and the first rapids upstream, located at point 48°40'52\" N., 76°54'25\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Capitachouane",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Festubert",
+      "idEndro": null
+    }
+  ]
+}

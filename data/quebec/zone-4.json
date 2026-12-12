@@ -1,0 +1,299 @@
+{
+  "province": "QC",
+  "zone": "4",
+  "name": "Zone 4",
+  "idZone": 4,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=4",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 22nd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-22",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Fishing with dip nets and / or plaice fishing only."
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to May 14th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-05-14",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing, spear fishing while swimming, landing net fishing and plaice fishing"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "60 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "2",
+      "length": "42 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing and spear fishing while swimming"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake Aylmer ( 45°49'12\" N., 71°20'29\" W. ), that part comprised to the south of Highway 112 in Disraeli.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Drolet - ( 45°44'19\" N., 70°52'36\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Elgin and its tributaries ( 45°44'54\" N., 71°20'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Fortin ( 46°07'08\" N., 70°51'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Saint-François (including the parts of the lake included in Frontenac national park)( 45°53'55\" N., 71°09'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Louise ( 45°43'36\" N., 71°24'59\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake McGill ( 45°35'32\" N., 71°17'09\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mégantic ( 45°30'50\" N., 72°52'40\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mégantic ( 45°30'50\" N., 72°52'40\" W. ) Tributaries of the lake.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moffatt ( 45°34'03\" N., 71°18'48\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Lambton ( 45°53'54\" N., 71°07'02\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Vaseux ( 45°36'01\" N., 71°18'40\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Raquette (St-Benoit-Labre, 46°06'43\" N., 70°48'04\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ruel ( 45°49'53\" N., 71°08'20\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sartigan (Saint-Alfred, 46°08'56\" N., 70°46'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Welland ( 45°40'50\" N., 71°32'04\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Frontenac except for the lakes: Grand lac Saint-François, lac à la Barbue, lac des Îles and lac des Ours.",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Frontenac Lake à la Barbue ( 45°49'10\" N., 71°11'15\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Frontenac Lake des Îles ( 45°47'28\" N., 71°11'25\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Frontenac Lake des Ours ( 45°51'08\" N., 71°11'32\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Mont-Mégantic",
+      "idEndro": null
+    },
+    {
+      "name": "River Ashberham between Petit lac Saint-François and Grand lac Saint-François.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Bluets between Grand lac Saint-François and the Highway 108 bridge ( 45°52'59\" N., 71°00'58\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Chaudière c) That part between the southeastern limit of the right-of-way for Route 112 at Vallée-Jonction ( 46°22' 26.18\" N, 70°55'45.05\" W. ) and the Sartigan dam at St-Georges de Beauce ( 46°05'47.32\" N, 70°39'12.55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Chaudière d) That part between the railway bridge and Mégantic dam (Lac Mégantic) ( 45°34'24\" N., 70°52'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Clinton from its mouth to the upstream side of the bridge on Highway 212 ( 45°22'28\" N., 70°57'30\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Coulombe from the Highway 161 bridge at its mouth into lac Aylmer, including the bay at its mouth ( 45°49'22'' N., 71°23'35'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River de l'Or from Grand lac Saint-François until the Highway 267 bridge ( 46°01'26\" N., 71°13'51\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River des Indiens The area between its confluence with Spider Lake ( 45°29'13\" N., 70°48'08\" W. ) and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Felton from its mouth to the upstream side of the bridge on Route 108 ( 45°44'04\" N., 71°07'46\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Muskrat from 4th row bridge ( 45°59'45\" N., 71°09'30\" W) until the Highway 267 bridge (46°00'35\" N., 71°08'02\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François a) between Grand lac Saint-François and the downstream side of the Highway 263 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François b) the portion between the downstream side of the Highway 263 bridge and Lake Aylmer and.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François c) between the bridge on Highway 161 at Saint-Gérard and the downstream tip of the island which is located at coordinates 45°45'13\" N., 71°24'30\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François d) between the hydroelectric dam at Westbury located at coordinates 45°29'51\" N., 71°37'11\" W. and the downstream tip of the island at coordinates 45°29'49\" N., 71°37'25\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François e) between the East Angus' dam located at coordinates 45°28'56\" N., 71°39'45\" W. and the railroad bridge located at coordinates 45°29'04\" N., 71°39'55\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sauvage from its mouth to the upstream side of the bridge on Route 108 ( 45°45'54\" N., 71°05'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Victoria from their source to their mouth ( 45°33' N., 70°56' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Louise-Gosford",
+      "idEndro": null
+    }
+  ]
+}

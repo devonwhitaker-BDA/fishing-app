@@ -1,0 +1,253 @@
+{
+  "province": "QC",
+  "zone": "9",
+  "name": "Zone 9",
+  "idZone": 9,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=9",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 22nd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-22",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Fishing with dip nets and / or plaice fishing only."
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to May 14th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-05-14",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing, spear fishing while swimming, landing net fishing and plaice fishing"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "55 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing and spear fishing while swimming"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook unnamed between lac Sainte-Marie and lac Théodore ( 45°57'29\" N., 74°16'31\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook unnamed between lac Saint-Joseph and lac Sainte-Marie ( 45°58'13\" N., 74°19'02\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Archambault including its tributaries and bays. (Saint-Donat)( 46°18'20\" N., 74°14'51\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Blanc ( 46°19'54\" N., 74°12'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Cerfs ( 46°10'02\" N., 73°53'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Cygnes ( 46°10'07\" N., 73°53'14\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Îles ( 46°06'06\" N., 74°01'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Sables (Sainte-Agathe-des-Monts)( 46°02'37\" N., 74°18'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Écho (Saint-Hippolyte) ( 45°53'15\" N., 74°01'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hersey ( 46°04'32\" N., 73°57'33\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Louisa (municipalité de Wentworth) ( 45°46'09\" N., 74°25'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Manitou ( 46°03'36\" N., 74°22'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Maskinongé (Mont-Tremblant) ( 46°05'26\" N., 74°35'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Morgan (Chertsey) ( 46°08'17\" N., 73°45'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Narcisse ( 46°01'16\" N., 74°32'22\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ouareau (Saint-Donat)( 46°17'03\" N., 74°08'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pierre (Saint-Alphonse-Rodriguez) ( 46°11'45\" N., 73°41'01\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Raymond (Val-Morin)( 46°00'14\" N., 74°09'38\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom (Chertsey) ( 46°08'17\" N., 73°46'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom (Sourire) (Chertsey) ( 46°08'17\" N., 73°46'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tire (Sant-Donat) ( 46°20'18\" N., 74°14'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert (Saint-Alphonse-Rodriguez) ( 46°11'03\" N., 73°43'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Doncaster - That part of Doncaster River Park between 45°58'48.5\" N, 74°04'29.8\" W and 45°58'0.7\" N, 74°05'58.42\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Nord - The area between the Highway 15 bridge ( 45°45'41\" N., 74°00'7.96\" W. ) and the Rolland Dam ( 45°45'11\" N., 74°00'55.96\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouareau between lakes Blanc and Ouareau ( 46°18'54\" N., 74°11'20\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouareau between the Highway 125 Bridge and lac Blanc.",
+      "idEndro": null
+    }
+  ]
+}

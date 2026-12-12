@@ -2,6 +2,7 @@
 //  - Weather:  Open-Meteo            https://open-meteo.com
 //  - Places:   OpenStreetMap Nominatim https://nominatim.org (max 1 request/second; we only call on user action)
 //  - FMZ:      Land Information Ontario ArcGIS service (Fisheries Management Zone layer)
+//  - Quebec has no public zone-lookup service, so Quebec anglers pick their zone (remembered per spot).
 
 const json = async (url, signal) => {
   const r = await fetch(url, { signal, headers: { Accept: 'application/json' } });
@@ -27,15 +28,25 @@ export async function searchPlaces(text, signal) {
     name: r.name || r.display_name.split(',')[0],
     detail: r.display_name,
     lat: +r.lat, lon: +r.lon,
+    prov: provOf(r.address),
     osm: r.osm_type && r.osm_id ? r.osm_type[0].toUpperCase() + r.osm_id : null,
     water: r.category === 'natural' || r.category === 'water' || r.category === 'waterway' || /lake|water|river|reservoir|bay/.test(r.type),
   })).sort((a, b) => b.water - a.water);
 }
 
 export async function reversePlace(lat, lon, signal) {
-  const q = new URLSearchParams({ lat, lon, format: 'jsonv2', zoom: '12' });
+  const q = new URLSearchParams({ lat, lon, format: 'jsonv2', zoom: '12', addressdetails: '1' });
   const r = await json(`https://nominatim.openstreetmap.org/reverse?${q}`, signal);
-  return r && r.display_name ? { name: r.name || r.display_name.split(',')[0], detail: r.display_name } : null;
+  return r && r.display_name ? { name: r.name || r.display_name.split(',')[0], detail: r.display_name, prov: provOf(r.address) } : null;
+}
+
+// "CA-QC" → "QC". Null when unknown.
+function provOf(a) {
+  const c = a && (a['ISO3166-2-lvl4'] || a['ISO3166-2-lvl3']);
+  if (c && /^CA-/.test(c)) return c.slice(3);
+  if (a && /qu[eé]bec/i.test(a.state || '')) return 'QC';
+  if (a && /ontario/i.test(a.state || '')) return 'ON';
+  return c ? c : null;
 }
 
 const LIO = 'https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA';
@@ -112,14 +123,16 @@ export function gpsPosition() {
 }
 
 const zoneCache = new Map();
-export async function loadZone(n) {
-  if (!zoneCache.has(n)) {
-    zoneCache.set(n, fetch(`data/ontario/fmz-${n}.json`).then(r => {
+// prov 'ON' → data/ontario/fmz-N.json, 'QC' → data/quebec/zone-<slug>.json
+export async function loadZone(n, prov = 'ON') {
+  const url = prov === 'QC' ? `data/quebec/zone-${n}.json` : `data/ontario/fmz-${n}.json`;
+  if (!zoneCache.has(url)) {
+    zoneCache.set(url, fetch(url).then(r => {
       if (!r.ok) throw new Error(`Zone ${n} data missing`);
       return r.json();
-    }).catch(e => { zoneCache.delete(n); throw e; }));
+    }).catch(e => { zoneCache.delete(url); throw e; }));
   }
-  return zoneCache.get(n);
+  return zoneCache.get(url);
 }
 
 // "44.93, -79.4" or "44.93 -79.4" → {lat, lon}

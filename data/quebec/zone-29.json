@@ -1,0 +1,124 @@
+{
+  "province": "QC",
+  "zone": "29",
+  "name": "Zone 29",
+  "idZone": 33,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=33",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "15 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "6",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From June 1st, 2026 to November 30th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From June 1st, 2026 to November 30th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 32 cm to 47 cm inclusively\nSauger: No length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake à la Croix ( 51°15'53\" N., 70°13'05\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Exil ( 50°25'08\" N., 71°04'42\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Huard ( 50°19'00\" N., 72°07'27\" W. ), the lake as well as its emissary up to the point where it meets rivière Mistassibi.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Goisard ( 50°05'14\" N., 71°29'19\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Brodeuse ( 50°01'40\" N., 71°28'20\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Manouane ( 50°41'49\" N., 70°48'58\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Onistagane ( 50°42'50\" N., 71°19'41\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Péribonka ( 50°09'04\" N., 71°16'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sans nom ( 50°02'44\" N., 71°29'19\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Mistassibi nord-est between the southern limit of the zone 29 ( 50°00'00\" N., 71°56'43\" W. ) and the lac Machisque.",
+      "idEndro": null
+    },
+    {
+      "name": "River Péribonka - That part between lac Péribonka and a straight line connecting the points 51°00'00\" N., 71°19'59\" W. and 50°00'00\" N., 71°20'14\" W.",
+      "idEndro": null
+    }
+  ]
+}

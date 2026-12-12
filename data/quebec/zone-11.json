@@ -1,0 +1,459 @@
+{
+  "province": "QC",
+  "zone": "11",
+  "name": "Zone 11",
+  "idZone": 11,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=11",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "55 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Lake whitefish",
+      "limit": "5"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook aux Bleuets Ouest between its mouth in the Kiamika reservoir delimited by a line perpendicular to the current connecting point 46 ° 39'11 \"N., 75 ° 01'52\" W., and point 46 ° 39'08 \"N., 75 ° 01 '49 \"W., and Lac aux Bleuets (46 ° 39 'N., 75 ° 00' W.) (Municipality of Rivière-Rouge).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Busby between lac Tapani, upstream, and the second bridge crossing the brook marking the boundary of zec Mitchinamecus ( 46°57' N., 75°16' W. (Municipality of Saint-Anne-du-Lac).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Caronna - That part between the southern limit of the Baskatong Reservoir Community Wildlife Area ( 46°37'51'' N., 75°50'14'' W. ) and Lake Caronna ( 46°36'59'' N., 75°49'53'' W. ), including an Unnamed Lake ( 46°37'02'' N., 75°49'44'' W. ) (Municipality of Grand-Remous).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Castelneau between its mouth in the Kiamika reservoir delimited by a line perpendicular to the current connecting point 46 ° 44'36 \"N., 75 ° 00'48\" W., and point 46 ° 44'36 \"N., 75 ° 00 '45 \"W. and a point located upstream of the bridge which crosses just to the west of the ZEC Maison-de-Pierre reception post (46 ° 43'15\" N., 74 ° 58'40 \"W.) (Municipalities of Lac-Douaire and Rivière-Rouge).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook des Journalistes ( 46°42'04'' N., 75°27'27,9'' O. ) between lac Des Journalistes and rivière Du Lièvre (Municipality of Ferme-Neuve).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook des Sources Between the culvert pipe on Highway 117 and a point situated 1.5 km downstream (Municipalité de Mont-Laurier).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Ouellette between a point situated 50 m downstream of the 9th Avenue, in Ferme-Neuve, and a point situated 200 m upstream of that avenue.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Philomène - That part between the southern limit of the Baskatong Reservoir Community Wildlife Area ( 46°37'12'' N., 75°49'05'' W. ) and the bridge ( 46°37'03\" N., 75°48'11\" W. ) of the road linking Au Sable bay to Highway 117.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Sans nom (du lac Chub) (Municipality of Sainte-Anne-du-Lac) bridge fall weir Chub Lake ( 46°57'12\" N., 75°29'37''\" W. ) a distance of 100 m downstream.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Réservoir Baskatong, except the following water bodies below:",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay au Sable - The part between a straight line connecting points 46°39'11.99'' N., 75°44'3.05'' W. and 46°39'15.93'' N, 75°44'1.47'' W. et the mouth of the unnamed creek at the head of the bay ( 46°37'50'' N, 75°42'45.8'' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Gens de Terre - That part between the downstream side of the Lépine Bridge ( 46°55'11,63\" N., 76°07'2,38\" W. ) located on the Gens de terre River and a straight line joining points 46°52'37.23\" N., 75°57'56.41\" W. and 46°52'27.20\" N., 75°58'1.11\" W. including Côte Jaune Creek to the downstream side of the Zec Petawaga Road bridge ( 46°54'43, 47\" N, 75°59'58.67\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Philomène - That part between a straight line connecting the points 46°43'9.12\" N., 75°50'8.90\" W. and 46°43'5.79\" N., 75°50'4.72\" W. located downstream of the narrowest part of the outlet of the bay up to the narrowing of the Philomène Bay delimited by a straight line joining points 46°39'07\" N., 75°50'50\" W. and 46°39'06\" N., 75°50'44\" W. , excluding unnamed lake (Canard) ( 46°40'49\" N., 75°51'19\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Philomène - That part between the narrowing delimited by a straight line joining points 46°39'07\" N., 75°50'50\" W. and 46°39'06\" N., 75°50'44\" W. up to the limits of the community wildlife area in Philomène stream ( 46°37'12'' N., 75°49'05'' W. ) and by the outlet of Caronna stream ( 46°37'51'' N., 75°50'14'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay sans nom (Baie Notawassi) - That part between the mouth of the Notawassi River ( 46°55'35.73'' N., 75°41'16.43'' W. and a straight line south of the bay joining the points 46°54'10.68'' N., 75°40'40.84'' W. and 46°54'11.18'' N., 75°40' 33.03'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Sans nom (Rivière Petawaga) - The bay bounded on the north by the mouth of the unnamed stream connecting the reservoir to Usher Lake ( 46°54'49.69'' N, 75°54'36.07'' W. ) and by the mouth of Demerest Creek ( 46°54'49.11'' N., 75°54'24.36'' W. ), on the east in the Petawaga River to the mouth of the unnamed stream connecting the reservoir to Penny Lake) and on the south by a straight line connecting points 46°51'46, 73'' N, 75°53'52.38'' W, 46°51'37.69'' N, 75°53'56.21'' W and 46°52'5.46''N, 75°52'21.09'' W",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Sans nom - That part between a straight line joining the points ( 46°55'57.99'' N., 75°32'19.96'' W. ) and ( 46°55'58.07'' N.., 75°32'15.85'' W. ) to the bottom of the bay including part of the unnamed watercourse ( 46°55'2.58'' N., 75°32'50, 94'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Bay Windigo - That part between a straight line at its mouth connecting points 46°45'57.65'' N., 75°42'45.78'' W. and 46°46'4.07'' N., 75°42'40.49'' W. and the mouth of Windigo Creek ( 46°45'37.65'' N., 75°42'18.86'' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - Lake Caméra - The portion between the mouth of Bittern Creek to the north ( 46°59'7.2'' N, 75°33'30.5'' W. ) including Guidon Bay to its western limit ( 46°57'1.97'' N., 75°35'25.85'' W. ) and its mouth in the Baskatong Reservoir bounded by a straight line connecting points 46°57'42.58'' N., 75°33'11.96'' W. and 46°57'40, 27'' N., 75°33'11'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area Baskatong reservoir - River Gatineau - The part between the downstream side of the CIP iron bridge overlooking the rapids Ceizur ( 47°04'56.77\" N., 75°45'10.41\" W. ) and a straight line connecting points 47°01'1.38\" N., 75°42'44.31\" W. and 47°01'00\" N., 75°42'32.81\" W. located 1.5 km away downstream of this spawn from the Esturgeon Depot.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Cyprès ( 46°52'15\" N., 75°11'45\" W. , Mont-Saint-Michel Municipality)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Poissons ( 46°36'52\" N., 74°48'48\" W. , Municipalité de L'Ascension)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bertrand - ( 46°37'56\" N., 75°23'45\" W. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Béthune - ( 46°51'18\" N., 75°27'55\" W. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bitobi - ( 46°42'21\" N., 75°57'41\" W. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Borcoman - ( 46°46'08\" N., 75°36'34\" O. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boucher ( 46°53'59\" N., 75°24'51\" W. , Municipality of Sainte-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brochet ( 46°30'01\" N., 74°44'40\" O. , Municipality of L'Ascension)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chaud - ( 46°27'09'' N., 74°46'06'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clair (anciennement lac Vert) ( 46°37'34\" N., 75°42'48\" O. , Municipalité de Mont-Laurier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Bouette ( 46°43'30\" N., 75°34'39\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Montagne (Courtemanche) ( 46°43'10\" N., 75°33'20\" W. )(Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Cornes ( 46°43'30\" N., 75°09'19\" O. , Municipalité de Chute-Saint-Philippe)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Îles ( 46°43'27\" N., 75°34'03\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Journalistes - ( 46°42'56\" N., 75°27'46\" W. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Club ( 46°37'29\" N., 75°32'06\" W. , Municipalité de Mont-Laurier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Flapper ( 46°47'50\" N., 75°38'13\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gervais ( 46°46'23\" N., 75°52'28\" O. ) (Municipalité de Grand-Remous)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Rabot - ( 46°51'50\" N., 75°24'46\" O. , Municipality of Sainte-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Serpent ( 46°57'26\" N., 75°25'10\" W. )(Municipality of Sainte-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hamel - ( 46°54'34\" N., 75°16'11\" W. , Municipalité de Sainte-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hardy - ( 46°35'50\" N., 75°49'02\" W. , Municipalité de Grand-Remous)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Howard - ( 46°35'54\" N., 75°39'50\" W. , Municipalité de Mont-Laurier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lacroix ( 46°43'05\" N., 76°01'11\" W. , Municipality of Montcerf-Lytton)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lafontaine - ( 46°42'19\" N., 75°28'47\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lafrance ( 46°43'02\" N., 76°00'45\" W. , Municipality of Montcerf-Lytton)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake L'Allier - ( 46°54'02\" N., 75°15'37\" W. , Municipalité de Saint-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Léona - ( 46°47'08\" N., 75°30'47\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lynch ( 46°31'04'' N., 74°44'33'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Macaza - ( 46°22'59\" N., 74°44'31\" O. , Municipalité de La Macaza)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Major - ( 46°50'11\" N., 75°30'43\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Marquis ( 46°40' N., 75°14' W. , Municipality of Chute-Saint-Philippe)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Miroir (Municipality of Mont-Tremblant) ( 46°12'40\" N., 74°35'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moore (Municipality of Mont-Tremblant) ( 46°11'42\" N., 74°37'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Noir ( 46°55'04\" N., 75°15'02\" W. , Municipalité de Saint-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ouellette - ( 46°43'10\" N., 75°26'15\" O. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Palais (anciennement lac de la Truite Rouge) ( 46°46'26\" N., 75°37'06\" W. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Papineau - ( 46°46'44\" N., 75°24'55\" O. , Municipality of Mont-Saint-Michel)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pérodeau ( 46°45'42\" N., 75°09'14\" W. , Municipality of Chute-Saint-Philippe)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Béthune - ( 46°50'48\" N., 75°28'06\" O. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Caribou ( 46°17'59\" N., 74°43'09\" W. ) (Municipality of Labelle)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Kiamika - ( 46°38'45\" N., 75°13'46\" W. , Municipality of Chute-Saint-Philippe",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Philomène - ( 46°39'26\" N., 75°51'59\" W. , Municipality of Grand-Remous)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pionnier - ( 46°39'00\" N., 75°28'32\" O. , Municipality of Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake René ( 46°37'41\" N., 75°41'19\" W. , Municipalité de Mont-Laurier)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saguay - ( 46°30'10\" N., 75°08'30\" W. , Municipality of Lac-Saguay)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Paul - ( 46°42'21\" N., 75°20'16\" W. , Municipalité de Lac-Saint-Paul)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Scotchman - ( 46°45'47\" N., 75°36'18\" O. , Municipalité de Ferme-Neuve)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tapani - ( 46°54'34\" N., 75°19'21\" W. , Municipality of Sainte-Anne-du-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tibériade - ( 46°31'31\" N., 74°58'53\" W. , Municipality of Rivière-Rouge)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tremblant - ( 46°14'48\" N., 74°38'06\" W. , Municipalités de Lac-Tremblant-Nord et de Mont-Tremblant)",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Kiamika ( 46°40' N., 75°04' W. , Municipalities Chute-Saint-Philippe, Rivière-Rouge, Lac-Douaire and Lac Saguay )",
+      "idEndro": null
+    },
+    {
+      "name": "River d'Argent between the bridge that crosses at ( 46°58'25\" N., 75°29'23\" W. ) the river northeast of lac Georges (boundary of zec Mitchinamecus) and a point 100 m downstream of the bridge (Municipality of Saint-Anne-du-Lac).",
+      "idEndro": null
+    },
+    {
+      "name": "River des Cornes between the réservoir Kiamika and lac Des Cornes ( 46°42' N., 75°09' W. ), as well as from the mouth of rivière Des Cornes, in the réservoir Kiamika, to a line perpendicular to the current connecting the south shore of Île Luc to the east shore of Kiamika reservoir bay (Municipality of Chute-Saint-Philippe).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Lièvre between the Chaudière rapids ( 46°47'2,4'' N., 75°18'49,7'' W. ) north of Mont-Saint-Michel and the Highway 117 bridge ( 46°32'58,7\" N., 75°30'55\" W. ), in Mont-Laurier.",
+      "idEndro": null
+    },
+    {
+      "name": "River Gatineau between the Mercier dam ( 46°43'04'' N., 75°59'03'' W. ) and the first island located roughly 1.8 km downstream, corresponding to a straight line joining points 46°42'12'' N., 75°58'31'' W. and 46°42'12'' N., 75°58'41'' W. (Municipality of Grand-Remous).",
+      "idEndro": null
+    },
+    {
+      "name": "River Kiamika Between a line perpendicular to the current joining a point on the east shore ( 46°44'36\" N., 75°00'37\" W. ) to a point on the west shore ( 46°44'36\" N., 75°00'39\" W. ) and the mouth of Lake Franchère ZEC Maison-de-Pierre ( 46°44'47\" N., 74°59'49\" W. ). (Municipality of Lac-Douaire)",
+      "idEndro": null
+    },
+    {
+      "name": "River Kiamika between the Highway 117 ( 46°33'25\" N., 75°21'55\" W. ) bridge and the bridge of the path of the Quatre-Fourches ( 46°35' N., 75°18' W. ). (Municipality of Lac-des-Écorces)",
+      "idEndro": null
+    },
+    {
+      "name": "River Petawaga (Baskatong reservoir) - The bay bounded on the north by the mouth of the unnamed stream connecting the reservoir to Usher Lake ( 46°54'49.69'' N, 75°54'36.07'' W. ) and by the mouth of Demerest Creek ( 46°54'49.11'' N., 75°54'24.36'' W. ), on the east in the Petawaga River to the mouth of the unnamed stream connecting the reservoir to Penny Lake) and on the south by a straight line connecting points 46°51'46, 73'' N, 75°53'52.38'' W, 46°51'37.69'' N, 75°53'56.21'' W and 46°52'5.46''N, 75°52'21.09'' W",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Petawaga",
+      "idEndro": null
+    }
+  ]
+}

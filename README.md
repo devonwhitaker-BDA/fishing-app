@@ -17,6 +17,8 @@ A **Where to fish** map shows your lake on satellite imagery with:
 
 For **Ontario** it also shows whether your species is **in season today**, the **catch limits** (sport and conservation licence), **size limits**, and any **lake-specific exceptions or fish sanctuaries** near you, for your Fisheries Management Zone (FMZ).
 
+For **Quebec** it shows the same for your fishing zone (all 29, including the split zones 13, 19, 22 and 23): the fishing periods, daily catch limits, length limits and gear rules for 2026–27, and any water bodies with their own rules that match your lake by name. Quebec has no public zone-lookup service, so the app spots that you're in Quebec and asks you to pick your zone once per spot (with a link to the official zone map).
+
 > Always check the official regulations before you keep a fish. This app is a guide, not legal advice.
 
 ## Species
@@ -46,6 +48,8 @@ Opening `index.html` directly from disk won't work, because browsers block loadi
 | Lake outlines and depth contours | Land Information Ontario, Bathymetry Index and Bathymetry Line layers | Approximate, never for navigation |
 | Map tiles | Esri World Imagery, OpenStreetMap | Map drawn with [Leaflet](https://leafletjs.com) |
 | Seasons and limits | [Ontario Fishing Regulations Summary](https://www.ontario.ca/document/ontario-fishing-regulations-summary), 2026 | Transcribed into `data/ontario/fmz-N.json` |
+| Quebec periods and limits | [Sport fishing in Québec – periods, limits and exceptions](https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements), April 1 2026 – March 31 2027 | Transcribed into `data/quebec/zone-<slug>.json` |
+| Which province you're in | OpenStreetMap Nominatim address | Used when the Ontario zone service finds nothing |
 
 Contains information licensed under the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
 
@@ -55,12 +59,15 @@ Each `data/ontario/fmz-N.json` keeps the official wording **verbatim**: season t
 
 Waterbody exceptions, species exceptions and fish sanctuaries are matched to your lake by name, or by distance when the regulations give coordinates. Matching is a best effort: the box only says rules *may* apply, and links to the official zone page and the Fish ON-Line map for exact boundaries.
 
+Quebec is simpler: every period on the official page has exact dates, so each rule in `data/quebec/zone-<slug>.json` stores the verbatim text plus ISO `from`/`to` dates (`js/quebec.js`). A species not named in a zone falls under that zone's "Other species" rows. Outfitters, ZECs, wildlife reserves and parks can set their own rules; the app says so.
+
 ### Updating for a new year
 
 Regulations change every year (the summary usually comes out in December). To update:
 
 1. Re-transcribe each zone page into the same JSON shape (see any `fmz-N.json`).
 2. Run `npm test`. One test checks that every season string still parses.
+3. Quebec publishes new periods and limits each April 1. Re-transcribe each zone from the official page (the site's zone ids are listed in `js/quebec.js`) and run `npm test`.
 
 ## How the lure picks work
 
@@ -84,10 +91,12 @@ js/app.js           UI and state
 js/engine.js        lure scoring, water estimate, bite forecast (pure functions)
 js/lures.js         species and lure knowledge base
 js/regs.js          season parser, limits, exception matching (pure functions)
+js/quebec.js        Quebec zones, periods and exception matching (pure functions)
 js/services.js      weather, place search, GPS, zone lookup
 js/draw.js          lure illustrations (SVG)
 js/map.js           "Where to fish" map (Leaflet)
 js/spots.js         wind-blown shore and suggested spots (pure functions)
 data/ontario/       2026 Ontario regulations, one file per zone
+data/quebec/        2026–27 Quebec periods and limits, one file per zone
 test/               node:test unit tests
 ```

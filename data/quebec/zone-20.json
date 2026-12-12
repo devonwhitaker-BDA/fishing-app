@@ -1,0 +1,178 @@
+{
+  "province": "QC",
+  "zone": "20",
+  "name": "Zone 20",
+  "idZone": 22,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=22",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "20 in all"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From June 15th, 2026 to September 15th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-09-15",
+      "species": "Striped bass",
+      "limit": "3",
+      "length": "50 cm to 65 cm inclusively",
+      "gear": "Angling only with a single hook, without natural bait, for a maximum of 3 hooks on the line"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Box between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Martin between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Georges ( 49°49'18\" N., 64°20'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park d'Anticosti",
+      "idEndro": null
+    },
+    {
+      "name": "River à la Loutre between the extension of two straight lines following the general direction of the coast for 1 km on both sides of the river and the limit of pool no. 2 located upstream, as well as its tributaries frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River à la Loutre between the limit of pool no. 2 located upstream and its source, as well as its tributaries frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River à la Patate between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River à l'Huile between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Cailloux between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Plats between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Saumons between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Bec-Scie between an extension of two straight lines following the general direction of the coast for 1 km on both sides of the river and lac Faure, except lac Elsie (Sans-Bout) ( 49°45'33\" N., 64°00'50\" W. ) also the tributaries of these sectors frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Bell between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Chicotte between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Dauphiné between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River de la Chaloupe between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Pavillon between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Renard between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, as well as the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ferrée between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Galiote between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Jupiter between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Maccan between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River McDonald between an extension of two straight lines following the general direction of the coast for 1 km on both sides of the river and the downstream side of the bridge ( 49°45'27\" N., 63°03'46\" W. ) of the Trans-Anticosti highway, as well as its tributaries frequented by salmon, as well as the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River McDonald between the downstream side of the bridge ( 49°45'27\" N., 63°03'46\" W. ) of the Trans-Anticosti highway and its source, as well as the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Petite rivière de la Chaloupe between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Petite rivière de la Loutre between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, as well as the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marie between an extension of two straight lines following the general direction of the coast for 1 km on both sides of this river and its source, with the exception of Grand lac Sainte-Marie Lake ( 49°44'54\" N., 63°52'59\" W. ) , and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    },
+    {
+      "name": "River Vauréal between an extension of two épousant la direction générale du littoral sur 1 km de part et d'autre de la rivière et la chute Vauréal ainsi que les tributaires de ce secteur fréquenté par le saumon lines following the general direction of the coast for 1 km on both sides of the river and Vauréal falls and also the tributaries of this sector frequented by salmon.",
+      "idEndro": null
+    }
+  ]
+}

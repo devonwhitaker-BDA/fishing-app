@@ -1,0 +1,228 @@
+{
+  "province": "QC",
+  "zone": "5",
+  "name": "Zone 5",
+  "idZone": 5,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=5",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 22nd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-22",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Fishing with dip nets and / or plaice fishing only."
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to May 14th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-05-14",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing, spear fishing while swimming, landing net fishing and plaice fishing"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "60 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing and spear fishing while swimming"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Castle tributaries of lac Memphrémagog.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Perkins tributaries of lac Memphrémagog.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brome ( 45°14'55\" N., 72°30'53\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bromont ( 45°15'57\" N., 72°40'18\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Davignon ( 45°12'17\" N., 72°43'05\" O. )(voir aussi rivière Yamaska)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gale ( 45°16'12\" N., 72°41'43\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gilbert ( 45°13'10\" N., 72°17'23\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Libby ( 45°16'35\" N., 72°22'05\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Long Pond ( 45°14'45\" N., 72°19'40\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Malaga ( 45°14'51\" N., 72°15'39\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nick ( 45°12'41\" N., 72°19'33\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Selby ( 45°05'42\" N., 72°48'06\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Trousers ( 45°14'55\" N., 72°20'33\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Waterloo ( 45°20'03\" N., 72°31'10\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Webster ( 45°15'38\" N., 72°15'42\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Pond Bull ( 45°14'11\" N., 72°41'47\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Pond Peasley ( 45°13'47\" N., 72°16'36\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Missisquoi and its tributaries ( 45°02'30'' N., 72°30'08'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Yamaska a) That part of the river and its tributaries in zone 5, including Davignon lake, with the exception of the area between Brome Lake and the first downstream dam and the Farnham area between the bridge dam and the Highway 235 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Yamaska b) between lac Brome ( 45°14'55\" N., 72°30'53\" W. ) and the first dam downstream.",
+      "idEndro": null
+    }
+  ]
+}

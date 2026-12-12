@@ -76,6 +76,9 @@ input,select{min-height:44px;border-radius:10px;border:1px solid var(--line);bac
 :root[data-theme=dark] .lim b{color:#7fd1c0}
 @media(prefers-color-scheme:dark){.lim b{color:#7fd1c0}}
 .lim span{font-size:14px;color:var(--mut)}
+.lim.wide b{font-size:30px;line-height:1.05}
+.rule.later{opacity:.72}
+.rule.now{border-color:var(--lake);border-width:2px}
 .size{font-size:15px;margin:6px 0 0}
 .exc{background:var(--warn);color:var(--warnInk);border-radius:14px;padding:16px 18px;margin-top:16px}
 .exc h4{margin:0 0 6px;font:700 22px/1.1 "Barlow Condensed",sans-serif}

@@ -1,0 +1,356 @@
+{
+  "province": "QC",
+  "zone": "26",
+  "name": "Zone 26",
+  "idZone": 30,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=30",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 32 cm to 47 cm inclusively\nSauger: No length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From July 1st, 2026 to September 15th, 2026",
+      "from": "2026-07-01",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake à Beauce ( 47°19'46\" N., 72°45'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Sables ( 46°52'56\" N., 72°21'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Barnard ( 46°39'16\" N., 73°04'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brochet (La Bostonnais) ( 47°30'49\" N., 72°42'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Carrion (lac Brûlé) ( 47°27'05\" N., 72°58'34\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Châteauvert ( 47°39'24\" N., 73°55'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clair (La Tuque) ( 47°15'34\" N., 72°46'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Croche (Chavigny township) ( 46°56'26\" N., 72°24'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Croche (Sainte-Thècle) ( 46°49'55\" N., 72°30'00\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cuisy ( 47°16'57\" N., 72°42'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cutaway ( 47°26'16\" N., 72°52'14\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Chicots (Sainte-Thècle) ( 46°48'06\" N., 72°31'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Îles (Grandes-Piles) ( 46°45'23\" N., 72°43'22\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Pins Rouges ( 46°36'17\" N., 73°07'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Souris ( 46°35'00\" N., 72°59'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Trois Caribous (Larue township, Laure) ( 47°35'46\" N., 72°09'01\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Missionnaire ( 46°55'00\" N., 72°33'37\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Pendu ( 47°25'21\" N., 72°45'06\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Édouard ( 47°36'44\" N., 72°21'43\" O. ) excluding La Grande Baie ( 47°30'56\" N., 72°23'16\" W. ) corresponding to that part to the south of a straight line joining the points 47°32'18\" N., 72°22'55\" W. on the west bank and 47°32'17'' N., 72°22'54'' W. on the east bank.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Édouard ( 47°36'44\" N., 72°21'43\" O. ) sector La Grande Baie ( 47°30'56\" N., 72°23'16\" W. ) corresponding to that part to the south of a straight line joining the points 47°32'18\" N., 72°22'55\" W. on the west bank and 47°32'17\" N., 72°22'54\" W. on the east bank.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake en Croix ( 46°38'48\" N., 73°02'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Flamand ( 47°32'37\" N., 73°25'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Fontaine ( 46°49'08'' N., 72°39'34'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Germain ( 47°26'54\" N., 72°54'05\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Long ( 46°32'28\" N., 72°57'01\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Tuque ( 47°27'38\" N., 72°56'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lagon ( 47°27'46\" N., 72°55'06\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lamarre (Shawinigan) ( 46°41'13\" N., 72°47'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Larose (Belleau township) ( 46°36'16\" N., 73°04'00\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Méduse ( 46°47'19\" N., 72°44'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mékinac ( 47°03'43\" N., 72°40'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Alexis ( 46°28'07\" N., 73°08'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Laurent (Chavigny township) ( 46°57'00\" N., 72°23'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Touladi ( 47°45'06\" N., 73°01'58\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Touridi ( 47°41'04\" N., 73°59'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Traverse (Sainte-Thècle) ( 46°51'53\" N., 72°32'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Triangle ( 47°26'25\" N., 72°56'28\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vlimeux (Saint-Roch-de-Mékinac) ( 46°50'41\" N., 72°41'43\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Brochets between its mouth ( 47°07'43'' N., 72°36'56'' W. ) and lake Chat ( 47°09'20'' N., 72°37'48'' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Bostonnais between its mouth and the Highway 155 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Milieu between the power line ( 47°06'33'' N., 72°37'16'' W. ) and the lac Charlie outlet ( 47°11'44'' N., 72°34'20'' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Sacacomie between its mouth in lac Saint-Alexis and the old dam of the Charbonneau sawmill located 1.75 km awa.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Maurice - The river including the Blanc reservoir and the Flamand river",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve du Saint-Maurice",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve Mastigouche",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Borgia",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Chapeau-de-Paille",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de la Bessonne",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Frémont",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Gros-Brochet",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Jeannotte",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Kiskissink",
+      "idEndro": null
+    },
+    {
+      "name": "Zec La Croche",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Menokeosawin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Tawachiche",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Wessonneau",
+      "idEndro": null
+    }
+  ]
+}

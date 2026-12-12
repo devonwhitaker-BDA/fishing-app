@@ -118,7 +118,7 @@ const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 // The core name of a waterbody: "Lake Simcoe" / "Simcoe Lake" → "simcoe"
 export function coreName(s) {
   const n = norm(s).split(' - ')[0];
-  return n.replace(/\b(lake|lac|river|creek|bay|pond|reservoir|the|of)\b/g, ' ').replace(/\s+/g, ' ').trim();
+  return n.replace(/\b(lake|lac|river|riviere|fleuve|creek|bay|pond|reservoir|the|of|des|du|de|la|le|aux|au)\b/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 // Find exceptions and sanctuaries in a zone that may apply to a place.

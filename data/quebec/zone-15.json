@@ -1,0 +1,230 @@
+{
+  "province": "QC",
+  "zone": "15",
+  "name": "Zone 15",
+  "idZone": 16,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=16",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 22nd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-22",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Fishing with dip nets and / or plaice fishing only."
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to May 14th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-05-14",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing, spear fishing while swimming, landing net fishing and plaice fishing"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing and spear fishing while swimming"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 32 cm to 47 cm inclusively\nSauger: No length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From July 1st, 2026 to September 15th, 2026",
+      "from": "2026-07-01",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "55 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Castelneau between the bridge of the check-in station of zec Maison-de-Pierre ( 46°43'15\" N., 74°58'39\" W. ) to the emissary of lac de la Dame ( 46°43'18\" N., 74°57'39\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hénault ( 46°25'30\" N., 73°25'34\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kempt ( 47°26'25\" N., 74°15'14\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Morialice ( 47°14'03'' N., 74°16'57'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Quesnel ( 46°23'11\" N., 73°30'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sainte-Rose ( 46°27'04\" N., 73°27'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Louis ( 46°33'29\" N., 73°48'03\" W. , Saint-Zénon)",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Mont-Tremblant",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Taureau ( 46°46' N., 73°50' O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River du Diable between the mouth of rivière Le Boulé ( 46°11'06\" N., 74°31'09\" W. ) and ruisseau Avalanche situated at point ( 46°11'35\" N., 74°34'11\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Manouane That part between the Kempt dam ( 47°32'13\" N., 74°11'06\" W. ) and Lake Manouane ( 47°32'32'' N., 74°10'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Némiscachingue between the boundary of Zone 14 and lac Némiscachingue.",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve Rouge-Matawin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Boullé",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Collin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de la Maison-de-Pierre",
+      "idEndro": null
+    },
+    {
+      "name": "Zec des Nymphes",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Lavigne",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Lesueur",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Mazana",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Mitchinamecus",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Normandie",
+      "idEndro": null
+    }
+  ]
+}

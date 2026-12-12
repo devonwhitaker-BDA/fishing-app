@@ -1,0 +1,217 @@
+{
+  "province": "QC",
+  "zone": "19sa",
+  "name": "Zone 19 south - part A",
+  "idZone": 2652,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=2652",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-15",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 1st, 2026 to September 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "20 in all with at most 5 arctic char"
+    },
+    {
+      "period": "From April 1st, 2026 to September 15th, 2026",
+      "from": "2026-04-01",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "6",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From April 16th, 2026 to September 15th, 2026",
+      "from": "2026-04-16",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to March 31st, 2027",
+      "from": "2026-06-01",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to September 15th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-09-15",
+      "species": "Striped bass",
+      "limit": "3",
+      "length": "50 cm to 65 cm inclusively",
+      "gear": "Angling only with a single hook, without natural bait, for a maximum of 3 hooks on the line"
+    },
+    {
+      "period": "From December 1st, 2026 to March 31st, 2027",
+      "from": "2026-12-01",
+      "to": "2027-03-31",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "20 in all with at most 5 arctic char"
+    },
+    {
+      "period": "From December 1st, 2026 to March 31st, 2027",
+      "from": "2026-12-01",
+      "to": "2027-03-31",
+      "species": "Landlocked salmon",
+      "limit": "6",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook du Bois-Joli (Ferland park stream), between its mouth and extending to the rue des Chanterelles culvert.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook sans nom between the outlet of lac Daviault ( 52°47'09\" N., 67°06'13\" W. ) and the mouth of the tributary of an unnamed lake ( 52°46'19\" N., 67°05'55\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir aux Outardes - 4 ( 50°08'04\" N., 69°07'09\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Manic - 3 ( 50°07'50\" N., 68°38'34\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River à l'Eau Dorée (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and a point 1 km upstream ( 50°44'37\" N., 66°14'08\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Rochers a) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the bridges linking Port-Cartier-Ouest to Port-Cartier and the municipal holding dam.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Rochers b) (as well as the tributaries of this sector frequented by salmon) between the municipal holding dam and the downstream side of the 8-mile bridge ( 50°05'13\" N., 66°59'45\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Rochers c) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the 8-mile bridge ( 50°05'13\" N., 66°59'45\" W. ) and the southern tip of the island located south of lac Walker ( 50°07'54\" N., 67°07'59\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Rochers d) (as well as the tributaries of this sector frequented by salmon) between the downstream side of the 8-mile bridge and the southern tip of the island located south of lac Walker ( 50°07'54\" N., 67°07'59\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Caopacho (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and a point 2 km upstream ( 51°18'36\" N., 66°16'00\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Joseph (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and a point 1 km upstream ( 50°58'11\" N., 66°20'15\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Katchipitonkas (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Wacouno and a point 2 km upstream ( 51°01'14\" N,, 65°52'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River MacDonald a) (as well as the tributaries of this sector frequented by salmon) between its confluence with rivière aux Rochers ( 50°07'54\" N., 67°07'59\" W. ) and its confluence with lac Quatre Lieues ( 50°07'34\" N., 67°08'42\" W. ), , as well as lac Quatre Lieues.",
+      "idEndro": null
+    },
+    {
+      "name": "River MacDonald b) (as well as the tributaries of this sector frequented by salmon) between its confluence with lac Quatre Lieues ( 50°10'18\" N., 67°16'02\" W. ) and the footbridge downstream from MacDonald falls.",
+      "idEndro": null
+    },
+    {
+      "name": "River MacDonald c) (as well as the tributaries of this sector frequented by salmon) between the footbridge downstream from MacDonald falls and the falls ( 50°10'20\" N., 67°16'25\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River MacDonald d) (as well as the tributaries of this sector frequented by salmon) between MacDonald ( 50°10'20\" N., 67°16'25\" W. ) falls and lac Vallillee ( 50°30'10\" N., 67°24'15\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie e) (Club Adam) (and the tributaries in this area frequented by salmon) between the downstream side of the railway bridge connecting Sept-Iles to Schefferville located at point 50°18'28\" N., 66°12'10\" W. and the point 50°18'35\" N., 66°12'13\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie f) (as well as the tributaries of this sector frequented by salmon) between the point 50°18'35\" N., 66°12'13\" W. and the upper limit of the Haute Moisie at point 51°19'32\" N., 66° 18'33\" W. on the west bank and point 51°19'36\" N., 66°18'28\" W. on the east shore.",
+      "idEndro": null
+    },
+    {
+      "name": "River Moisie g) (as well as the tributaries of this sector frequented by salmon) between the upstream limit of the Haute Moisie outfitting operation (at point 51°19'32\" N., 66° 18'33\" W. on the west bank and point 51°19'36\" N., 66°18'28\" W. on the east shore) and the 52nd parallel falls from point 52°00'03\" N., 66°42'39\" W. on the western bank to point 52°00'05\" N., 66°42'34\" W. on the eastern bank, on the main branch.",
+      "idEndro": null
+    },
+    {
+      "name": "River Nipissis (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and the falls located at point 50°54'06\" N., 65°57'20\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouapetec (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and lac Ouapetec.",
+      "idEndro": null
+    },
+    {
+      "name": "River Petite rivière à la Truite (as well as the tributaries of this sector frequented by salmon) between its confluence with the Moisie River and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ronald (as well as the tributaries of this sector frequented by salmon) between its confluence with the MacDonald River ( 50°10'21 \"N., 67°15'42\" W. ) and the end of the salmon run in that river ( 50°10'20\" N., 67°16'25\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Taoti (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Moisie and a point 10 km upstream ( 51°45'00\" N., 66°20'00\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Wacouno (as well as the tributaries of this sector frequented by salmon) between its confluence with the rivière Nipissis and Keshkouhn falls ( 51°01'24\" N., 65°51'11\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve Port-Cartier-Sept-Îles",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Matimek",
+      "idEndro": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "province": "QC",
+  "zone": "24",
+  "name": "Zone 24",
+  "idZone": 28,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=28",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Corégones, esturgeon jaune, meuniers, lotte, laquaiche argentée et laquaiche aux yeux d'or",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Arctic char",
+      "limit": "5",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Atlantic salmon",
+      "limit": "1 small fish caught and retained",
+      "length": "small (at least 30 cm and less than 63 cm) and large (63 cm or more)",
+      "gear": "Angling only",
+      "note": "Elsewhere than in salmon rivers.\n\nSalmon fishing licence mandatory."
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Brook trout",
+      "limit": "15 or 8 kg + 1 brook trout, whichever is reached first",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm with at most 1 measuring 60 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Landlocked salmon",
+      "limit": "4",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Pike",
+      "limit": "10 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Other species",
+      "limit": "no limit",
+      "length": "less than 90 cm",
+      "gear": "Angling only"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "River de Pas That part in zone 24 between points 55°49'13\" N., 65°03'13\" W. and 55°28'30\" N., 65°07'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River George That part in zone 24 between a straight line joining points 56°32'07\" N., 64°43'58\" W. and 56°30'57\" N., 64°45'41\" W. and a straight line joining points 56°02'08\" N., 64°44'28\" W. and 56°01'52\" N., 64°44'54\" W.",
+      "idEndro": null
+    }
+  ]
+}

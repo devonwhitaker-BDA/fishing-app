@@ -1,0 +1,177 @@
+{
+  "province": "QC",
+  "zone": "22s",
+  "name": "Zone 22 south",
+  "idZone": 25,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=25",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Brook trout",
+      "limit": "15 or 2.5 kg + 1 brook trout, whichever is reached first",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Pike",
+      "limit": "8 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively with at most 1 measuring 53 cm or more\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Yellow perch",
+      "limit": "50",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "Fishing prohibited"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Bordeleau - That part between lake Bordeleau ( 50°06'25\" N., 73°57'34\" W. ) and lake Waconichi ( 50°03'07\" N., 74°04'03\" W. ) (Cantons Bignell and Richardson)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boisrobert ( 51°34'35\" N., 77°09'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Colomb ( 51°02'17\" N., 77°40'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dana ( 50°53'03\" N., 77°20'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Desorsons ( 50°48'33\" N., 77°39'49\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Evans ( 50°54'13\" N., 76°57'53\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hamel ( 50°02'48\" N., 78°48'05\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Katutupisisikanuch (Allard) ( 50°42'49\" N., 77°39'42\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Leduc ( 50°03'19\" N., 78°48'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Matis ( 50°01'01\" N., 78°47'28\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mirabelli ( 51°52'33\" N., 77°22'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nicole ( 51°35' N., 76°32' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake on Category I and II lands of Mistissini (each lake)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ouescapis ( 50°14'51\" N., 76°59'52\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Quénonisca ( 50°35'37\" N., 76°32'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rodayer ( 50°51'24\" N., 77°41'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Pé ( 50°07'01\" N., 78°48'52\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Salamandre ( 50°37'10\" N., 76°38'38\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Soscumica ( 50°16'21\" N., 77°27'33\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Storm ( 50°49'01\" N., 76°22'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tiwaskuhikan ( 51°30'08\" N., 77°18'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Triaud ( 50°04'00\" N., 78°48'27\" W. ) Canton Jérémie",
+      "idEndro": null
+    },
+    {
+      "name": "Lake unnamed ( 51°43' N., 75°59' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Broadback - That part between the western boundary of the Assinica wildlife sanctuary ( 50°43'01\" N., 76°00'00\" W. ), a straight line joining points 50°42'56,1\" N., 76°23'30,1\" W. and 50°42'49\" N., 76°23'13,8\" W. located north of Lac Quénonisca; and its mouth in Baie du Corbeau, Lac Evans, on a straight line joining points 50°48'25\" N., 76°44'31,33\" W. and 50°42'27\" N., 76°44'07,29\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Chabinoche - That part between a straight line joining points 50°38'56,8\" N., 77°08'08,4\" W. and 50°39'16,2\" N., 77°08'10,3\" W. located upstream of its mouth in Lac Ouagama, and its mouth in Lac Evans, on a straight line joining points 50°42'14\" N., 77°08'31,7\" W. and 50°42'25\" N., 71°08'31,7\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Chabinoche (Eastern part) - That part between a straight line passing through the point 50°34'41,1\" N., 77°03'56,3\" W. located 300 metres upstream of the bridge and a straight line joining points 50°36'44,6\" N., 77°07'59,8\" W. and 50°36'52\" N., 77°07'27,4\" W. located downstream of its mouth in Lac Ouagama.",
+      "idEndro": null
+    },
+    {
+      "name": "River Salamandre - That part between a straight line joining points 50°46'45,93\" N., 76°34'46,34\" W. and 50°46'43,93\" N., 76°34'46,28\" W. and its confluence with Broadback river.",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve Assinica",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve des Lacs-Albanel-Mistassini-et-Waconichi",
+      "idEndro": null
+    }
+  ]
+}

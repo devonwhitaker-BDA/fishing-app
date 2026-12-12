@@ -1,0 +1,98 @@
+{
+  "province": "QC",
+  "zone": "23s",
+  "name": "Zone 23 south",
+  "idZone": 27,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=27",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Brook trout",
+      "limit": "15 or 5 kg + 1 brook trout, whichever is reached first"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm with at most 1 measuring 60 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Landlocked salmon",
+      "limit": "2",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From September 8th, 2026 to September 30th, 2026",
+      "from": "2026-09-08",
+      "to": "2026-09-30",
+      "species": "Lake trout and splake trout",
+      "limit": "0 retained",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "Fishing prohibited"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake Germaine ( 52°58' N., 67°40' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Hasté ( 53°07' N., 68°27' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kerbodot ( 53°27' N., 67°42' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Justone ( 52°53' N., 68°27' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lapointe ( 53°27' N., 68°35' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Le Prévost ( 52°58' N., 67°17' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Opiscotéo ( 53°10' N., 68°10' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Raimbault ( 53°13' N., 68°21' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ternay ( 53°25'30\" N., 69°05'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vignal ( 53°18' N., 68°23' W. )",
+      "idEndro": null
+    }
+  ]
+}

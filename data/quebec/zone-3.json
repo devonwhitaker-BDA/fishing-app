@@ -1,0 +1,184 @@
+{
+  "province": "QC",
+  "zone": "3",
+  "name": "Zone 3",
+  "idZone": 3,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=3",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Rainbow smelt",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "60 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "no limit"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Lake aux Canards ( 46°50'01\" N., 70°48'53\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Beaumont ( 46°46'42\" N., 70°59'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bringé ( 47°06'35\" N., 70°10'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Collin ( 46°43'00\" N., 70°17'32\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Abénaquis ( 46°09'49\" N., 70°21'41\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Frontière ( 46°42'24\" N., 70°00'04\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Charles ( 46°46'47\" N., 70°57'49\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Trois-Saumons ( 47°07'36\" N., 70°11'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Etchemin upstream of the bridge at St. Clair ( 46°35'45'' N, 70°52'10'' W. ) and its tributaries..",
+      "idEndro": null
+    },
+    {
+      "name": "River Grande Rivière between the northeast boundary of Ashford township and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouelle between the northeast boundary of Ashford township and the downstream side of the Rang 9 bridge (Rang Saint-Joseph) in the municipality of Tourville.",
+      "idEndro": null
+    },
+    {
+      "name": "River Rat Musqué between its confluence with the Grande Rivière and its source.",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Jaro",
+      "idEndro": null
+    }
+  ]
+}

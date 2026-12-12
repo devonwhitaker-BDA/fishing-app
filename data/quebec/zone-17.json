@@ -1,0 +1,254 @@
+{
+  "province": "QC",
+  "zone": "17",
+  "name": "Zone 17",
+  "idZone": 18,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=18",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Pike",
+      "limit": "8 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively with at most 1 measuring 53 cm or more\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Yellow perch",
+      "limit": "50",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 24th, 2026 to September 7th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-07",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "15 in all or 4 kg + 1 char, whichever is reached first",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 24th, 2026 to September 7th, 2026",
+      "from": "2026-04-24",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "55 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From May 22nd, 2026 to September 7th, 2026",
+      "from": "2026-05-22",
+      "to": "2026-09-07",
+      "species": "Whitefish",
+      "limit": "no limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Pike",
+      "limit": "8 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Walleye and sauger",
+      "limit": "8 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively with at most 1 measuring 53 cm or more\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Yellow perch",
+      "limit": "50",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 1st, 2026 to April 23rd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-23",
+      "species": "Other species",
+      "limit": "no limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 22nd, 2026 to March 31st, 2027",
+      "from": "2026-05-22",
+      "to": "2027-03-31",
+      "species": "Other species",
+      "limit": "no limit",
+      "gear": "Angling only"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Germain between a point on lac Édith ( 49°26'21\" N., 75°29'28\" W. ) and its mouth in lac Germain ( 49°26'52\" N., 75°29'00\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Antoinette ( 49°56'00\" N., 74°25'37\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake au Goéland the portion situated within a 200 m radius upstream of its outlet'S mouth, the Rivère Waswanipi, bounded by the coordinates 49°50'19\" N., 76°54'53\" W. and 49°50'29\" N., 76°54'38\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Dorés ( 49°51'09\" N., 74°21'05\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bourbeau - ( 49°57'37\" N., 74°17'33\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Caché ( 49°50'15\" N., 74°24'15\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chevrier (Lake Obatogamau) between a point situated at 49°38'50\" N., 74°26'18\" W. and the mouth of ruisseau Audet ( 49°38'44\" N., 74°24'01\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Armitage River, that part between its mouth in Girard Bay and a point situated 5 km upstream ( 49°49'40'' N., 74°05'10'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Club Bay ( 49°53'22\" N., 74°01'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Énard River, that part between its mouth in Inlet Bay and a point located 7 km upstream ( 49°42'30'' N., 74°20'49'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - except the following waters: Club Bay ( 49°53'22\" N., 74°01'50\" W. ); Girard Bay, that part included within a 500 m radius downstream from the mouth of Armitage River ( 49°52'05'' N., 74°03'20'' W. ); Nepton Bay, that part included within a 500 m radius downstream from the mouth of Little Nepton River ( 49°55'26'' N., 74°01'48.2'' W. ) and that part included within a 500 m radius from the mouth of Nepton River ( 49°55'09'' N., 74°00'57'' W. ); Énard River, the part between its mouth in Inlet Bay and a point 7 km upstream ( 49°42'30 \"N., 74°20'49\" W. ); Armitage River, that part between its mouth in Girard Bay and a point situated 5 km upstream ( 49°49'40'' N., 74°05'10'' W. ); Nepton Little river, that part between its mouth in Nepton Bay and a point situated 1 km upstream ( 49°55'40'' N., 74°01'50'' W. ); Nepton River, that part between its mouth in Nepton Bay and a point situated 2 km upstream ( 49°55'30'' N., 74°00'30'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Girard Bay, that part included within a 500 m radius downstream from the mouth of Armitage River ( 49°52'05'' N., 74°03'20'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Nepton Bay, that part included within a 500 m radius downstream from the mouth of Little Nepton River ( 49°55'26'' N., 74°01'48.2'' W. ) and that part included within a 500 m radius from the mouth of Nepton River ( 49°55'09'' N., 74°00'57'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Nepton Little river, that part between its mouth in Nepton Bay and a point situated 1 km upstream ( 49°55'40'' N., 74°01'34,6'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chibougamau - Nepton River, that part between its mouth in Nepton Bay and a point situated 2 km upstream ( 49°55'30'' N., 74°00'30'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Doda the part comprised within a radius of 500 m of the mouth of rivière Saint-Cyr ( 49°19'03\" N., 75°19'13\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Father - ( 49°18'41\" N., 75°28'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lymburner ( 49°57'24\" N., 74°03'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Matagami ( 49°52'00\" N., 77°26'47\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pusticamica the portion situated within a 300 m radius downstream of the mouth of the rivière O'Sullivan ( 49°20'41\" N., 76°20'33\" W. and 49°20'44\" N., 76°20'33\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Waswanipi the portion situated within a 300 m radius downstream of the mouth of the rivière O'Sullivan ( 49°27'59\" N., 76°28'05\" W. and 49°27'55\" N., 76°28'06\" W. ) (Ailly, Bosse and Nelligan townships).",
+      "idEndro": null
+    },
+    {
+      "name": "River Chibougamau between Du Rapide bridge between the islands (48211 road, km 14) ( 49°54'04\" N., 74°44'23\" W. ) and a line situated 1.5 km downstream, towards lac Opémisca,conneting points 49°53'34\" N., 74°45'22\" W. et 49°53'31\" N., 74°45'08\" W. .",
+      "idEndro": null
+    },
+    {
+      "name": "River de l'Aigle between its mouth in lac Doda and a line situated 7 km upstream connecting points 49°23'37\" N., 75°07'44\" W. et 49°23'27\" N., 75°07'27\"W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Opawica between its mouth in lac Doda to and a point situated 5 km upstream ( 49°28'30\" N., 75°05'39\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Opawica between the bridge on kilometre 37,5 of road R-1009 (Barrette-sud) and a point situated 1 km downstream towards lac Des Vents ( 49°29'45\" N., 74°46'00\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Opémisca between its mouth in lac Opémisca ( 49°57'20\" N., 74°54'40\" W. ) and a point situated 8 km upstream, corresponding to latitude 50° North.",
+      "idEndro": null
+    },
+    {
+      "name": "River O'Sullivan between its mouth into lac Pusticamica bounded by the coordinates 49°20'41\" N., 76°20'32\" W. and 49°20'44\" N., 76°20'33\" W. and a point 3.2 km upstream ( 49°19'41\" N., 76°18'51\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River O'Sullivan between its mouth into lac Waswanipi bounded by the coordinates 49°27'59\" N., 76°28'05\" W. and 49°27'55\" N., 76°28'06\" W. and a point 300 m upstream ( 49°27'50\" N., 76°27'58\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Cyr between the km 16 bridge of chemin R1053 (Barette south) ( 49°17'15\" N., 75°18'42\" W. ) and its mouth in lac Doda.",
+      "idEndro": null
+    },
+    {
+      "name": "River Waswanipi between its mouth into lac au Goéland bounded by the coordinates 49°50'19\" N., 76°54'53\" W. and 49°50'29\" N., 76°54'38\" W. and a point 3 km downstream towards lac Olga ( 49°50'41\" N., 76°56'44\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Waswanipi between its mouth into lac Olga bounded by the coordinates 49°51'26\" N., 77°10'24\" W. and 49°51'13\" N., 77°11'01\" W. and a point 100 m downstream its mouth in lac Matagami and bounded by the coordinates 49°54'24\" N., 77°15'47\" W. and 49°54'26\" N., 77°14'47\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Waswanipi between the limit of the Waswanipi Category II lands and a point 100 m downstream of its mouth into lac Au Goéland ( 49°43' N., 76°44' W. , Vignal and Ailly townships). Canton Vignal et Ailly",
+      "idEndro": null
+    }
+  ]
+}

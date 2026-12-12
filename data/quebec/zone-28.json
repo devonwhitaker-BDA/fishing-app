@@ -1,0 +1,933 @@
+{
+  "province": "QC",
+  "zone": "28",
+  "name": "Zone 28",
+  "idZone": 32,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=32",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Shad",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "15 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "45 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "2",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Burbot",
+      "limit": "no limit"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From June 1st, 2026 to November 30th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From June 1st, 2026 to November 30th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 32 cm to 47 cm inclusively\nSauger: No length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to October 31st, 2026",
+      "from": "2026-06-15",
+      "to": "2026-10-31",
+      "species": "Sturgeon",
+      "limit": "1 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Benouche between the point where it meets rivière Éternité and lac à l'Écluse.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Patrice-Fortin a) That part between a point situated 60 m downstream of the Highway 170 bridge and a point situated 20 upstream of this bridge ( 48°11'49\" N., 70°14'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Patrice-Fortin b) That part between a point located 20 m upstream of the Route 170 bridge and the downstream side of the Rue des Coteaux bridge ( 48°11'27'' N., 70°15'8.78'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - Lake à Jim ( 49°00'55\" N., 72°44'18\" W. ) (Girard and Ramezay townships)",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - Lake Saint-Jean the waters encircled by Highways 169, 170 and 373 except for the stretch of the rivière Mistassini between the Highway 169 bridge and a straight line perpendicular to the current connecting the point [48°52'55,5'' N., 72°13'24'' W. and the point 48°53'9,4'' N., 72°13'29,7'' W. passing through the downstream tip of the largest of the two islands immediately downstream of this bridge (Lepage island)and portions of the Grande Décharge and Petite Décharge rivers between the bridges on Route 169 and the Isle-Maligne dam and the retention structures of Lac Saint-Jean.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Ashuapmushuan, a) That part between the Highway 169 bridge and a straight line perpendicular to the current passing through the point 48°53'1.57\"N, 72°54'10.51\"W, located 200 meters downstream from the Descente des Draveurs",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Ashuapmushuan, b) That part between a straight line perpendicular to the current passing through the point 48°53'1.57\" N., 72°54'10.51\" W. , located 200 meters downstream of the Descente des Draveurs and a straight line perpendicular to the current passing through the point 48°54'35.24'' N., 72°56'59.71'' W. , located at the foot of the Rapides de l'Épinette Blanche.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Ashuapmushuan, c) That part between a straight line perpendicular to the current passing through the point 48°54' 35.24'' N., 72°56'59.71'' W. , located at the foot of the Rapides de l'Épinette Blanche and the foot of the Chaudière Falls, located near Lake Liset.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River aux Rats - from its mouth to the Rang Saint-Luc bridge (Pelletier township).",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River aux Saumons a) between its mouth and the upstream side of Highway 167 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River aux Saumons b) between the upstream side of Highway 167 bridge and a perpendicular straight line on the upstream side of the fish ladder of Chute 50.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River aux Saumons c) between a straight line perpendicular to the upstream side of the 50 falls fish ladder and the falls situated 400 m upstream of the mouth of ruisseau Pied des Chutes.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River du Cran, from its mouth to the foot of the falls 6.5 km away.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River La Belle Rivière, between the Highway 170 bridge and the foot of the dam (Dynamo) located downstream from the Savard Road Bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Métabetchouane, a) between Highway 169 and the high-voltage power line situated at the first rapids in Rang 1 (Métabetchouan township).",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Métabetchouane, b) between the high-voltage power line situated at the first rapids in Rang 1 (Métabetchouan township) and the hydroelectric dam.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Micosas, between its mouth and the falls situated 1 km upstream of the mouth of the rivière Aux Dorés.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Mistassini - between a straight line perpendicular to the current connecting the point 48°52'55,5'' N., 72°13'24'' W. and the point 48°53'9,4'' N., 72°13'29,7'' W passing through the downstream tip of the largest of the two islands immediately downstream of the Highway 169 bridge (Lepage island) and the 11th falls.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Ouasiemsca, between its mouth and the falls situated 25 km upstream of the outlet of the lac Rond effluent.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Ouiatchouan - That part between the road 169 bridge and the downstream edge of the first rapids.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Pémonca, from its mouth to the foot of the falls 8 km away.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Péribonka - from the Highway 169 bridge to Chute-à-la-Savane dam.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Petite rivière Péribonka, a) between the upstream side of Highway 169 bridge and markers ( 48°50'27\" N., 72°03'57\" W. ) and ( 48°50'27\" N., 72°03'51\" W. ) situated 200 m downstream from the Blanche falls hydroelectric dam.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Petite rivière Péribonka, b) between the limits ( 48°50'27\" N., 72°03'57\" W. ) and ( 48°50'27\" N., 72°03'51\" W. ) situated 200 m downstream from the Blanche falls hydroelectric dam to the upstream side of Blanche falls dam.",
+      "idEndro": null
+    },
+    {
+      "name": "Communal Wildlife Area du Lac-Saint-Jean - River Petite rivière Péribonka, c) from the upstream side of Blanche falls dam to the southern limit of zec des Passes.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Carpe ( 48°13'10\" N., 71°51'44\" W. )(Saint-Hilaire township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Croix ( 48°23'48\" N., 71°46'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Poche ( 49°07'02\" N., 72°08'37\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Truite ( 49°29'52\" N., 72°48'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à l'Ours ( 48°36'20\" N., 72°48'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Abel ( 49°04'23\" N., 72°14'58\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake au Foin ( 49°56'40\"N, 72°07'38\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Augustin ( 48°27'25\" N., 73°21'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Aulnes ( 48°55'20\" N., 72°44'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Brochets ( 49°03'02\" N., 72°15'46\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Foins ( 49°07'56\"N, 72°22'22\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Goélands ( 48°18'56\" N., 73°36'15\" W. )(Bonin township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Hirondelles ( 50°00'54\" N., 70°23'29\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Oiseaux ( 49°27'51\" N., 72°03'14\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bilodeau ( 48°43'46\" N., 71°12'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bonin ( 48°16'26\" N., 73°39'25\" W. ) (Bonin township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bouchette ( 48°14'32\" N., 72°12'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brunelle ( 48°14'20\" N., 73°21'25\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Caché ( 49°18'06\" N., 72°01'48\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Carcajou ( 49°14'03\" N., 72°56'20\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Caribou ( 48°35'44\" N., 72°47'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cawachagami ( 48°55'55\" N., 72°44'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cécile ( 48°21'02\" N., 73°06'20\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ceinture ( 48°51'29\" N., 71°55'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chaumonot ( 47°58'34\" N., 72°48'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chausson ( 49°25'15\" N., 71°50'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Citron ( 48°54'00\" N., 71°49'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Clairvaux ( 48°34'43\" N., 72°46'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Connelly ( 49°19'01\" N., 71°57'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Creux ( 48°42'59\" N., 71°12'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Croche ( 48°58'58\" N., 72°40'52\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Aqueduc ( 48°27'07\" N., 71°31'55\" W. , Municipalité de Larouche)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Aqueduc ( 48°40'30\" N., 71°20'12\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Delaunière ( 48°57'56\" N., 72°35'40\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Amarantes ( 48°56'12\" N., 74°09'29\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Commissaires ( 48°11'14\" N., 72°15'51\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Coudes ( 49°03'35\" N., 72°37'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Habitants ( 48°47'50\" N., 71°24'50\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Coin - That part between its emissary, from the point where it meets the forestry road running alongside rivière Aux Sables and two concrete pipes located upstream ( 48°49'14\" N., 70°33'56\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Dépôt ( 49°03'59\" N., 72°02'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Goéland ( 49°47'22\" N., 71°40'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Nylon ( 48°41'04\" N., 73°30'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Petit Bras ( 48°37'02\" N., 71°30'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dulain ( 49°45'06\" N., 71°34'40\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Émile ( 48°38'36\" N., 73°16'56\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Estaire ( 48°19'16\" N., 71°50'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Falardeau ( 49°08'19\" N., 72°26'41\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gaston ( 48°30'25\" N., 73°24'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gilbert ( 48°27'58\" N., 73°24'36\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Goth ( 48°17'11\" N., 70°41'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gouin ( 49°32'30\" N., 70°14'22\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand Brochet ( 49°05'14\" N., 72°29'51\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Clair ( 49°01'35\" N., 73°02'18\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Gronick ( 49°06'24\" N., 72°59'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kapahkueshikanapishkatsh ( 49°33'04\" N., 72°44'20\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kapapameutanu ( 49°26'06\" N., 72°46'34\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kauashekamatsh ( 49°51'40\" N., 71°17'46\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kénogami ( 48°19'36\" N., 71°22'36\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kénogami ( 48°19'36\" N., 71°22'36\" W. ) its tributaries, except for the Pikauba and Cyriac tributaries.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kénogamichiche ( 48°22'05\" N., 71°36'05\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Mothe (Reservoir) ( 48°47'03\" N., 71°09'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Labonté ( 48°35'28\" N., 71°26'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Labrecque ( 48°40'52\" N., 71°29'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Le Barrois ( 48°35'47\" N., 72°52'16\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Loup Cervier ( 49°04'55\" N., 72°27'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Malfait ( 49°19'03\" N., 72°02'46\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Margane ( 49°56'33\" N., 71°07'16\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Marie-Paule ( 49°29'26\" N., 71°12'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Martel ( 48°05'11\" N., 73°07'08\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mathieu ( 49°07'49\" N., 72°21'35\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ménicanane ( 48°16'43\" N., 73°33'36\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Montréal ( 49°04'22\" N., 72°54'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Noir ( 49°01'37\" N., 72°00'32\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Onatchiway ( 49°02'28\" N., 71°03'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Otis ( 48°18'22\" N., 70°39'06\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ouiatchouan ( 48°16'18\" N., 72°11'02\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ouinégomic ( 47°56'43\" N., 73°13'59\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pamouscachiou ( 49°27'00\" N., 70°54'00\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Paré ( 48°57'21\" N., 72°37'16\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pelletier ( 49°27'57\" N., 72°01'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Périgny ( 48°12'56\"N., 70°28'13\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Éternité ( 48°13'58\" N., 70°28'32\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Monikanan Ouest ( 48°14'22\" N., 73°32'28\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Onatchiway ( 49°06'59\" N., 71°01'59\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Savard ( 49°12'45\" N., 71°56'39\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pileushiu ( 49°26'44\" N., 72°50'04\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Poisson blanc ( 49°04'56\" N., 71°04'56\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Potvin ( 48°37'45\" N., 73°08'59\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rhéaume ( 47°53'18\" N., 73°24'25\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rita ( 48°12'57\" N., 73°23'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rita ( 49°29'31\" N., 71°13'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rivaille ( 49°31'21\" N., 71°53'25\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rond ( 49°25'12\" N., 72°58'47\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rond ( 48°22'35\" N., 72°20'00\" W. ) (Ross township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Rouvray ( 49°19'04\" N., 70°48'31\" O. ) its effluent, between the island situated approximately 150 m upstream of the first rapids and the bridge situated 2 km downstream, from point 49°19'26\" N., 70°45'27\" W. to point 49°20'18\" N., 70°44'54\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Savard ( 49°13'05\" N., 71°57'41\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Sébastien ( 48°39'29\" N., 71°10'03\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Slide ( 47°51'28\" N., 72°44'07\" W. )(Lavoie township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tchitogama ( 48°48'58\" N., 71°22'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°07'14\" N., 72°01'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°08'25\" N., 72°09'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°09'07\" N., 72°09'55\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°10'33\" N., 72°08'33\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°10'39\" N., 72°08'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°13'11\" N., 71°57'20\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°41'53\" N., 71°37'57\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°50'48\" N., 71°17'58\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°53'21\" N., 71°47'51\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed ( 49°53'55\" N., 71°49'19\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Unnamed (49º46'29\" N., 71º02'04\" W.)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake unnamed (ponds of the rivière à Mars) ( 48°18'19\" N., 70°59'01\" W. ), ( 48°18'19\" N., 70°58'55\" W. ), ( 48°18'21\" N., 70°58'45\" W. ), ( 48°18'22\" N., 70°58'17\" W. ), ( 48°18'24\" N., 70°58'37\" W. ), ( 48°18'29\" N., 70°58'14\" W. ), ( 48°18'50\" N., 70°56'58\" W. ), ( 48°18'52\" N., 70°57'07\" W. ), ( 48°18'54\" N., 70°56'43\" W. ), ( 48°19'04\" N., 70°56'04\" W. ), ( 48°19'04\" N., 70°56'11\" W. ), ( 48°19'05\" N., 70°56'00\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake unnamed ( 48°26'36\" N., 71°32'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake unnamed ( 49°16'30\" N., 70°05'20\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ushisk ( 49°15'12\" N., 72°55'56\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vermont ( 48°56'48\" N., 71°09'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 48°21'57 \"N., 71°38'42\" O. ) its tributaries, from their source to their mouth (Mésy township).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 48°21'57 \"N., 71°38'42\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vert ( 48°56'38\" N., 72°44'15\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Yenevac ( 49°09'14\" N., 72°09'01\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park des Monts-Valin",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Fjord-du-Saguenay Rivière Éternité, that part between a straight line perpendicular to the marker ( 48°17'51\" N., 70°20'08\" W. ) located at its mouth and the south limit  of Fjord-du-Saguenay National Park",
+      "idEndro": null
+    },
+    {
+      "name": "National Park of the Saguenay Fjord, except Éternité River",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Péribonka between a point downstream ( 49°30'23\" N., 71°10'56\" W. ) and a point upstream ( 49°49'04\" N., 71°09'40\" W. ) and commencing at point 49°35'47'' N., 71°15'26'' W. in Serpent River.",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Pipmuacan ( 49°30'11\" N., 70°20'25\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars a) between a straight line joining points 48°20'13,9\" N., 70°52'36,5\" W. and 48°20'18,8\" N., 70°52'40,7\" W. and the upper limit of fishing sector #2 ( 48°19'41,5\" N., 70°54'19\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars b) between the upper limit of fishing sector #2, ( 48°19'41,5\" N., 70°54'19\" W. ) and a point ( 48°18'14,5\" N., 70°59'12\" W. ) located 60 meters downstream, in the reception building of the Bec-Scie Outdoor Center.",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars c) between a point (48 ° 18'15 \"N., 70 ° 59'25\" W.) located 60 m downstream from the bridge, to the reception building of the Bec-Scie Outdoor Center and this bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars d) between the bridge, at the Bec-Scie outdoor center reception building and the downstream side of pit no. 80 ( 48°12'16\" N., 70°59'52\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars e) between the downstream side of pool No. 80 ( 48°12'16\" N., 70°59'52\" W. ) and the upstream side of Castule falls situated at point ( 48°09'47\" N., 71°01'03\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River à Mars f) between the upstream side of Castule falls situated at point ( 48°09'47\" N., 71°01'03\" W. ) and the southern limit of Dubuc township.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Écorces - That part between its mouth and the northern limit of the Laurentides Wildlife Sanctuary ( 48°13'57'' N., 71°30'56'' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Rats (secteur situé à l'extérieur de l'aire faunique communautaire du lac Saint-Jean) between the DuPont Street Bridge upstream ( 48°58'38\" N., 72° 17'17\" W. ) and the Evelyne Falls Bridge downstream ( 48°57'33\" N., 72°15'43\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Vases from its mouth to the downstream side of the structure of the old Terres Rompues road bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Bras des Murailles (Sainte-Marguerite Nord-Ouest) between its mouth and a point ( 48°34'15\" N., 70°24'57\" W. ) situated at the tip of the Lake Mince",
+      "idEndro": null
+    },
+    {
+      "name": "River Chicoutimi - That part between its mouth and the downstream side of the Price Ouest street bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Descente des Femmes between the downstream side of the bridge situated at points 48°23'25' N., 70°34'14' W. at its mouth, to the downstream side of Highway 172 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Moulin - That part between the downstream side of the Saguenay Boulevard bridge (372 road) and the foot of the first rapid at the point 48°25'30'' N., 71°01'48.65'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Éternité a) between the southern limit of Fjord-du-Saguenay national park and a straight line passing through a point 20 m downstream of the Route 170 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Éternité b) between a straight line passing through a point located 20 m downstream from the Highway 170 bridge and a point situated 20 m upstream of this bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Éternité c) between a straight line passing through a point located 20 m upstream from the Highway 170 bridge and lake Éternité.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ha! Ha! between the downstream side of the Highway 170 bridge and overflow dam of the Ha! Ha! ( 48°18'30\" N., 70°52'34\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Métabetchouane (sector located outside of the community wildlife area of Lac Saint-Jean) between grande Écluse ( 48°10'48\" N., 71°53'32\" W. ) and Gingras rapid located approximately 11 km upstream, at points ( 48°06'09\" N., 71°55'50\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Mistassibi nord-est between its mouth in rivière Mistassibiand the northern limit of zone 28.",
+      "idEndro": null
+    },
+    {
+      "name": "River Mistassibi between Highway 169 and lac aux Foins.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouiatchouan (area located outside of the community wildlife area of Lac Saint-Jean) between the effluent of lac Ouiatchouan and Maligne fall ( 48°25'35\" N., 72°10'08\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouiatchouan (secteur situé à l'extérieur de l'aire faunique communautaire du lac Saint-Jean) - between lake Bouchette and des Commissaires dam.",
+      "idEndro": null
+    },
+    {
+      "name": "River Péribonka (area located outside of the community wildlife area of Lac Saint-Jean) between Chute-à-la-Savane dam and a straight line connecting the points ( 49°00'00\" N., 71°20'06\" W. ) and ( 49°00'00\" N., 71°20'13\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Petite Décharge between the retention structures of Lake Saint-Jean and it mouth in the Saguenay River.",
+      "idEndro": null
+    },
+    {
+      "name": "River Pikauba - That part between the first rapids and the mouth of ruisseau À la Blague ( 48°14'19'' N., 71°26'44''' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saguenay a) between the downstream portion of the Isle-Maligne dam and the retention structures of Lac Saint-Jean (Grande Décharge) and a straight line perpendicular to the rivière Saguenay passing through the most upstream tip of the Chute-à-Caron dam on the south bank of the Saguenay ( 48°27' N., 71°15' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saguenay b) between a straight line perpendicular to the rivière Saguenay passing through the most upstream tip of the Chute-à-Caron dam on the south bank of the Saguenay ( 48°27' N., 71°15' W. ) and the Shipshaw dam ( 48°27' N., 71°13' W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saguenay c) between the foot of the Chute-à-Caron and Shipshaw dams and the downstream side of Dubuc bridge ( 48°25'57.6'' N., 71°04'13.8'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite Nord-Est a) between its mouth and Blanche falls located 7 km from its mouth.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite Nord-Est b) between Blanche falls and du Seize falls.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite Nord-Est c) between du Seize falls and the falls at point 48°40'55\" N., 70°17'04\" W. in the southeast portion of lac Tremblay.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite a) between the downstream side of the footbridge linking lot 12 on Rang west to lot D on Rang east (Albert township) at its mouth and a point ( 48°23'10\" N., 70°12'20\" W. ) approximately 500 m upstream from Bardsville point.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite b) between a point ( 48°22'45\" N., 70°12'20\" W. ) 500 m upstream from Bardsville point and point ( 48°26'10\" N., 70°26'08\" W. ) upstream from the No. 59 salmon pool.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite c) between a point ( 48°26'10\" N., 70°26'08\" W. ) upstream from salmon pool No. 59 and a point ( 48°26'21\" N., 70°26'39\" W. ) upstream from Big Pool salmon pool.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite d) between a point ( 48°26'21\" N., 70°26'39\" W. ) upstream from Big Pool salmon pool and a point ( 48°28'13\" N., 70°33'12\" W. ) approximately 750 m upstream from Dam Pool salmon pool.",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Marguerite e) between a point ( 48°28'13\" N., 70°33'12\" W. ) approximately 750 m upstream from Dam Pool salmon pool and the falls situated in parc national des Monts-Valin at point 48°32'10\" N., 70°42'17\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean a) between the downstream side of the markers located at points 48°14'21,5\" N., 70°11'55,7\" W. and 48°14'24,5\" N., 70°12'03\" W. and a straight line crossing the river perpendicular to the current at points 48°12'01\" N., 70°14'33\" W. , situated directly downstream from No. 32 salmon pool and corresponding to the upper limit of fishing sector No. 2.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean b) between a straight line crossing the river perpendicular to the current at points 48°12'01\" N., 70°14'33\" W. , situated directly downstream from No. 32 salmon pool and corresponding to the upper limit of fishing sector No. 2 and a straight line perpendicular to the current at point 48°11'55\" N., 70°15'10\" W. located directly upstream of pit 39 and corresponding to the upper limit of fishing area no. 3.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean c) between a straight line perpendicular to the current at point 48°11'55'' N., 70°15'10'' W. , located directly upstream from pool n° 39 and corresponding to the upper limit of the fishing sector n° 3 and a straight line perpendicular to the current situated directlydownstream from pool n° 46, that is, at 30 m downstream from the falls situated at kilometre 10.5 ( 48°12'02'' N., 70°15'23'' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean d) between a straight line crossing the river perpendicular to the current situated directly downstream from No. 46 salmon pool, namely 30 m downstream from the falls situated at kilometre 10.5 and at point 48°12'02\" N., 70°15'23\" W. ), and a straight line perpendicular to the current 30 m upstream from the falls situated at kilometre 10.5.",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-Jean e) between a straight line crossing the river perpendicular to the current 30 m upstream from the falls situated at kilometre 10.5 and the following coordinates 48°12'02\" N., 70°15'23\" W. and the hydroelectric dam situated upstream.",
+      "idEndro": null
+    },
+    {
+      "name": "River Shipshaw - That part between the markers at points 48°26'56\" N., 71°12'16,5\" W. and 48°26'55\" N., 71°12'18\" W. and the downstream side of Wilson street bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River unnamed between a fall located about 2 km downstream of lac Jocelyn and at points 48°59'43\" N., 70°34'55\" W. and a point about 1.5 km downstream and corresponding to points 48°59'49\" N., 70°34'01\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Valin - That part between the downstream side of the Route 172 bridge and the foot of the first rapid at the point 48°28'17.4'' N., 70°58'53.93'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve Ashuapmushuan",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Chauvin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de la Lièvre",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de la Rivière-aux-Rats",
+      "idEndro": null
+    },
+    {
+      "name": "Zec de l'Anse-Saint-Jean",
+      "idEndro": null
+    },
+    {
+      "name": "Zec des Passes",
+      "idEndro": null
+    },
+    {
+      "name": "Zec du Lac-Brébeuf",
+      "idEndro": null
+    },
+    {
+      "name": "Zec du Lac-de-la-Boiteuse",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Mars-Moulin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Martin-Valin",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Onatchiway",
+      "idEndro": null
+    }
+  ]
+}

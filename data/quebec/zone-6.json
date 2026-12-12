@@ -1,0 +1,320 @@
+{
+  "province": "QC",
+  "zone": "6",
+  "name": "Zone 6",
+  "idZone": 6,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=6",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to April 22nd, 2026",
+      "from": "2026-04-01",
+      "to": "2026-04-22",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Fishing with dip nets and / or plaice fishing only."
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Sturgeon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 23rd, 2026 to May 14th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-05-14",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing, spear fishing while swimming, landing net fishing and plaice fishing"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Cutthroat trout and brown trout",
+      "limit": "5 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "60 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to September 15th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-09-15",
+      "species": "Rainbow trout",
+      "limit": "10"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Black crappie",
+      "limit": "30"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Pike",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Rainbow smelt",
+      "limit": "120",
+      "gear": "Angling, bow fishing, crossbow fishing and spear fishing while swimming"
+    },
+    {
+      "period": "From May 15th, 2026 to November 30th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-11-30",
+      "species": "Walleye and sauger",
+      "limit": "6 in all",
+      "length": "Walleye: 37 cm to 53 cm inclusively\nSauger: no length limit",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Bass",
+      "limit": "6 in all"
+    },
+    {
+      "period": "From June 15th, 2026 to November 30th, 2026",
+      "from": "2026-06-15",
+      "to": "2026-11-30",
+      "species": "Muskellunge and tiger muskellunge",
+      "limit": "2 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From April 23rd, 2026 to November 30th, 2026",
+      "from": "2026-04-23",
+      "to": "2026-11-30",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Brook between the Highway 143 bridge in Hatley ( 45°10'51\" N., 71°59'25\" W. ) and lac Massawippi ( 45°11'28\" N., 72°00'19\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Castle ( 45°15'35\" N., 72°11'36,8\" W. ), tributaries of lac Memphrémagog.",
+      "idEndro": null
+    },
+    {
+      "name": "Brook Taylor ( 45°06'55,1\" N., 72°15'26,3\" W. ), tributaries of lac Memphrémagog.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Truite ( 45°20'42\" N., 72°09'04\" O. ) (Orford township)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boissonneault ( 45°35'46\" N., 71°54'18\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Boivin ( 45°24'08\" N., 72°41'47\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brompton ( 45°25'46\" N., 72°08'56\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Brousseau ( 45°20'00\" N., 72°26'12\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake d'Argent ( 45°18'37\" N., 72°18'51\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Desmarais ( 45°27'42\" N., 72°07'08\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lovering ( 45°10'51\" N., 72°09'21\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Magog ( 45°18' N., 72°02' O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Massawippi (45°12'57\" N, 72°00'00\" W) Tributaries of the lake, except Brook Creek, between the Route 143 bridge and Massawippi Lake",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Massawippi ( 45°12'57\" N., 72°00'00\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Memphrémagog ( 45°08' N., 72°16' O. ) except that part lying north of a line from Point Cabana ( 45°15'51\" N., 72°09'40\" W. ) at Point Merry ( 45°16'09\" N., 72°10'12\" W. ) (Baie de Magog).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Memphrémagog ( 45°08' N., 72°16' O. ) the area north of a line from Point Cabana ( 45°15'51\" N., 72°09'40\" W. ) at Merry Point ( 45°16'09\" N., 72°10'12\" W. ) (Baie de Magog).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Miroir (Dudswell) ( 45°35'41\" N., 71°36'15\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Montjoie ( 45°24'27\" N., 72°05'56\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Parker ( 45°19'40\" N., 72°18'50\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Saint-François ( 45°32' N., 72°02' O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Roxton ( 45°28' N., 72°39' O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Simoneau ( 45°24'44\" N., 72°11'22\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Stoke ( 45°31'07\" N., 71°48'41\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Stukely ( 45°22'31\" N., 72°15'07\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Wallace ( 45°01' N., 71°38' O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park de Yamaska",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Mont-Orford",
+      "idEndro": null
+    },
+    {
+      "name": "Reservoir Choinière ( 45°25'42\" N., 72°36'10\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River au Saumon between Bombardier dam (lac Brompton) ( 45°28'15,1\" N., 72°07'55,4\" W. ) and the downstream side of the Highway 222 bridge ( 45°28'16,6\" N., 72°07'55,2\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Cerises between the Highway 10 ( 45°17'36\" N., 72°09'60\" W. ) bridge and the southern limit of Mont-Orford national park ( 45°18'59\" N., 72°10'36\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Magog between lac Magog ( 45°20'02\" N., 72°01'20\" W. ) and the rivière Saint-François ( 45°24'21\" N., 71°53'26\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Magog between lac Memphrémagog ( 45°15'49\" N., 72°09'31\" W. ) and the Dominion Textile dam at Magog ( 45°15'47\" N., 72°08'38\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Magog The area between the Dominion Textile dam at Magog ( 45°15'47\" N., 72°08'38\" W. ) and the downstream side of the Highway 55 bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Massawippi - The area between the North Hatley dam ( 45°16'60\" N., 71°57'48\" O. ) and the first downstream curve ( 45°17'18\" N., 71°57'13\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Niger - The area between its mouth and Route 143",
+      "idEndro": null
+    },
+    {
+      "name": "River Niger between the Way's Mills road bridge ( 45°08'02\" N., 72°00'11\" W. ) to the dam downstream at coordinates ( 45°08'46\" N., 72°01'06\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François a) between the Highway 112 bridge in Sherbrooke ( 45°24'11\" N., 71°53'12\" W. ) and the CN railway bridge in Richmond ( 45°40'27\" N., 72°10'43\" W. ) situated downstream ( 45°40'27\" N., 72°10'43\" W. ), except for the following sectors: * between the dam at Bromptonville ( 45°28'42\" N., 71°57'09\" W. ) and the railway bridge situated downstream ( 45°29'01\" N., 71°57'37\" W. ); * between the dam at Windsor ( 45°33'26\" N., 72°00'30\" W. ) and the road 249 bridge ( 45°34'04\" N., 72°00'28\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François b) between the dam at Bromptonville ( 45°28'42\" N., 71°57'09\" W. ) and the railway bridge situated downstream ( 45°29'01\" N., 71°57'37\" W. )and also between the dam at Windsor ( 45°33'26\" N., 72°00'30\" W. ) and the road 249 bridge ( 45°34'04\" N., 72°00'28\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François c) between the CN railway bridge in Richmond ( 45°40'27\" N., 72°10'43\" W. ) and the Highway 20 bridge in Drummondville ( 45°54'34\" N., 72°29'46\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Saint-François d) between the Drummondville railway bridge ( 45°53'14\" N., 72°28'55\" W. ) and the Curé-Marchand Bridge located 90 m downstream and in the triangular zone delimited by the central pillar of the Curé-Marchand bridge, to the east ( 45°53'16\" N., 72°28'58\" W. ), the fenced boundary of the Hydro-Québec power plant site, to the west ( 45°53'15\" N., 72°29'09\" W. ) and the power plant, to the south ( 45°53'13\" N., 72°29'02\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Watopeka between the rivière Saint-François ( 45°33'50\" N., 72°00'18\" W. ) and Highway 143 ( 45°33'53\" N., 72°00'11\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Watopeka partie nommée \"étang McCarthy\" comprise entre le barrage McCarthy ( 45°36'56\" N., 71°51'25\" O. ) et un point situé à 400 m en amont ( 45°37'03\" N., 71°51'11\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Yamaska That part of the river and its tributaries in zone 6, including lac Boivin ( 45°24'08\" N., 72°41'47\" W. )",
+      "idEndro": null
+    }
+  ]
+}

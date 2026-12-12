@@ -6,6 +6,7 @@ import {
 import { seasonStatus, parseLimits, speciesRules, aggregateFor, findExceptions, fmtDate } from './regs.js';
 import { getWeather, searchPlaces, reversePlace, lookupZone, gpsPosition, loadZone, parseCoords } from './services.js';
 import { lureSVG } from './draw.js';
+import { QC_ZONES, qcZone, qcRulesFor, qcStatus, qcExceptions, qcExceptionUrl, qcZoneInfoUrl, QC_MAP_URL } from './quebec.js';
 import { createMap, loadLake, drawMap, compass } from './map.js';
 import { parseDepthFt, ftToM } from './spots.js';
 
@@ -18,7 +19,7 @@ import { parseDepthFt, ftToM } from './spots.js';
   };
 
   const st = {
-    place: store.get('place', null), zone: null, zoneData: null, zoneErr: null,
+    place: store.get('place', null), prov: null, zone: null, zoneData: null, zoneErr: null,
     wx: null, sp: store.get('sp', 'wal'), clar: store.get('clar', 'stained'), unit: store.get('unit', 'C'),
     over: {}, gps: null,
   };
@@ -116,7 +117,7 @@ import { parseDepthFt, ftToM } from './spots.js';
     const sp = SPECIES[st.sp];
     const recs = recommend(st.sp, d.ctx);
     const top = recs[0];
-    const placeTxt = st.place ? `${st.place.name}${st.zone ? ` · Zone ${st.zone}` : ''}` : 'Example conditions for this time of year — find your lake above';
+    const placeTxt = st.place ? `${st.place.name}${st.zone ? ` · ${zoneLabel()}` : ''}` : 'Example conditions for this time of year — find your lake above';
     $('where').textContent = placeTxt;
 
     if (top) {
@@ -208,7 +209,7 @@ import { parseDepthFt, ftToM } from './spots.js';
 
     const notes = [];
     if (lake.contourErr) notes.push('Depth lines could not be loaded right now.');
-    else if (!lake.contours.length) notes.push('Ontario has no depth survey for this water, so only the wind and spots on the shore are shown. Use your sonar to find the depth above.');
+    else if (!lake.contours.length) notes.push((st.prov === 'QC' ? 'Depth maps are built in for Ontario lakes only' : 'Ontario has no depth survey for this water') + ', so only the wind and spots on the shore are shown. Use your sonar to find the depth above.');
     else if (lake.outline?.surveyYear) notes.push(`Depth lines from an Ontario government survey (${lake.outline.surveyYear}). They are approximate and not for navigation.`);
     else notes.push('Depth lines from Ontario government surveys. They are approximate and not for navigation.');
     if (!lake.outline) notes.push('No lake outline was found, so the wind-blown shore can’t be drawn.');
@@ -222,22 +223,30 @@ import { parseDepthFt, ftToM } from './spots.js';
     const body = $('regsBody');
     const zoneLink = n => `https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-${n}`;
     const fishOnline = `https://gisapplication.lrc.gov.on.ca/FishONLine/Index.html?site=FishONLine&viewer=FishONLine&locale=en-US${st.zone ? `&FMZ=${st.zone}` : ''}`;
+    const cur = st.zone != null ? `${st.prov}:${st.zone}` : '';
+    const opt = (v, t) => `<option value="${v}"${cur === v ? ' selected' : ''}>${esc(t)}</option>`;
+    const qcFirst = st.prov === 'QC';
+    const onGroup = `<optgroup label="Ontario">${Array.from({ length: 20 }, (_, i) => opt(`ON:${i + 1}`, `Ontario FMZ ${i + 1}`)).join('')}</optgroup>`;
+    const qcGroup = `<optgroup label="Quebec">${QC_ZONES.map(z => opt(`QC:${z.slug}`, `Quebec ${z.name.toLowerCase()}`)).join('')}</optgroup>`;
     const zoneSel = `<div class="zonepick"><label class="field">Zone
-      <select id="zoneSel"><option value="">Choose…</option>${Array.from({ length: 20 }, (_, i) => `<option value="${i + 1}"${st.zone === i + 1 ? ' selected' : ''}>FMZ ${i + 1}</option>`).join('')}</select></label>
-      <a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zones-map">Zone map</a></div>`;
+      <select id="zoneSel"><option value="">Choose…</option>${qcFirst ? qcGroup + onGroup : onGroup + qcGroup}</select></label>
+      ${qcFirst ? `<a href="${QC_MAP_URL}">Quebec zone map</a>` : '<a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zones-map">Ontario zone map</a>'}</div>`;
     $('closed').hidden = true;
 
     if (!st.place && !st.zone) {
       body.innerHTML = `<div class="rhead"><h3>Seasons and limits</h3></div>
-        <p class="sub">Find your lake or use GPS to see whether ${esc(sp.name.toLowerCase())} season is open, plus catch and size limits for your Ontario Fisheries Management Zone. Or choose a zone:</p>${zoneSel}`;
+        <p class="sub">Find your lake or use GPS to see whether ${esc(sp.name.toLowerCase())} season is open, plus catch and size limits for your Ontario or Quebec fishing zone. Or choose a zone:</p>${zoneSel}`;
       return;
     }
     if (!st.zone) {
       body.innerHTML = `<div class="rhead"><h3>Seasons and limits</h3></div>
-        <p class="sub">${st.zoneErr ? esc(st.zoneErr) : 'This spot doesn’t look like it’s in Ontario. Regulations are only built in for Ontario so far.'} If you’re in Ontario, choose your zone:</p>${zoneSel}`;
+        <p class="sub">${st.zoneErr ? esc(st.zoneErr) + ' Choose your zone:'
+          : st.prov === 'QC' ? `This spot is in Quebec. Quebec doesn’t offer an automatic zone lookup, so choose your fishing zone below — find it on the <a href="${QC_MAP_URL}">official zone map</a>. It’s remembered for this spot.`
+          : 'This spot doesn’t look like it’s in Ontario or Quebec, the provinces built in so far. If it is, choose your zone:'}</p>${zoneSel}`;
       return;
     }
-    if (!st.zoneData) { body.innerHTML = `<div class="rhead"><h3>Zone ${st.zone} rules</h3><p>Loading…</p></div>`; return; }
+    if (!st.zoneData) { body.innerHTML = `<div class="rhead"><h3>${esc(zoneLabel())} rules</h3><p>Loading…</p></div>`; return; }
+    if (st.prov === 'QC') return renderQC(d, sp, body, zoneSel);
 
     const z = st.zoneData;
     const rules = speciesRules(z, st.sp);
@@ -281,13 +290,52 @@ import { parseDepthFt, ftToM } from './spots.js';
     }
   }
 
+  function renderQC(d, sp, body, zoneSel) {
+    const z = st.zoneData;
+    const { rules, viaOther } = qcRulesFor(z, st.sp);
+    const s = qcStatus(rules, d.today);
+    const t = d.today;
+    const inP = r => { const x = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; return r.from <= x && x <= r.to; };
+    const when = s.state === 'open' ? (s.allYear ? 'Open all season' : `Open until ${fmtDate(s.until)}`)
+      : s.state === 'closed' ? (s.allYear ? 'Closed all season' : s.opens ? `Opens ${fmtDate(s.opens)}` : 'Closed for the rest of this season')
+      : s.outside ? 'Outside the 2026–27 rules — check the new regulations' : 'Check the official page';
+    const cards = rules.map(r => {
+      const no = /prohibited|interdite/i.test(r.limit);
+      const now = inP(r);
+      return `<div class="rule${now ? ' now' : ' later'}">
+        <h4>${esc(r.species)}</h4>
+        <span class="state ${no ? 'closed' : now ? 'open' : 'unknown'}">${no ? 'No fishing' : now ? 'In effect' : 'Other dates'}</span><b>${esc(r.period)}</b>
+        <div class="lims"><div class="lim wide"><b>${esc(r.limit)}</b><span>Daily catch limit</span></div></div>
+        ${r.length ? `<p class="size">Length: ${esc(r.length).replace(/\n/g, '<br>')}</p>` : ''}
+        ${r.gear ? `<p class="size">${esc(r.gear)}</p>` : ''}
+        ${r.note ? `<p class="season">${esc(r.note)}</p>` : ''}
+      </div>`;
+    }).join('');
+    const exc = qcExceptions(z, st.place);
+    const excTxt = exc.length ? `<div class="exc"><h4>Special rules may apply here</h4>
+      <p>${esc(st.place?.name || 'This spot')} matches ${exc.length === 1 ? 'a water body' : 'water bodies'} with their own periods and limits in ${esc(z.name)}. Those override the zone rules — open to check:</p>
+      <ul>${exc.slice(0, 8).map(x => `<li><a href="${qcExceptionUrl(z, x)}" title="${esc(x.name)}">${esc(x.name.length > 120 ? x.name.slice(0, 117).replace(/\s+\S*$/, '') + '…' : x.name)}</a></li>`).join('')}</ul>${exc.length > 8 ? `<p>…and ${exc.length - 8} more on the official page.</p>` : ''}</div>`
+      : z.exceptions?.length ? `<p class="sub">${z.exceptions.length} water bodies in ${esc(z.name)} have their own rules. If yours is one of them, <a href="${esc(z.source)}">its rules</a> replace the ones above.</p>` : '';
+    body.innerHTML = `<div class="rhead"><h3>${esc(sp.name)} in Quebec ${esc(z.name.toLowerCase())}</h3><p>${esc(when)} · today, ${esc(fmtDate(t))}</p></div>
+      ${viaOther && rules.length ? `<p class="sub">${esc(sp.name)} isn’t named in this zone’s rules, so the “other species” rules apply.</p>` : ''}
+      ${rules.length ? `<div class="rules">${cards}</div>` : `<p class="sub">No rule for ${esc(sp.name.toLowerCase())} is listed in ${esc(z.name)}.</p>`}
+      ${excTxt}
+      <p class="sub">Outfitters, ZECs, wildlife reserves and parks can set different limits and dates — you’ll be told on site.</p>
+      <div class="links"><a href="${esc(z.source)}">Official ${esc(z.name)} periods and limits</a><a href="${qcZoneInfoUrl(st.zone)}">Length limits, bait and lines</a><a href="${QC_MAP_URL}">Interactive zone map</a><span class="sub">Rules for ${esc(z.season.replace(/^From /, ''))}</span></div>
+      ${zoneSel.replace('Zone\n', 'Wrong zone? Pick it\n')}`;
+    if (s.state === 'closed') {
+      $('closed').hidden = false;
+      $('closed').textContent = `${sp.name} fishing is closed in Quebec ${z.name.toLowerCase()} today${s.opens ? ` (opens ${fmtDate(s.opens)})` : ''}. In Quebec you may not fish for a species outside its fishing period. Pick a species that's open.`;
+    }
+  }
+
   // ---------- data loading ----------
   let ctl;
   function setStatus(msg, err) { $('status').textContent = msg; $('status').className = err ? 'err' : ''; }
 
   async function choosePlace(p, fromGps = false) {
     if (!fromGps) st.gps = null;
-    st.place = p; st.over = {}; st.wx = null; st.zone = null; st.zoneData = null; st.zoneErr = null;
+    st.place = p; st.over = {}; st.wx = null; st.prov = null; st.zone = null; st.zoneData = null; st.zoneErr = null;
     store.set('place', p);
     $('results').innerHTML = '';
     if (ctl) ctl.abort();
@@ -295,14 +343,15 @@ import { parseDepthFt, ftToM } from './spots.js';
     const sig = ctl.signal;
     setStatus(`Getting weather and rules for ${p.name}…`);
     render();
-    const saved = store.get('zone:' + p.lat.toFixed(3) + ',' + p.lon.toFixed(3), null);
-    const [wx, zone] = await Promise.allSettled([getWeather(p.lat, p.lon, sig), saved ? Promise.resolve(saved) : lookupZone(p.lat, p.lon, sig)]);
+    let saved = store.get('zone:' + p.lat.toFixed(3) + ',' + p.lon.toFixed(3), null);
+    if (typeof saved === 'number') saved = { prov: 'ON', zone: saved }; // saved before Quebec was added
+    const [wx, zone] = await Promise.allSettled([getWeather(p.lat, p.lon, sig), findZone(p, saved, sig)]);
     if (sig.aborted) return;
     const msgs = [];
     if (wx.status === 'fulfilled') st.wx = wx.value; else msgs.push('Live weather is unavailable right now, so typical conditions are shown.');
-    if (zone.status === 'fulfilled') st.zone = zone.value;
+    if (zone.status === 'fulfilled') { st.prov = zone.value.prov; st.zone = zone.value.zone; }
     else { st.zoneErr = 'Couldn’t look up the zone automatically.'; msgs.push('Zone lookup failed — choose your zone in the rules section.'); }
-    if (st.zone) await setZone(st.zone, false);
+    if (st.zone != null) await setZone(st.zone, st.prov, false);
     if (mapObj || window.L) {
       if (!mapObj) { $('whereSec').hidden = false; mapObj = createMap($('map')); }
       if (mapObj) loadLake(mapObj, p, sig).then(() => { if (!sig.aborted) render(); }).catch(() => {});
@@ -311,11 +360,26 @@ import { parseDepthFt, ftToM } from './spots.js';
     render();
   }
 
-  async function setZone(n, remember = true) {
-    st.zone = n; st.zoneData = null;
-    if (remember && st.place) store.set('zone:' + st.place.lat.toFixed(3) + ',' + st.place.lon.toFixed(3), n);
+  // { prov, zone } for a place: saved choice, else Ontario's zone service, else the province from the address.
+  async function findZone(p, saved, sig) {
+    if (saved) return saved;
+    if (p.prov === 'QC') return { prov: 'QC', zone: null };
+    const on = await lookupZone(p.lat, p.lon, sig).catch(e => { if (p.prov === 'ON') throw e; return null; });
+    if (on) return { prov: 'ON', zone: on };
+    const prov = p.prov || (await reversePlace(p.lat, p.lon, sig).catch(() => null))?.prov || null;
+    return { prov, zone: null };
+  }
+
+  function zoneLabel() {
+    if (st.zone == null) return '';
+    return st.prov === 'QC' ? (qcZone(st.zone)?.name || `Zone ${st.zone}`) : `Zone ${st.zone}`;
+  }
+
+  async function setZone(n, prov = 'ON', remember = true) {
+    st.prov = prov; st.zone = n; st.zoneData = null; st.zoneErr = null;
+    if (remember && st.place) store.set('zone:' + st.place.lat.toFixed(3) + ',' + st.place.lon.toFixed(3), { prov, zone: n });
     render();
-    try { st.zoneData = await loadZone(n); } catch (e) { st.zone = null; st.zoneErr = `Zone ${n} rules couldn't be loaded.`; }
+    try { st.zoneData = await loadZone(n, prov); } catch (e) { st.zone = null; st.zoneErr = `${prov === 'QC' ? 'Quebec' : 'Ontario'} zone ${n} rules couldn't be loaded.`; }
     render();
   }
 
@@ -328,7 +392,7 @@ import { parseDepthFt, ftToM } from './spots.js';
     if (c) {
       setStatus('Looking up that spot…');
       const r = await reversePlace(c.lat, c.lon).catch(() => null);
-      return choosePlace({ name: r?.name || `${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}`, detail: r?.detail || '', ...c });
+      return choosePlace({ name: r?.name || `${c.lat.toFixed(3)}, ${c.lon.toFixed(3)}`, detail: r?.detail || '', prov: r?.prov || null, ...c });
     }
     setStatus('Searching…');
     try {
@@ -349,7 +413,7 @@ import { parseDepthFt, ftToM } from './spots.js';
       const p = await gpsPosition();
       const r = await reversePlace(p.lat, p.lon).catch(() => null);
       st.gps = { lat: p.lat, lon: p.lon };
-      choosePlace({ name: r?.name || 'Your location', detail: r?.detail || '', lat: p.lat, lon: p.lon }, true);
+      choosePlace({ name: r?.name || 'Your location', detail: r?.detail || '', prov: r?.prov || null, lat: p.lat, lon: p.lon }, true);
     } catch (e) { setStatus(e.message, true); }
   });
 
@@ -365,7 +429,10 @@ import { parseDepthFt, ftToM } from './spots.js';
   $('trend').addEventListener('change', e => { st.over.trend = e.target.value; render(); });
   $('ice').addEventListener('change', e => { st.over.ice = e.target.checked; render(); });
   $('reset').addEventListener('click', () => { st.over = {}; render(); });
-  $('regsBody').addEventListener('change', e => { if (e.target.id === 'zoneSel' && e.target.value) setZone(+e.target.value); });
+  $('regsBody').addEventListener('change', e => { if (e.target.id === 'zoneSel' && e.target.value) {
+    const [prov, z] = e.target.value.split(':');
+    setZone(prov === 'ON' ? +z : z, prov);
+  } });
 
   render();
   if (st.place) choosePlace(st.place);

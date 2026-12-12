@@ -1,0 +1,431 @@
+{
+  "province": "QC",
+  "zone": "23n",
+  "name": "Zone 23 north",
+  "idZone": 26,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=26",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Corégones, esturgeon jaune, meuniers, lotte, laquaiche argentée et laquaiche aux yeux d'or",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Arctic char",
+      "limit": "5",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Atlantic salmon",
+      "limit": "1 small fish caught and retained",
+      "length": "small (at least 30 cm and less than 63 cm) and large (63 cm or more)",
+      "gear": "Angling only",
+      "note": "Elsewhere than in salmon rivers.\n\nSalmon fishing licence mandatory."
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Brook trout",
+      "limit": "15 or 8 kg + 1 brook trout, whichever is reached first",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Lake trout and splake trout",
+      "limit": "3 in all",
+      "length": "less than 60 cm with at most 1 measuring 60 cm or more",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Landlocked salmon",
+      "limit": "4",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Pike",
+      "limit": "10 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From September 8th, 2026 to September 30th, 2026",
+      "from": "2026-09-08",
+      "to": "2026-09-30",
+      "species": "Lake trout and splake trout",
+      "limit": "0 retained",
+      "gear": "Angling only",
+      "note": "Any person who wishes to fish for lake trout during this period must use the services of an outfitter operating on the territory."
+    },
+    {
+      "period": "From June 1st, 2026 to September 7th, 2026",
+      "from": "2026-06-01",
+      "to": "2026-09-07",
+      "species": "Other species",
+      "limit": "no limit",
+      "length": "less than 90 cm",
+      "gear": "Angling only"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Bay Tasikallak (Category II, Kangiqsualujjuaq)( 58°57'59\" N., 65°26'31\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Cove Bell between points 59°58'02\" N., 65°07'50\" W. and 59°53'39\" N., 65°00'38\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Cove Davis (Inlet), between points 59°15' N., 65°37' W. and 59°10' N., 65°34' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Cove Gregson (Inlet), between points 59°15'9,5'' N., 65°33'51'' W. and 59°08'24'' N., 65°28'37'' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Cove Sans nom * between points 59°28' N., 65°22' W. and 59°24' N., 65°15' W. * between points 59°25' N., 65°25' W. and 59°23' N., 65°19' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Cove Weymouth ( 59°20'42\" N., 65°28'25\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Fjord Alluviaq between points 59°29'40,26\" N., 65°23'02,57\" W. and 59°22'18,84 N., 64°56'23,53\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Aannaniavik ( 58°39'43\" N., 66°28'25\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Aatamialuk (Category I, Salluit)( 62°03' N., 75°41' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Amaluttuq (Category II, (Quaqtaq)( 60°43'09\" N., 69°44'29\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Amarutaliup ( 58°38' N., 66°28' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Annabel ( 55°03'42\" N., 67°06'34\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake aux Goélands (Category II)( 55°28'02\" N., 64°14'19\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ballantyne (Category II (Kuujjuaq)), between points 58°47' N., 69°10' W. and 58°27' N., 69°10' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Bérard (Category II, Tasiujaq - 58°28'40\" N., 70°03'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Cacher ( 54°48' N., 66°50' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Chaunet (Category II, Kangirsuk)( 60°13'35\" N., 70°15'38\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Deharveng (Category I, (Tasiujaq)( 58°23'27\" N., 69°58'07\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Diana (Category II (Kuujjuaq) ( 58°26' N., 68°58' W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ducreux ( 57°45' N., 69°33' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Dulhut (Category II, Tasiujaq - 58°40'46\" N., 70°37'42\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Duquet between points 62°07' N., 74°34' W. and 62°02' N., 74°31' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Fougeraye (Category II, Kangiqsualujjuaq)( 58°31'30\" N., 66°20'37\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Françoys-Malherbe (Category II (Salluit)), between points 62°07' N., 74°15' W. et 61°55' N., 74°15' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Inconnu ( 57°48'21\" N., 69°31'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Iqalattuuq (Category II, Kangiqsujjuaq)( 60°30'53\" N., 72°02'45\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Iqaluppilik (Category II, (Quaqtaq)( 60°42'30\" N., 69°43'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Isuilutaq (Category II, Inukjuak ( 58°41'47\" N., 78°12'14\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Kupaaluk (Category II, Kangiqsualujjuaq)( 58°29'04\" N., 65°54'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake La Roncière (Category II (Kangiqsualujjuaq)), between points 58°23' N., 66°24' W. et 58°09' N., 66°01' W.",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lachance ( 58°17'20\" N., 70°00'58\" W. ) (Category II, (Tasiujaq))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Le Fer (Category III)( 55°18'12\" N., 67°20'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Livaudière ( 57°50'30\" N., 69°30'56\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Mistinibi ( 55°57'34\" N., 64°04'26\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Moriné ( 60°11'07\" N., 69°52'58\" W. ) (Category II, (Kangirsuk))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nagyaraaluk ( 60°44'05\" N., 70°57'26\" W. ) (Category II, (Quaqtaq))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Nauligarvilaap Tasialunga (Category II, Inukjuak ( 58°46'07\" N., 78°03'54\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ningniugninnait Tasignat (Category I, Kangiqsualujjuaq, (Old Women)( 58°45' N., 65°55' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Roberts ( 60°22'18\" N., 70°25'06\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Stewart (Category I of Kuujjuak, ( 58°10'37\" N., 68°26'17\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tait ( 55°07' N., 66°48' W. )Terres I-BN Kawawachikamach",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tasiataq ( 58°45'16\" N., 71°46'34\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tasikallaapik (Category I, Tasiujaq - ( 58°35'50\" N., 69°42'30\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tasirluk (Category I of Kuujjuak, ( 58°05'42\" N., 68°28'05\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tassy (Category II, Kawawachikamach)( 55°56'34\" N., 67°15'36\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tesialuk (Category III)( 58°22'58\" N., 66°59'44\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Théophile-Poitras ( 55°31'00\" N., 64°30'46\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Tunulliup ( 58°27'39\" N., 66°33'29\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Turcotte ( 58°08' N., 68°49' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ujarasujjulik (Terres I, Kangiqsualujjuaq)( 58°45'49\" N., 65°48'10\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Vacher ( 54°55' N., 66°55' W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Woussen (Category I, Kangirsuk, ( 60°04'02\" N., 70°16'35\" W. ))",
+      "idEndro": null
+    },
+    {
+      "name": "River à la Baleine That part between a straight line joining points 58°00'00\" N., 67°43'33\" W. and 58°00'00\" N., 67°42'18\" W. and the point at 56°50'22'' N, 66°29'36'' W, downstream from Lake Ninawawe",
+      "idEndro": null
+    },
+    {
+      "name": "River à la Baleine That part between the point 56°50'22\" N., 66°29'36\" W. downstream from lac Ninawawe and point 56°37'24\" N., 66°12'00\" W. at the mouth of lac Ninawawe.",
+      "idEndro": null
+    },
+    {
+      "name": "River Abrat * (Category II Kangiqsualujjuaq), between points 59°14'27'' N., 65°18'23'' W. and 59°03'49'' N., 65°06'53'' W. * (Category III, Killiniq), between points 59°03'56\" N., 65°06'50\" W. and 59°03'42\" N., 65°02'36\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Alluviaq (Category II, Killiniq) between points 59°22'19\" N., 64°56'22\" W. and 59°02'59\" N., 64°32'21\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Arnaud (Category II, Kangirsuk), between points 59°59' N., 71°53' W. and 60°01' N., 70°44' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Arnaud (Terres III, Kangirsuk), entre les points 60°01' N., 70°44' O. et 60°01' N., 70°23' O.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Feuilles That part between a straight line joining points 58°45'30\" N., 70°08'42\" W. and 58°46'56\" N., 70°07'57\" W. and a straigt line joining points 57°23'36\" N., 74°30'00\" W. and 57°25'34\" N., 74°30'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Mélèzes a) That part between a straight line joining the points 57°41'24\" N., 69°27'00\" W. and 57°41'00\" N., 69°27'00\" W. and a straitght line joining the points 57°23'11\" N., 70°39'00\" W. and 57°23'32\" N., 70°38'59\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Mélèzes b) That part between a straitght line joining the points 57°23'11\" N., 70°39'00\" W. and 57°23'32\" N., 70°38'59\" W. and a straitght line joining the points 57°12'10\" N., 71°38'02\" W. and 57°12'52\" N., 71°38'07\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River aux Mélèzes c) That part between point 57°12'00\" N., 71°38'00\" W. and a straight line joining points 56°52'30\" N., 72°50'00\" W. and 56°52'20\" N., 72°50'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Barnoin (Category II, Kangiqsuallujjuaq), between points 58°40' N., 65°37' W. and 58°32' N., 65°28' W. and 58°28' N., 65°21' W. and 58°16' N., 65°11' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Barnoin (Category III), between points 58°31'46,15\" N., 65°17'18,31\" W. et 58°25' N., 65°00' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Bérard (Categories I and II, Tasiujaq), between points 58°35' N., 70°02' W. and 58°38' N., 69°59' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Caniapiscau La partie entre sa confluence avec la Rivière Koksoak et la Chute du Calcaire située à 27 km en amont.",
+      "idEndro": null
+    },
+    {
+      "name": "River de Pas a) That part between its confluence with rivière George, delimited by a straight line joining points 55°53'04\" N., 64°45'54\" W. and 55°53'04\" N., 64°45'18\" W. and point 55°49'31\" N., 65°03'18\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River de Pas b) That part between point 55°28'30\" N., 65°07'00\" W. and point 55°09'02\" N., 65°37'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Delay That part between its confluence with rivière Du Gué delimited by a straight line joining points 56°56'42\" N., 71°28'18\" W. and 56°56'24\" N., 71°28'18\" W. and a straight line joining points 56°14'59\" N., 70°50'19\" W. and 56°14'47\" N., 70°50'35\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River du Gué That part between its confluence with rivière Aux Mélèzes delimited by a straight line joining points 57°21'00\" N., 70°43'54\" W. and 57°21'00\" N., 70°45'24\" W. and a straight line joining points 56°37'06\" N., 72°20'00\" W. and 56°37'10\" N., 72°20'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Duquet between points 62°02' N., 74°31' W. and 61°57' N., 74°40' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Ford That part between its confluence with rivière George, delimited by a straight line joining points 58°10'44\" N., 65°47'00\" W. and 58°10'34\" N., 65°47'00\" W. and point 58°08'56\" N., 65°35'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River George * between a straight line joining points 58°41'59\" N., 66°03'00\" W. and 58°39'11\" N., 66°02'58\" W. and the northern limit of zone 24 delimited by a straight line joining points 56°32'07\" N., 64°43'58\" W. and 56°30'57\" N., 64°45'41\" W. * between the southern limit of zone 24 delimited by a line joining points 56°02'08\" N., 64°44'28\" W. and 56°01'52\" N., 64°44'54\" W. and the northern tip of the island at the point of confluence of Georges and De Pas rivers at point 55°53'04\" N., 64°45'38\" W. * between the northern tip of the island at the point of confluence of Georges and De Pas rivers at point 55°53'04\" N., 64°45'38\" W. and point 55°17'00\" N., 64°29'52\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Goudalie That part between its confluence with rivière Aux Feuilles, delimited by a straight line joining points 57°56'18\" N., 72°58'32\" W. and 57°55'44\" N., 72°58'44\" W. , and a straight ine joining points 58°02'42\" N., 73°19'00\" W. and 58°02'18\" N., 73°19'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Koksoak That part between a straight line joining points 58°32'59\" N., 68°11'08\" W. and 58°31'50\" N., 68°07'32\" W. and a straight line joining points 57°41'24\" N., 69°27'00\" W. and 57°41'00\" N., 69°27'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Koroc the stretch on Category II lands of Kangiqsualujjuaq.",
+      "idEndro": null
+    },
+    {
+      "name": "River Koroc the stretch on Category III lands.",
+      "idEndro": null
+    },
+    {
+      "name": "River Lagrevé between the lac Qamanikuluk outlet, on Category II lands of Kangiqsualujjuaq, and its junction with Ungava bay, except for Lac Tunulliup.",
+      "idEndro": null
+    },
+    {
+      "name": "River Maricourt That part between its confluence with rivière Delay delimited by a straight line joining points 56°31'38\" N., 71°04'40\" W. and 56°31'42\" N., 71°04'40\" W. and point 56°33'04\" N., 70°55'00\" W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Péladeau (Categories II, Aupaluk and Tasiujaq), between points 58°50' N., 70°45' W. and 58°35' N., 70°30' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Qurlutuq between points 58°26'47,17\" N., 66°43'43,90\" W. and 58°21' N., 66°40' W.",
+      "idEndro": null
+    },
+    {
+      "name": "River Wakeham the stretch on Category II lands of Kangiqsujuaq.",
+      "idEndro": null
+    },
+    {
+      "name": "River Wakeham the stretch on Category III lands.",
+      "idEndro": null
+    },
+    {
+      "name": "Waters du coude Allipaaq (Category I, Salluit)( 62°04'48\" N., 74°41'40\" W. )",
+      "idEndro": null
+    }
+  ]
+}

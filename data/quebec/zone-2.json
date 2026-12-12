@@ -1,0 +1,339 @@
+{
+  "province": "QC",
+  "zone": "2",
+  "name": "Zone 2",
+  "idZone": 2,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=2",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Atlantic salmon",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Copper redhorse",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "Striped bass",
+      "limit": "Fishing prohibited"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Char (arctic char, brook trout)",
+      "limit": "10 in all with at most 2 arctic char"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Lake trout and splake trout",
+      "limit": "1 in all",
+      "length": "60 cm or more",
+      "gear": "Angling only",
+      "note": "In the waters within managed territories: 2 in all"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Lake whitefish",
+      "limit": "150 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Landlocked salmon",
+      "limit": "3",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Pike",
+      "limit": "6 in all",
+      "gear": "Angling only"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Rainbow smelt",
+      "limit": "120"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Yellow perch",
+      "limit": "50"
+    },
+    {
+      "period": "From May 15th, 2026 to September 10th, 2026",
+      "from": "2026-05-15",
+      "to": "2026-09-10",
+      "species": "Other species",
+      "limit": "no limit"
+    }
+  ],
+  "exceptions": [
+    {
+      "name": "Brook Quigley between its confluence with Kedgwick river ( 48°01'37\" N., 67°59'10\" W. ) and its source ( 48°00'29\" N., 68°08'20\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "Lake à la Truite - ( 48°12'49\" N., 68°27'03\" W. ) (Saint-Narcisse-de-Rimouski)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Baker - ( 47°22'51\" N., 68°42'54\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Biencourt ( 47°58'15\" N., 68°31'47\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Grande Fourche ( 47°46'23\" N., 69°12'43\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Passe (Lac Premier lac Squatec) - ( 47°50'06\" N., 68°41'40\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de la Station - ( 48°16'46\" N., 68°52'38\" W. ) (Saint-Fabien)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake de l'Est ( 47°12'20\" N., 69°34'09\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Aigles - ( 47°57'00\" N., 68°42'31\" W. ) (Lac-des-Aigles)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake des Bouleaux - ( 48°03'06\" N., 68°35'39\" W. ) (Esprit-Saint)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake du Pain de Sucre ( 47°48'55\" N., 68°40'05\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Ferré - ( 48°13'15\" N., 68°26'33\" W. ) (Saint-Narcisse)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand lac Malobès - ( 48°16'10\" N., 68°51'36\" W. ) (Saint-Fabien)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Grand Lac Squatec ( 47°40'23\" N., 68°34'24\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Humqui - ( 48°18'05\" N., 67°34'16\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Jerry - ( 47°25'44\" N., 68°47'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Lavoie - ( 47°32'56\" N., 68°46'22\" W. ) (Témiscouata-sur-le-Lac)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Le Beau Lac ( 47°21'42\" N., 69°03'05\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Martin - ( 47°34'13\" N., 68°42'58\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Morin - ( 47°37'46\" N., 69°31'52\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake nt-Jean - ( 47°59'10\" N., 68°50'21\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Ferré - ( 48°14'22\" N., 68°24'56\"W. ) (Saint-Narcisse)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Saint-Mathieu - ( 48°10'51\" N., 68°58'53\" O. ) (Saint-Mathieu-de-Rioux)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Petit lac Squatec ( 47°51'53\" N., 68°41'59\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Pohénégamook ( 47°29'26\" N., 69°16'19\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-François - ( 47°45'00\" N., 69°18'30\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Saint-Mathieu - ( 48°09'15\" N., 69°01'30\" W. ) (Saint-Mathieu-de-Rioux)",
+      "idEndro": null
+    },
+    {
+      "name": "Lake Témiscouata ( 47°40'56\" N., 68°51'21\" O. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Lac-Témiscouata - except for lakes : Témiscouata, Petit lac touladi, Grand lac touladi and for Touladi river.",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Lac-Témiscouata - Grand lac Touladi ( 47°43'50\" N., 68°45'37\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Lac-Témiscouata - Petit lac Touladi ( 47°47'06\" N., 68°45'17\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "National Park du Lac-Témiscouata - Touladi River",
+      "idEndro": null
+    },
+    {
+      "name": "River Branche Nord (Humqui Nord between its confluence with the rivière Humqui ( 48°19'14\" N., 67°33'34\" W. ) and the downstream side of the bridge on Branche Nord road in the municipality of Lac-Humqui ( 48°19'14\" N., 67°33'34\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Chaude between its confluence with Grande Rivière ( 47°18'05\" N., 69°54'10\" W. ) and the falls 2.25 km upstream ( 47°18'14\" N., 69°52'37\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Moulin (Millstream) between its confluence with the rivière Matapédia ( 48°03'51\" N., 67°06'19\" W. ) and a straight line perpendicular to the current 1 km upstream from point ( 48°04'03\" N., 67°06'28\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River du Sud-Ouest between its mouth ( 48°21'14\" N., 68°45'33\" W. ) and the downstream side of the Highway 132 bridge ( 48°19'46\" N., 68°47'29\"W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Humqui a) between its confluence with the rivière Matapédia ( 48°27'45\" N., 67°25'46\" W. ) and the mouth of rivière Branche Nord (Humqui Nord) ( 48°19'14\" N., 67°33'25\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Humqui b) between and the mouth of rivière Branche Nord (Humqui Nord) ( 48°19'14\" N., 67°33'25\" W. ) and lac Humqui ( 48°18'48\" N., 67°33'56\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Kedgwick between the Québec-New Brunswick border (48 ° 00'01 \"N., 67 ° 56'45\" W.) and Grand lac Kedgwick ( 48°04'50\" N., 68°05'09\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River La Grande Rivière a) between its confluence with the rivière Ouelle ( 47°21'02\" N., 69°55'37\" O. ) and its confluence with the rivière Chaude ( 47°18'05\" N., 69°54'10\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River La Grande Rivière b) between its confluence with the rivière Chaude river ( 47°18'05\" N., 69°54'10\" W. ) and the northeast boundary of Ashford township ( 47°14'05\" N., 69°53'13\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Milnikek a) between its confluence with the Rivière Matapédia ( 48°08'14\" N., 67°09'11\" W. ) a between the downstream side of the CN railway bridge ( 48°08'15\" N., 67°09'12\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Milnikek b) between the downstream side of the CN railway bridge ( 48°08'15\" N., 67°09'12\" W. ) and its confluence with Grande rivière Milnikek Nord ( 48°13'40\" N., 67°23'56\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Mistigougèche between a line perpendicular to the current passing through point 48°23'04\" N., 68°02'41\" W. at 100 m upstream from the Scout Bridge and Lake Des Eaux-Mortes ( 48°15'36\" N., 68°04'35\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Mistigougèche between its confluence with the Mitis river ( 48°26'56\" N., 68°00'10\" W. ) and a line perpendicular to the current passing through point 48°23'04\" N., 68°02'41\" W. at 100 m upstream of the Scout Bridge.",
+      "idEndro": null
+    },
+    {
+      "name": "River Mitis between the downstream side of the Highway 132 bridge at Sainte-Angèle-de-Mérici ( 48°32'47\" N., 68°07'53\" W. ) and the falls on the Métis Seigneury ( 48°21'33\" N., 67°55'52\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Ouelle - That part between the downstream side of the Highway 132 bridge ( 47°25'57\" N., 70°00'59\" W. ) and the northeastern limit of Ashford township ( 47°16'49\" N., 69°57'23\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "River Patapédia between its confluence with the rivière Ristigouche ( 47°50'42\" N., 67°22'22\" W. ) and the Québec-New Brunswick ( 48°00'00\" N., 67°35'52\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Patapédia between the mouth of the rivière Patapédia-Est ( 48°04'41\" N., 67°38'05\" W. ) and lac Patapédia ( 48°09'34\" N., 67°47'54\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Patapédia between the Québec-New Brunswick border ( 48°00'00\" N., 67°35'52\" W. ) and the mouth of the rivière Patapédia-Est ( 48°04'41\" N., 67°38'05\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Rimouski a) between the downstream side of the Highway 132 bridge ( 48°24'54\" N., 68°33'21\" W. ) and a straight line running perpendicular to the current 250 m downstream from the Pulpe dam ( 48°24'43\" N., 68°33'17\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Rimouski b) between a straight line running perpendicular to the current 250 m downstream from the Pulpe dam ( 48°24'43\" N., 68°33'17\" W. ) and the dam ( 48°24'37\" N., 68°33'09\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Rimouski c) between the Pulpe dam ( 48°24'37\" N., 68°33'09\" W. ) and the northern boundary line of Macpès township ( 48°20'49\" N., 68°32'17\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Rimouski d) between the northern boundary line of Macpès township ( 48°20'49\" N., 68°32'17\" W. ) and the Portes de l'Enfer falls ( 48°14'58\" N., 68°31'48\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Ristigouche between the mouth of the rivière Matapédia ( 47°58'19\" N., 66°56'26\" W. ) and the mouth of the rivière Patapédia ( 47°50'37\" N., 67°22'27\" W. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Sainte-Anne between its confluence with Grande Rivière ( 47°15'30\" N., 69°53'20\" W. ) and the falls 1 km upstream ( 47°15'11\" N., 69°52'53\" O. ).",
+      "idEndro": null
+    },
+    {
+      "name": "River Touladi - between ruisseau Mac ( 47°40'46\" N., 68°47'18\" W. ) and LacTémiscouata ( 47°40'18\" N., 68°48'01\" W. )",
+      "idEndro": null
+    },
+    {
+      "name": "Wildlife Reserve de Rimouski",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Chapais",
+      "idEndro": null
+    },
+    {
+      "name": "Zec du Bas-Saint-Laurent",
+      "idEndro": null
+    },
+    {
+      "name": "Zec Owen",
+      "idEndro": null
+    }
+  ]
+}

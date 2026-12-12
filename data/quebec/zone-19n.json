@@ -1,0 +1,18 @@
+{
+  "province": "QC",
+  "zone": "19n",
+  "name": "Zone 19 north",
+  "idZone": 3063,
+  "source": "https://peche.faune.gouv.qc.ca/regpec/en/Info/Reglements?id_zone=3063",
+  "season": "From April 1st, 2026 to March 31st, 2027",
+  "rules": [
+    {
+      "period": "From April 1st, 2026 to March 31st, 2027",
+      "from": "2026-04-01",
+      "to": "2027-03-31",
+      "species": "All species",
+      "limit": "Fishing prohibited"
+    }
+  ],
+  "exceptions": []
+}
